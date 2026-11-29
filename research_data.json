@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1007/s00414-026-04091-7",
+      "doi": "10.1007/s00414-026-04091-7",
+      "title": "The development and application of high-resolution Y-chromosome capture panel YHSeqY7.4M for paternal lineage inference in forensic genetics.",
+      "summary": {
+        "ja": "ヒトの父系を詳しく調べるY染色体解析パネルを開発し、男性7,037人の試料で安定した解析性能を確認した。中国南西部の漢族で多様な父系系統を捉え、法科学的評価でも系統を高い精度で区別できることを示した。",
+        "zh": "研究开发了用于追溯人类父系谱系的Y染色体检测面板，在7,037名男性样本中获得了稳定的测序表现。该面板揭示了中国西南汉族父系谱系的多样性，法医学评估也显示其具有较强的谱系区分能力。",
+        "tw": "研究開發了用於追溯人類父系譜系的Y染色體檢測面板，在7,037名男性樣本中獲得了穩定的定序表現。該面板揭示了中國西南漢族父系譜系的多樣性，法醫學評估也顯示其具有較強的譜系區分能力。",
+        "en": "Researchers developed a human Y-chromosome capture panel that produced consistent sequencing performance across 7,037 male samples and supported detailed paternal lineage assignment. It revealed diverse paternal lineages in southwestern Han Chinese samples, while forensic evaluation showed high haplotype diversity and strong discriminatory power."
+      },
+      "source": "International journal of legal medicine",
+      "published_at": "2026-11-28",
+      "url": "https://doi.org/10.1007/s00414-026-04091-7",
+      "added_on": "2026-11-30",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43104145/"
+    },
+    {
+      "id": "doi:10.1021/acsami.6c16079",
+      "doi": "10.1021/acsami.6c16079",
+      "title": "An Engineered NIR-II-Activated Nanozyme with pH-Responsive Catalysis Enhances Carbapenem Efficacy Against Pseudomonas aeruginosa Biofilm Infections in Diabetic Wounds.",
+      "summary": {
+        "ja": "イミペネムを搭載したナノ粒子を開発し、近赤外光と酸性度に応じた触媒作用で、耐性緑膿菌のバイオフィルムへの薬効を高めた。糖尿病マウスでは市販の銀ゲルより創傷閉鎖が速まり、修復に関連する免疫環境の変化も認められた。",
+        "zh": "研究开发了载有亚胺培南的纳米颗粒，利用近红外光和随酸碱度变化的催化作用，增强药物对耐药铜绿假单胞菌生物膜的作用。在糖尿病小鼠中，该颗粒比市售银凝胶更快促进伤口闭合，并伴随有利于组织修复的免疫环境变化。",
+        "tw": "研究開發了載有亞胺培南的奈米顆粒，利用近紅外光和隨酸鹼度變化的催化作用，增強藥物對耐藥綠膿桿菌生物膜的作用。在糖尿病小鼠中，該顆粒比市售銀凝膠更快促進傷口閉合，並伴隨有利於組織修復的免疫環境變化。",
+        "en": "Researchers engineered imipenem-loaded nanoparticles that combined near-infrared heating with pH-responsive catalysis to enhance activity against carbapenem-resistant Pseudomonas aeruginosa biofilms. In diabetic mice, the particles accelerated wound closure compared with commercial silver gel, alongside immune changes associated with tissue repair."
+      },
+      "source": "ACS applied materials & interfaces",
+      "published_at": "2026-11-30",
+      "url": "https://doi.org/10.1021/acsami.6c16079",
+      "added_on": "2026-11-30",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43106165/"
+    },
+    {
+      "id": "doi:10.1007/s11033-026-13216-5",
+      "doi": "10.1007/s11033-026-13216-5",
+      "title": "Identification of calcium signaling-associated biomarkers in postmenopausal osteoporosis via multi-omics analysis and experimental validation.",
+      "summary": {
+        "ja": "公開データの統合解析で、CAMLGを閉経後骨粗鬆症のリスクに関わる候補遺伝子とし、診断指標としての可能性を示した。エストロゲン欠乏下のMC3T3-E1細胞で発現増加を確認し、計算解析で標的薬候補を挙げたが、治療効果は未検証である。",
+        "zh": "研究整合公开数据，获得遗传证据支持CAMLG参与绝经后骨质疏松症风险，并显示其作为诊断标志物的初步潜力。雌激素缺乏的MC3T3-E1细胞中该基因表达升高，计算分析还筛出了候选靶向化合物，但其治疗效果尚未验证。",
+        "tw": "研究整合公開資料，獲得遺傳證據支持CAMLG參與停經後骨質疏鬆症風險，並顯示其作為診斷標誌物的初步潛力。雌激素缺乏的MC3T3-E1細胞中該基因表現升高，計算分析還篩出了候選標靶化合物，但其治療效果尚未驗證。",
+        "en": "Integrated public datasets provided genetic support for CAMLG as a candidate risk gene in postmenopausal osteoporosis and suggested exploratory diagnostic value. CAMLG expression increased in estrogen-deprived MC3T3-E1 cells, while computational screening identified a potential targeting compound whose therapeutic efficacy remains unvalidated."
+      },
+      "source": "Molecular biology reports",
+      "published_at": "2026-11-27",
+      "url": "https://doi.org/10.1007/s11033-026-13216-5",
+      "added_on": "2026-11-30",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43102664/"
+    },
+    {
       "id": "doi:10.1007/s00414-026-04096-2",
       "doi": "10.1007/s00414-026-04096-2",
       "title": "High-resolution species identification via full-length mitochondrial genome profiling with QNome nanopore sequencing: a proof-of-principle study.",
@@ -919,5 +970,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-11-29T00:19:10+09:00"
+  "updated_at": "2026-11-30T00:19:38+09:00"
 }
