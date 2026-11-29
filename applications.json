@@ -327,8 +327,8 @@
       "dEn": "薬学研究科",
       "mEn": "薬科学専攻",
       "coEn": "Master",
-      "source_checked_on": "2026-11-29",
-      "source_status": "unavailable"
+      "source_checked_on": "2026-11-30",
+      "source_status": "ok"
     },
     {
       "id": 16,
@@ -2050,5 +2050,5 @@
     }
   ],
   "source_type": "university_official",
-  "updated_at": "2026-11-30T00:18:53+09:00"
+  "updated_at": "2026-11-30T01:17:43+09:00"
 }

@@ -494,9 +494,9 @@
         15
       ],
       "title": "修士課程 | 京都大学大学院薬学研究科・薬学部",
-      "checked_on": "2026-11-29",
+      "checked_on": "2026-11-30",
       "changed_on": "2026-11-12",
-      "status": "unavailable",
+      "status": "ok",
       "fingerprint": "7b646e2d72512b33380cf73ede6caa04a038b30d7821477f91fbaaa3661efaa6",
       "notices": [
         {
@@ -524,9 +524,7 @@
           "url": "https://www.pharm.kyoto-u.ac.jp/?page_id=382"
         }
       ],
-      "application_windows": [],
-      "attempted_on": "2026-11-30",
-      "error": "ReadTimeout"
+      "application_windows": []
     },
     {
       "url": "https://www.phs.osaka-u.ac.jp/prospective/g_admissions.html",
@@ -2603,5 +2601,5 @@
       "application_windows": []
     }
   ],
-  "updated_at": "2026-11-30T00:18:53+09:00"
+  "updated_at": "2026-11-30T01:17:43+09:00"
 }
