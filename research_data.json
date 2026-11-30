@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.3760/cma.j.cn511374-20260927-00431",
+      "doi": "10.3760/cma.j.cn511374-20260927-00431",
+      "title": "[Expert consensus on the diagnosis and treatment of Kabuki syndrome (2026 Edition)].",
+      "summary": {
+        "ja": "中国の複数分野の専門家が、議論と改訂を重ねて歌舞伎症候群の診療に関する合意文書を作成した。多臓器に影響するこの遺伝性疾患について、診断・治療・遺伝カウンセリングの標準化を支える指針をまとめた。",
+        "zh": "中国多个领域的专家经过充分讨论和多轮修订，制定了歌舞伎综合征诊疗共识。这份共识针对这一累及多个系统的罕见遗传病，汇集了规范诊断、治疗和遗传咨询的指导意见。",
+        "tw": "中國多個領域的專家經過充分討論和多輪修訂，制定了歌舞伎症候群診療共識。這份共識針對這一影響多個系統的罕見遺傳疾病，彙整了規範診斷、治療和遺傳諮詢的指導意見。",
+        "en": "Experts from several medical specialties in China developed a consensus on Kabuki syndrome through extensive discussion and repeated revision. The document provides guidance for standardizing diagnosis, treatment, and genetic counseling for this rare genetic disorder, which affects multiple organ systems."
+      },
+      "source": "Zhonghua yi xue yi chuan xue za zhi = Zhonghua yixue yichuanxue zazhi = Chinese journal of medical genetics",
+      "published_at": "2026-12-01",
+      "url": "https://doi.org/10.3760/cma.j.cn511374-20260927-00431",
+      "added_on": "2026-12-01",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43052030/"
+    },
+    {
+      "id": "doi:10.1002/wer.70698",
+      "doi": "10.1002/wer.70698",
+      "title": "Synergistic NiFe Redox Coupling on Vanadium Phosphorus Oxide for Enhanced Sono-Fenton Removal of Persistent Organic Pollutants in Aqueous Media.",
+      "summary": {
+        "ja": "ニッケルと鉄を担持したバナジウム・リン酸化物触媒は、酸性水中で超音波と併用すると、メチレンブルーを20分で93%除去した。他の色素や抗生物質も分解し、4回の再使用後も活性の大部分を維持したが、主に鉄の溶出に伴う低下がみられた。",
+        "zh": "研究制备了负载镍铁的钒磷氧化物催化剂，在酸性水中配合超声，20分钟去除了93%的亚甲基蓝。它还可降解另一种染料和四环素，重复使用4次后仍保留大部分活性，但活性下降主要与铁溶出有关。",
+        "tw": "研究製備了負載鎳鐵的釩磷氧化物催化劑，在酸性水中配合超音波，20分鐘去除了93%的亞甲基藍。它還可降解另一種染料和四環素，重複使用4次後仍保留大部分活性，但活性下降主要與鐵溶出有關。",
+        "en": "A nickel–iron catalyst supported on vanadium phosphorus oxide removed 93% of methylene blue in acidic water within 20 minutes under ultrasound, and also degraded rhodamine B and tetracycline. Most activity remained after four reuse cycles, with losses mainly associated with iron dissolution; scavenger experiments suggested that hydroxyl radicals drove oxidation."
+      },
+      "source": "Water environment research : a research publication of the Water Environment Federation",
+      "published_at": "2026-12-01",
+      "url": "https://doi.org/10.1002/wer.70698",
+      "added_on": "2026-12-01",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43099983/"
+    },
+    {
+      "id": "doi:10.1002/tpg2.70307",
+      "doi": "10.1002/tpg2.70307",
+      "title": "Improving grain yield prediction in Southern US oat germplasm using genomics information and environmental covariates.",
+      "summary": {
+        "ja": "米国南部の5環境で栽培したエンバク463系統を調べ、遺伝情報に環境との相互作用を組み込むことで穀粒収量の予測性能が向上した。深層学習は比較モデルを上回らず、この集団では学習用の系統数を減らせる可能性も示された。",
+        "zh": "研究在美国南部5种环境中评估了463个燕麦品系，将遗传信息与环境交互作用纳入模型后，提高了籽粒产量的预测能力。深度学习未优于比较模型，结果也提示，对这一品系群体可考虑减少用于模型训练的田间测定规模。",
+        "tw": "研究在美國南部5種環境中評估了463個燕麥品系，將遺傳資訊與環境交互作用納入模型後，提高了籽粒產量的預測能力。深度學習未優於比較模型，結果也提示，對這一品系群體可考慮減少用於模型訓練的田間測定規模。",
+        "en": "In 463 oat lines evaluated across five environments in the southern United States, prediction models that included interactions between genetics and environmental information improved grain yield prediction. Deep learning did not outperform comparison models, and the results suggested that a smaller training panel could reduce field measurement costs for this population."
+      },
+      "source": "The plant genome",
+      "published_at": "2026-12-01",
+      "url": "https://doi.org/10.1002/tpg2.70307",
+      "added_on": "2026-12-01",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42803314/"
+    },
+    {
       "id": "doi:10.1007/s00414-026-04091-7",
       "doi": "10.1007/s00414-026-04091-7",
       "title": "The development and application of high-resolution Y-chromosome capture panel YHSeqY7.4M for paternal lineage inference in forensic genetics.",
@@ -970,5 +1021,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-11-30T00:19:38+09:00"
+  "updated_at": "2026-12-01T00:19:27+09:00"
 }
