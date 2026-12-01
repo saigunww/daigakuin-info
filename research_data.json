@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.2337/dc25-3126",
+      "doi": "10.2337/dc25-3126",
+      "title": "The Joint Effects of Life's Essential 8 and Genetics on Mild Cognitive Impairment and Dementia Risk in People With Diabetes: Findings From the UK Biobank and All of Us.",
+      "summary": {
+        "ja": "英国と米国の糖尿病患者のデータを解析し、遺伝的リスクを考慮しても、心血管の健康状態が良いほど軽度認知障害のリスクが低いという関連を示した。認知症を含む関連は遺伝的リスクが低～中程度の人で強く、高い人では弱まる傾向があった。",
+        "zh": "研究分析英国和美国糖尿病患者的数据，发现即使考虑遗传风险，较好的心血管健康状况仍与较低的轻度认知障碍风险相关。心血管健康与轻度认知障碍及痴呆的关联在遗传风险低至中等者中更强，在高风险者中似乎减弱。",
+        "tw": "研究分析英國和美國糖尿病患者的資料，發現即使考慮遺傳風險，較好的心血管健康狀況仍與較低的輕度認知障礙風險相關。心血管健康與輕度認知障礙及失智症的關聯在遺傳風險低至中等者中較強，在高風險者中似乎減弱。",
+        "en": "Analysis of two UK and US cohorts of people with diabetes linked better cardiovascular health to a lower risk of mild cognitive impairment after accounting for genetic risk. Associations with mild cognitive impairment and dementia were stronger at low or moderate genetic risk and appeared weaker at high genetic risk."
+      },
+      "source": "Diabetes care",
+      "published_at": "2026-12-01",
+      "url": "https://doi.org/10.2337/dc25-3126",
+      "added_on": "2026-12-02",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42658064/"
+    },
+    {
+      "id": "doi:10.3349/ymj.2026.1301",
+      "doi": "10.3349/ymj.2026.1301",
+      "title": "Gut Environmental Factors Associated with Clinical Outcomes after Fecal Microbiota Transplantation in Patients with Ulcerative Colitis.",
+      "summary": {
+        "ja": "活動期の潰瘍性大腸炎患者10人を前向きに調べ、２回目の便微生物移植から１か月後に40%が臨床的寛解に達した。治療前の腸内細菌構成や特定の微生物遺伝子は治療後の経過と関連したが、予測指標としては探索段階の候補である。",
+        "zh": "一项前瞻性研究随访了10名活动期溃疡性结肠炎患者，第二次粪菌移植后1个月，40%达到临床缓解。治疗前的肠道菌群组成及特定微生物基因与治疗后结局相关，但它们仍是探索性分析提出的候选预测标志物。",
+        "tw": "一項前瞻性研究追蹤了10名活動期潰瘍性結腸炎患者，第二次糞菌移植後1個月，40%達到臨床緩解。治療前的腸道菌群組成及特定微生物基因與治療後結果相關，但它們仍是探索性分析提出的候選預測標誌物。",
+        "en": "In a prospective study of 10 patients with active ulcerative colitis, 40% achieved clinical remission one month after their second fecal microbiota transplantation. Baseline gut microbial composition and specific microbial genes were associated with subsequent outcomes, but these exploratory findings identify candidate markers whose predictive value still needs validation."
+      },
+      "source": "Yonsei medical journal",
+      "published_at": "2026-12-01",
+      "url": "https://doi.org/10.3349/ymj.2026.1301",
+      "added_on": "2026-12-02",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43109530/"
+    },
+    {
+      "id": "doi:10.2337/db26-0089",
+      "doi": "10.2337/db26-0089",
+      "title": "Accelerated Epigenetic Ageing in Diabetic Kidney Disease: A Comparison of 10 Epigenetic Clock Measures in Individuals With Type 1 Diabetes.",
+      "summary": {
+        "ja": "１型糖尿病の２つの集団で10種類の指標を比較し、腎臓病のある人では一部の指標で生物学的年齢が高く、推定テロメア長が短いことを示した。追跡解析では生物学的老化の加速が腎臓病の進行とも関連し、末期腎不全への進行を予測する指標候補となった。",
+        "zh": "研究在两个1型糖尿病队列中比较10种表观遗传时钟，发现肾病患者的部分生物年龄指标更高，表观遗传预测的端粒长度更短。纵向分析还发现，生物衰老加速与肾病进展相关，提示这些指标可能有助于预测末期肾病，但仍需进一步验证。",
+        "tw": "研究在兩個第1型糖尿病世代中比較10種表觀遺傳時鐘，發現腎病患者的部分生物年齡指標較高，表觀遺傳預測的端粒長度較短。縱向分析也發現，生物老化加速與腎病進展相關，提示這些指標可能有助於預測末期腎病，但仍需進一步驗證。",
+        "en": "Comparing 10 epigenetic clocks across two cohorts with type 1 diabetes, researchers linked kidney disease to older biological age on selected measures and shorter epigenetically predicted telomeres. Longitudinal analyses also linked accelerated biological ageing to kidney disease progression, supporting these measures as candidate predictors of kidney failure that require further validation."
+      },
+      "source": "Diabetes",
+      "published_at": "2026-12-01",
+      "url": "https://doi.org/10.2337/db26-0089",
+      "added_on": "2026-12-02",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42900742/"
+    },
+    {
       "id": "doi:10.3760/cma.j.cn511374-20260927-00431",
       "doi": "10.3760/cma.j.cn511374-20260927-00431",
       "title": "[Expert consensus on the diagnosis and treatment of Kabuki syndrome (2026 Edition)].",
@@ -1021,5 +1072,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-01T00:19:27+09:00"
+  "updated_at": "2026-12-02T00:20:09+09:00"
 }
