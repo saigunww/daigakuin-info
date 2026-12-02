@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1093/jleuko/qiag145",
+      "doi": "10.1093/jleuko/qiag145",
+      "title": "Integrin LFA-1 - Re-visiting its role in systemic lupus erythematosus.",
+      "summary": {
+        "ja": "この総説は、免疫細胞のLFA-1が力を殺傷顆粒の放出につなぐ働きや、他のインテグリンとの相互調節に関する知見を整理した。ヒトの遺伝的な機能欠損例も踏まえ、全身性エリテマトーデスでの標的化を再検討するよう提案したが、治療効果の実証ではない。",
+        "zh": "这篇综述整合了LFA-1将机械力转化为细胞毒性T细胞杀伤颗粒释放信号的研究，以及它与其他整合素相互调节的发现。结合人类遗传性功能缺失病例，作者提出重新评估针对LFA-1的系统性红斑狼疮治疗策略，但未证实疗效。",
+        "tw": "這篇綜述整合了LFA-1將機械力轉化為細胞毒性T細胞殺傷顆粒釋放訊號的研究，以及它與其他整合素相互調節的發現。結合人類遺傳性功能缺失病例，作者提出重新評估針對LFA-1的全身性紅斑狼瘡治療策略，但未證實療效。",
+        "en": "This review integrates findings on how LFA-1 links mechanical force to the release of killing granules by cytotoxic T cells and interacts with other integrins. Together with human genetic loss-of-function cases, these findings support reassessing LFA-1 as a target in systemic lupus erythematosus, without establishing therapeutic benefit."
+      },
+      "source": "Journal of leukocyte biology",
+      "published_at": "2026-12-02",
+      "url": "https://doi.org/10.1093/jleuko/qiag145",
+      "added_on": "2026-12-03",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43121017/"
+    },
+    {
+      "id": "doi:10.1021/acssensors.6c04202",
+      "doi": "10.1021/acssensors.6c04202",
+      "title": "Understanding Electron Flow in the Redox Reactions of CoCu2O3 Nanocatalyst for Humidity-Enhanced Molecular Sensing.",
+      "summary": {
+        "ja": "研究者らは、酸化物ガスセンサー表面の吸着物を電荷の有無で区別し、電子の移動先を追う枠組みを構築した。CoCu2O3では、湿度により生じる水酸基が炭素系吸着物の酸化除去と電子の再分配を促し、導電率変化を増幅することを分光測定などで示した。",
+        "zh": "研究者建立了区分氧化物气体传感器表面带电吸附物与偶极吸附物、追踪电子去向的分析框架。结合光谱和功函数测量，他们发现湿度产生的羟基促进CoCu2O3表面含碳偶极吸附物的氧化清除，并改变电子分配，从而放大电导率变化。",
+        "tw": "研究者建立了區分氧化物氣體感測器表面帶電吸附物與偶極吸附物、追蹤電子去向的分析架構。結合光譜和功函數量測，他們發現濕度產生的羥基促進CoCu2O3表面含碳偶極吸附物的氧化清除，並改變電子分配，從而放大電導率變化。",
+        "en": "Researchers developed a framework distinguishing ionized from dipolar surface species and tracking electron allocation in oxide gas sensors. Spectroscopy and work function measurements showed that humidity-generated hydroxyls in CoCu2O3 aided oxidative removal of carbon-containing dipoles and altered electron flow between cobalt and copper sublattices, amplifying conductivity changes despite suppressing lattice-oxygen chemistry."
+      },
+      "source": "ACS sensors",
+      "published_at": "2026-12-02",
+      "url": "https://doi.org/10.1021/acssensors.6c04202",
+      "added_on": "2026-12-03",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43120979/"
+    },
+    {
+      "id": "doi:10.1093/genetics/iyag285",
+      "doi": "10.1093/genetics/iyag285",
+      "title": "The Saccharomyces Genome Database: Expanded gene, complex, and chemical pages with new functional networks and enhanced analysis tools.",
+      "summary": {
+        "ja": "出芽酵母のゲノムデータベースに、遺伝子やタンパク質複合体の働きのつながりを示す機能ネットワークが追加された。複合体と化学物質のページも刷新され、関連基盤での配列検索やデータ探索ツールの改良とともに、情報へのアクセスと比較解析を支える更新が報告された。",
+        "zh": "出芽酵母基因组数据库新增了功能网络栏目，在基因和蛋白质复合物页面展示分子活动之间的功能联系。研究团队还重新设计了复合物和化学物质页面，并介绍了相关平台中序列相似性搜索和数据挖掘工具的改进，以支持信息获取和跨物种比较分析。",
+        "tw": "出芽酵母基因組資料庫新增了功能網路欄目，在基因和蛋白質複合體頁面展示分子活動之間的功能聯繫。研究團隊也重新設計了複合體和化學物質頁面，並介紹了相關平台中序列相似性搜尋和資料探勘工具的改進，以支援資訊取得和跨物種比較分析。",
+        "en": "The Saccharomyces Genome Database added functional networks to budding yeast gene and protein complex pages, showing connections among molecular activities. The update also redesigned complex and chemical pages and described improvements to sequence similarity searches and data mining through the Alliance platform, supporting data access and cross-species comparisons."
+      },
+      "source": "Genetics",
+      "published_at": "2026-12-02",
+      "url": "https://doi.org/10.1093/genetics/iyag285",
+      "added_on": "2026-12-03",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43121213/"
+    },
+    {
       "id": "doi:10.2337/dc25-3126",
       "doi": "10.2337/dc25-3126",
       "title": "The Joint Effects of Life's Essential 8 and Genetics on Mild Cognitive Impairment and Dementia Risk in People With Diabetes: Findings From the UK Biobank and All of Us.",
@@ -1072,5 +1123,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-02T00:20:09+09:00"
+  "updated_at": "2026-12-03T00:20:03+09:00"
 }
