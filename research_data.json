@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1177/19450265261512997",
+      "doi": "10.1177/19450265261512997",
+      "title": "Incremental Screening Yield of Whole-Exome Sequencing for Carrier Screening in Chinese Couples with Reproductive or Genetic Indications.",
+      "summary": {
+        "ja": "生殖・遺伝学的な理由で受診した中国人83組のカップルで、全エクソーム解析は、子どもに遺伝性疾患のリスクがある11組を特定した。推奨113遺伝子に限定した解析では5組で、この差は調べた遺伝子の範囲によるものであり、技術的な優位性を示す結果ではない。",
+        "zh": "在因生育或遗传相关原因就诊的83对中国夫妇中，全外显子组测序识别出11对后代存在遗传病风险的夫妇。仅分析推荐的113个基因时识别出5对，额外检出源于检测基因范围扩大，并不代表测序技术本身更优。",
+        "tw": "在因生育或遺傳相關原因就診的83對中國夫婦中，全外顯子定序辨識出11對後代存在遺傳病風險的夫婦。僅分析建議的113個基因時辨識出5對，額外檢出源於檢測基因範圍擴大，並不代表定序技術本身更優。",
+        "en": "Among 83 Chinese couples seeking care for reproductive or genetic indications, whole-exome sequencing identified 11 couples at risk of having children with inherited disorders, compared with five when analysis was restricted to 113 recommended genes. The additional findings in this selected clinical group reflected broader gene coverage, rather than demonstrated technical superiority of whole-exome sequencing."
+      },
+      "source": "Genetic testing and molecular biomarkers",
+      "published_at": "2026-12-02",
+      "url": "https://doi.org/10.1177/19450265261512997",
+      "added_on": "2026-12-04",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43123656/"
+    },
+    {
+      "id": "doi:10.1021/acs.orglett.6c04736",
+      "doi": "10.1021/acs.orglett.6c04736",
+      "title": "Photoinduced Dehydrothiolative Radical Aryl Phosphonylation of Thiolated Amino Acids and Peptides.",
+      "summary": {
+        "ja": "光触媒を使い、金属を用いずにチオール基を持つアミノ酸やペプチドへアリールホスホニル基を導入する反応法を開発した。温和な条件で幅広いアミノ酸やペプチドを変換でき、非天然アミノ酸の直接合成とペプチドの化学修飾を実現した。",
+        "zh": "研究开发了一种无需金属的光催化反应，可将含巯基的氨基酸和肽转化为带芳基膦酰基的产物。该方法在温和条件下适用于多种氨基酸和肽，实现了非天然氨基酸的直接合成及肽的化学修饰。",
+        "tw": "研究開發了一種無需金屬的光催化反應，可將含巰基的胺基酸和胜肽轉化為帶芳基膦醯基的產物。該方法在溫和條件下適用於多種胺基酸和胜肽，實現了非天然胺基酸的直接合成及胜肽的化學修飾。",
+        "en": "Researchers developed a metal-free, light-driven catalytic reaction that replaces thiol groups in amino acids and peptides to introduce aryl phosphonyl groups. The method worked with a broad range of amino acids and peptides under mild conditions, enabling direct synthesis of unnatural amino acids and chemical modification of peptides."
+      },
+      "source": "Organic letters",
+      "published_at": "2026-12-03",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04736",
+      "added_on": "2026-12-04",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43128085/"
+    },
+    {
+      "id": "doi:10.1007/s12975-026-01521-x",
+      "doi": "10.1007/s12975-026-01521-x",
+      "title": "ID3, GSK3B, and HDAC1 in Circadian Phase-Associated Ischemic Injury: Integrated Transcriptomic and Experimental Evidence.",
+      "summary": {
+        "ja": "脳梗塞の患者データ解析でID3、GSK3B、HDAC1が候補に挙がり、げっ歯類では非活動期の虚血障害が重かった。培養ミクログリアで各遺伝子を抑えると酸素・糖欠乏と再供給による傷害や炎症指標が改善したが、治療への応用にはさらなる検討が必要である。",
+        "zh": "脑梗死患者数据分析筛出ID3、GSK3B和HDAC1三个候选基因，啮齿动物实验显示非活动期的缺血损伤更重。在培养的小胶质细胞中，分别抑制这些基因减轻了缺氧缺糖及恢复供应后的损伤，并改善炎症指标，但治疗潜力仍需研究。",
+        "tw": "腦梗塞患者資料分析篩出ID3、GSK3B和HDAC1三個候選基因，齧齒動物實驗顯示非活動期的缺血損傷更重。在培養的小膠質細胞中，分別抑制這些基因減輕了缺氧缺糖及恢復供應後的損傷，並改善發炎指標，但治療潛力仍需研究。",
+        "en": "Stroke patient data identified ID3, GSK3B, and HDAC1 as candidate circadian-related genes, while rodent experiments showed worse ischemic injury during the inactive phase. Silencing each gene in cultured microglia reduced injury and improved inflammatory markers after oxygen-glucose deprivation and restoration, supporting further investigation of these candidates without establishing their therapeutic effectiveness."
+      },
+      "source": "Translational stroke research",
+      "published_at": "2026-12-03",
+      "url": "https://doi.org/10.1007/s12975-026-01521-x",
+      "added_on": "2026-12-04",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43127152/"
+    },
+    {
       "id": "doi:10.1093/jleuko/qiag145",
       "doi": "10.1093/jleuko/qiag145",
       "title": "Integrin LFA-1 - Re-visiting its role in systemic lupus erythematosus.",
@@ -1123,5 +1174,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-03T00:20:03+09:00"
+  "updated_at": "2026-12-04T00:19:30+09:00"
 }

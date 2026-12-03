@@ -1,6 +1,44 @@
 {
   "items": [
     {
+      "id": "auto:research:2026-12-04",
+      "date": "2026-12-04",
+      "kind": "research",
+      "tag": "update",
+      "target": "daily-research",
+      "title": {
+        "ja": "研究論文紹介を更新しました",
+        "zh": "每日研究已更新",
+        "tw": "每日研究已更新",
+        "en": "Research papers updated"
+      },
+      "body": {
+        "ja": "生物・化学・AI生命科学の論文を計69件掲載しています。各論文に2文の成果紹介と原文リンクがあります。",
+        "zh": "现收录69篇生物、化学与AI生命科学论文，每篇附两句话的成果介绍及原文链接。",
+        "tw": "現收錄69篇生物、化學與AI生命科學論文，每篇附兩句話的成果介紹及原文連結。",
+        "en": "The collection contains 69 papers in biology, chemistry and AI for life sciences, with two-sentence findings and original paper links."
+      }
+    },
+    {
+      "id": "auto:admissions:2026-12-04",
+      "date": "2026-12-04",
+      "kind": "admissions",
+      "tag": "update",
+      "target": "application",
+      "title": {
+        "ja": "出願情報を更新しました",
+        "zh": "出愿信息已更新",
+        "tw": "出願資訊已更新",
+        "en": "Admissions information updated"
+      },
+      "body": {
+        "ja": "大学公式サイトの通知・募集要項と、期限内の出願日程を確認できます。専攻・入試区分ごとの条件は原文をご確認ください。",
+        "zh": "可查看大学官网通知、募集要项及未过期的出愿日程，具体专攻、批次与要求请核对官网原文。",
+        "tw": "可查看大學官網通知、募集要項及未過期的出願日程，具體專攻、批次與要求請核對官網原文。",
+        "en": "View official university notices, guidelines and unexpired application windows. Check the source for each program and admission round."
+      }
+    },
+    {
       "id": "auto:research:2026-12-03",
       "date": "2026-12-03",
       "kind": "research",
@@ -686,12 +724,12 @@
     }
   ],
   "source_fingerprints": {
-    "research": "f0a820f3a1f6432507faa71da21b5633532b3672fcc5c492d553f7aa2404b827",
-    "admissions": "03fad42f475f7bd872825ef7c5b0392bf5cf89103f9d7115ad663eebb7ba7453",
+    "research": "80dcc49330dd0f6281e91bdf655e919597f77c8a353a441980d8e60be8ce3f15",
+    "admissions": "c2bc4f82486fd6c7aa4e087f5b04820d9c43b5b83ee328f96dcec318e8ebe606",
     "honors": "49257449ff29098d2940ca68cd53c5ffbb7ff9fcba1e0a54c07c828bcc9210fa",
     "schedule": "7989d84607c085624fc29fc6b400085b14ec5705a48a205a0e67761210962665",
     "students": "eb59868c873d941b9ad353aeadf770432318f4cee125816c2710eed7f06450c8",
     "course_flow": "7994e551c6871518ea0efd33df57770a603e3ab1f203290e7656c2b2d641655c"
   },
-  "updated_at": "2026-12-03T00:20:03+09:00"
+  "updated_at": "2026-12-04T00:19:31+09:00"
 }
