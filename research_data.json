@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1371/journal.pbio.3004132",
+      "doi": "10.1371/journal.pbio.3004132",
+      "title": "Structural basis of substrate recognition and transport in bacterial anion:cation symporter proteins.",
+      "summary": {
+        "ja": "大腸菌の５種類の輸送体が取り込む糖酸を特定し、人工脂質膜で再構成した実験で、水素イオンとともに糖酸を運ぶことを示した。LgoTの立体構造と比較解析から、糖酸を認識する共通の仕組みと、糖酸の形を選び分ける構造上の違いが示された。",
+        "zh": "研究确定了大肠杆菌五种转运蛋白所摄取的糖酸，并在重建的人工脂质膜中证实了与氢离子共同运输的过程。LgoT的结构及比较分析揭示了识别糖酸的共同结构基础，以及可能帮助区分底物大小和立体构型的局部差异。",
+        "tw": "研究確定了大腸桿菌五種轉運蛋白所攝取的糖酸，並在重建的人工脂質膜中證實了與氫離子共同運輸的過程。LgoT的結構及比較分析揭示了辨識糖酸的共同結構基礎，以及可能幫助區分受質大小和立體構型的局部差異。",
+        "en": "Researchers identified the sugar acids transported by five Escherichia coli proteins and demonstrated proton-coupled uptake in reconstituted lipid membranes. The LgoT structure and comparative analyses revealed shared features for sugar acid recognition and local differences that help distinguish substrate size and stereochemistry."
+      },
+      "source": "PLoS biology",
+      "published_at": "2026-12-03",
+      "url": "https://doi.org/10.1371/journal.pbio.3004132",
+      "added_on": "2026-12-05",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43131328/"
+    },
+    {
+      "id": "doi:10.1126/science.aei5400",
+      "doi": "10.1126/science.aei5400",
+      "title": "Cooperative nickel catalysis as a unifying strategy for C(sp2)-C(sp3) cross-electrophile coupling.",
+      "summary": {
+        "ja": "安価な２種類のニッケル触媒を組み合わせ、多様な芳香族化合物とアルキル化合物を共通の反応条件で結合させる方法を開発した。触媒の協働により反応開始の速さや還元の選択性を調整でき、かさ高いアルキル基を含む幅広い組み合わせに対応した。",
+        "zh": "研究将两种廉价镍催化剂配合使用，开发了在共同反应条件下连接芳香族与多类烷基反应物的方法。两种催化剂协同调节反应物活化速率和还原选择性，并促进镍中间体之间的芳基交换，使反应也能连接体积较大的烷基。",
+        "tw": "研究將兩種廉價鎳催化劑配合使用，開發了在共同反應條件下連接芳香族與多類烷基反應物的方法。兩種催化劑協同調節反應物活化速率和還原選擇性，並促進鎳中間體之間的芳基交換，使反應也能連接體積較大的烷基。",
+        "en": "Researchers combined two inexpensive nickel catalysts to join aromatic halides with several classes of alkyl reactants under a common catalytic system. Their cooperation controlled activation rates, favored reduction of reactive nickel species over sensitive reactants, and enabled coupling with bulky alkyl groups, expanding the range of compatible reactions."
+      },
+      "source": "Science (New York, N.Y.)",
+      "published_at": "2026-12-03",
+      "url": "https://doi.org/10.1126/science.aei5400",
+      "added_on": "2026-12-05",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43131316/"
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0363676",
+      "doi": "10.1371/journal.pone.0363676",
+      "title": "KEMP-PIP: A feature-fusion based approach for pro-inflammatory peptide prediction.",
+      "summary": {
+        "ja": "タンパク質言語モデルの情報と配列・物理化学的特徴を組み合わせ、炎症を促すペプチドを予測する機械学習手法を開発した。統一条件でのベンチマーク評価では既存手法を上回り、特徴の組み合わせが予測性能を高めることが示された。",
+        "zh": "研究结合蛋白质语言模型的信息与序列、理化特征，开发了预测促炎肽的机器学习方法。在统一评估条件的基准数据集上，该方法优于所比较的现有方法，准确率为0.752，消融分析也支持互补特征有助于提高预测表现。",
+        "tw": "研究結合蛋白質語言模型的資訊與序列、理化特徵，開發了預測促發炎胜肽的機器學習方法。在統一評估條件的基準資料集上，該方法優於所比較的現有方法，準確率為0.752，消融分析也支持互補特徵有助於提高預測表現。",
+        "en": "Researchers developed KEMP-PIP, a machine learning method that combines protein language model representations with sequence and physicochemical features to predict pro-inflammatory peptides. Under a unified benchmark evaluation, it outperformed the compared methods with accuracy of 0.752, while ablation analyses supported the benefit of combining complementary features."
+      },
+      "source": "PloS one",
+      "published_at": "2026-12-02",
+      "url": "https://doi.org/10.1371/journal.pone.0363676",
+      "added_on": "2026-12-05",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43123913/"
+    },
+    {
       "id": "doi:10.1177/19450265261512997",
       "doi": "10.1177/19450265261512997",
       "title": "Incremental Screening Yield of Whole-Exome Sequencing for Carrier Screening in Chinese Couples with Reproductive or Genetic Indications.",
@@ -1174,5 +1225,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-04T00:19:30+09:00"
+  "updated_at": "2026-12-05T00:19:36+09:00"
 }
