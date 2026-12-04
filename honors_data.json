@@ -262,6 +262,15 @@
       "field": "medicine"
     },
     {
+      "id": "d5aba90acb20e3ec630d2d4a37690e21cc29819c1b22d07f34d942edf7a30152",
+      "name": "陈同学",
+      "university": "順天堂大学健康データサイエンス研究科",
+      "year": "2027",
+      "subject": "bio",
+      "image": "assets/honors/d5aba90acb20e3ec630d2d4a.webp",
+      "field": "unconfirmed"
+    },
+    {
       "id": "932f4d77af57d0f4a5bce0112740921eb41c0fa4993fe67d5ceef5da30e562c5",
       "name": "卢同学",
       "university": "東京科学大学物質理工学院応用化学系",
@@ -799,7 +808,7 @@
     "years": [
       {
         "year": "2027",
-        "total": 29,
+        "total": 30,
         "universities": [
           {
             "name": "東京大学",
@@ -811,6 +820,10 @@
           },
           {
             "name": "東京科学大学",
+            "count": 2
+          },
+          {
+            "name": "順天堂大学",
             "count": 2
           },
           {
@@ -840,15 +853,11 @@
           {
             "name": "筑波大学",
             "count": 1
-          },
-          {
-            "name": "順天堂大学",
-            "count": 1
           }
         ],
         "by_subject": {
           "bio": {
-            "total": 19,
+            "total": 20,
             "universities": [
               {
                 "name": "東京大学",
@@ -856,6 +865,10 @@
               },
               {
                 "name": "京都大学",
+                "count": 2
+              },
+              {
+                "name": "順天堂大学",
                 "count": 2
               },
               {
@@ -872,10 +885,6 @@
               },
               {
                 "name": "東京慈恵会医科大学",
-                "count": 1
-              },
-              {
-                "name": "順天堂大学",
                 "count": 1
               }
             ]
@@ -1300,12 +1309,22 @@
             }
           },
           "unconfirmed": {
-            "total": 0,
-            "universities": [],
+            "total": 1,
+            "universities": [
+              {
+                "name": "順天堂大学",
+                "count": 1
+              }
+            ],
             "by_subject": {
               "bio": {
-                "total": 0,
-                "universities": []
+                "total": 1,
+                "universities": [
+                  {
+                    "name": "順天堂大学",
+                    "count": 1
+                  }
+                ]
               },
               "chem": {
                 "total": 0,
@@ -2489,5 +2508,5 @@
     "unassigned_total": 0,
     "pending_review_total": 2
   },
-  "updated_at": "2026-11-20T13:29:24+09:00"
+  "updated_at": "2026-12-04T12:59:09+09:00"
 }
