@@ -268,7 +268,7 @@
       "year": "2027",
       "subject": "bio",
       "image": "assets/honors/d5aba90acb20e3ec630d2d4a.webp",
-      "field": "unconfirmed"
+      "field": "data-science"
     },
     {
       "id": "932f4d77af57d0f4a5bce0112740921eb41c0fa4993fe67d5ceef5da30e562c5",
@@ -1085,6 +1085,38 @@
               }
             }
           },
+          "data-science": {
+            "total": 1,
+            "universities": [
+              {
+                "name": "順天堂大学",
+                "count": 1
+              }
+            ],
+            "by_subject": {
+              "bio": {
+                "total": 1,
+                "universities": [
+                  {
+                    "name": "順天堂大学",
+                    "count": 1
+                  }
+                ]
+              },
+              "chem": {
+                "total": 0,
+                "universities": []
+              },
+              "ai-research": {
+                "total": 0,
+                "universities": []
+              },
+              "other": {
+                "total": 0,
+                "universities": []
+              }
+            }
+          },
           "applied-chemistry": {
             "total": 3,
             "universities": [
@@ -1309,22 +1341,12 @@
             }
           },
           "unconfirmed": {
-            "total": 1,
-            "universities": [
-              {
-                "name": "順天堂大学",
-                "count": 1
-              }
-            ],
+            "total": 0,
+            "universities": [],
             "by_subject": {
               "bio": {
-                "total": 1,
-                "universities": [
-                  {
-                    "name": "順天堂大学",
-                    "count": 1
-                  }
-                ]
+                "total": 0,
+                "universities": []
               },
               "chem": {
                 "total": 0,
@@ -1672,6 +1694,28 @@
                     "count": 1
                   }
                 ]
+              },
+              "chem": {
+                "total": 0,
+                "universities": []
+              },
+              "ai-research": {
+                "total": 0,
+                "universities": []
+              },
+              "other": {
+                "total": 0,
+                "universities": []
+              }
+            }
+          },
+          "data-science": {
+            "total": 0,
+            "universities": [],
+            "by_subject": {
+              "bio": {
+                "total": 0,
+                "universities": []
               },
               "chem": {
                 "total": 0,
@@ -2177,6 +2221,28 @@
               }
             }
           },
+          "data-science": {
+            "total": 0,
+            "universities": [],
+            "by_subject": {
+              "bio": {
+                "total": 0,
+                "universities": []
+              },
+              "chem": {
+                "total": 0,
+                "universities": []
+              },
+              "ai-research": {
+                "total": 0,
+                "universities": []
+              },
+              "other": {
+                "total": 0,
+                "universities": []
+              }
+            }
+          },
           "applied-chemistry": {
             "total": 2,
             "universities": [
@@ -2442,6 +2508,15 @@
         }
       },
       {
+        "id": "data-science",
+        "labels": {
+          "ja": "データサイエンス",
+          "zh": "数据科学",
+          "tw": "數據科學",
+          "en": "Data Science"
+        }
+      },
+      {
         "id": "applied-chemistry",
         "labels": {
           "ja": "応用化学",
@@ -2508,5 +2583,5 @@
     "unassigned_total": 0,
     "pending_review_total": 2
   },
-  "updated_at": "2026-12-04T12:59:09+09:00"
+  "updated_at": "2026-12-04T18:15:23+09:00"
 }

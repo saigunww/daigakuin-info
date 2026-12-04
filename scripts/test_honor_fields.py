@@ -19,6 +19,8 @@ class AcademicFieldClassificationTests(unittest.TestCase):
             ('医歯薬学研究科', '歯学専攻', 'dentistry'),
             ('医工農学総合教育部', '生命環境学専攻', 'agriculture-environment'),
             ('医学系研究科', '生命医科学専攻', 'life-sciences'),
+            ('健康データサイエンス研究科', 'データサイエンス', 'data-science'),
+            ('医学系研究科', 'データサイエンス専攻', 'data-science'),
             ('理工情報生命学術院', '化学学位プログラム', 'chemistry'),
             ('新領域創成科学研究科', 'メディカル情報生命専攻', 'life-sciences'),
             ('工学系研究科', '化学システム工学専攻', 'chemical-systems'),
@@ -51,6 +53,7 @@ class AcademicFieldClassificationTests(unittest.TestCase):
             ('京都大学農学研究科応用生命科学専攻', 'agriculture-environment'),
             ('生命科学部応用化学科', 'applied-chemistry'),
             ('理工学部機能分子・生命化学科', 'chemistry'),
+            ('順天堂大学健康データサイエンス研究科', 'data-science'),
         ]:
             with self.subTest(program=full):
                 self.assertEqual(f.classify_program(full), expected)
@@ -93,7 +96,7 @@ class AcademicFieldClassificationTests(unittest.TestCase):
 
     def test_catalog_is_fixed_and_returned_as_a_copy(self):
         catalog = f.public_fields()
-        self.assertEqual(len(catalog), 11)
+        self.assertEqual(len(catalog), 12)
         self.assertNotIn('business', {row['id'] for row in catalog})
         self.assertEqual(f.EXCLUDED_FIELDS, {'business'})
         self.assertEqual(set(catalog[0]['labels']), {'ja', 'zh', 'tw', 'en'})
@@ -144,6 +147,21 @@ class AcademicFieldAggregationTests(unittest.TestCase):
         p = poster(department='工学系研究科', major='')
         h.build_statistics(api, [p], fields)
         self.assertEqual(fields['image-1'], 'chemical-systems')
+
+    def test_health_data_science_offer_keeps_biology_course_membership(self):
+        fields = {}
+        record = offer(school='順天堂大学', department='健康データサイエンス研究科',
+                       major='データサイエンス')
+        result = h.build_statistics(self.api([record]), [poster(
+            school='順天堂大学', department='健康データサイエンス研究科', major='', subject='bio')], fields)
+        year = result['years'][0]
+        self.assertEqual(year['total'], 1)
+        self.assertEqual(year['by_subject']['bio']['total'], 1)
+        self.assertEqual(year['by_field']['data-science']['total'], 1)
+        self.assertEqual(year['by_field']['data-science']['by_subject']['bio']['total'], 1)
+        self.assertEqual(year['by_field']['unconfirmed']['total'], 0)
+        self.assertEqual(year['by_field']['life-sciences']['total'], 0)
+        self.assertEqual(fields['image-1'], 'data-science')
 
     def test_poster_can_refine_verified_broad_source_with_reviewed_public_program(self):
         image_id = 'b' * 64

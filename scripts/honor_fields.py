@@ -16,6 +16,7 @@ FIELDS = [
     {'id': 'pharmacy', 'labels': {'ja': '薬学', 'zh': '药学', 'tw': '藥學', 'en': 'Pharmacy'}},
     {'id': 'dentistry', 'labels': {'ja': '歯学', 'zh': '齿学', 'tw': '齒學', 'en': 'Dentistry'}},
     {'id': 'life-sciences', 'labels': {'ja': '生命科学', 'zh': '生命科学', 'tw': '生命科學', 'en': 'Life Sciences'}},
+    {'id': 'data-science', 'labels': {'ja': 'データサイエンス', 'zh': '数据科学', 'tw': '數據科學', 'en': 'Data Science'}},
     {'id': 'applied-chemistry', 'labels': {'ja': '応用化学', 'zh': '应用化学', 'tw': '應用化學', 'en': 'Applied Chemistry'}},
     {'id': 'chemical-systems', 'labels': {'ja': '化学システム工学', 'zh': '化学系统工程', 'tw': '化學系統工程', 'en': 'Chemical Systems Engineering'}},
     {'id': 'chemistry', 'labels': {'ja': '化学', 'zh': '化学', 'tw': '化學', 'en': 'Chemistry'}},
@@ -57,6 +58,8 @@ def _discipline(value):
         text = text.replace(broad, '')
     if not text:
         return None
+    if re.search(r'データサイエンス|数据科学|數據科[学學]', text):
+        return 'data-science'
     if re.search(r'化学システム|化学系統|化学系统', text):
         return 'chemical-systems'
     if re.search(r'経済|経営|経管|商学', text):
