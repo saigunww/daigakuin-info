@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1093/aob/mcag366",
+      "doi": "10.1093/aob/mcag366",
+      "title": "The Crop Plant Economics Spectrum: A meta-analysis of trait plasticity and resource economic strategies across cultivated sunflower.",
+      "summary": {
+        "ja": "栽培ヒマワリ288遺伝子型の既存研究を統合し、生育段階や環境による形質の変動と、ストレス下で資源を節約する方向への変化を示した。栽培化や品種改良に伴い、葉が資源を積極的に獲得する傾向や育種集団間の形質の違いも示唆された。",
+        "zh": "研究汇总了栽培向日葵288种基因型的已有数据，发现性状随生长阶段和环境明显变化，非生物胁迫下叶和根趋向节约资源。分析还提示，驯化和品种改良伴随着叶片资源获取策略增强，以及育种群体间生理性状的分化。",
+        "tw": "研究彙整了栽培向日葵288種基因型的既有資料，發現性狀隨生長階段和環境明顯變化，非生物逆境下葉和根趨向節約資源。分析也提示，馴化和品種改良伴隨著葉片資源獲取策略增強，以及育種族群間生理性狀的分化。",
+        "en": "A meta-analysis of cultivated sunflower studies found substantial trait variation with growth stage and conditions, alongside shifts toward resource conservation in leaves and roots under abiotic stress. The findings also suggest that domestication and crop improvement favored more resource-acquisitive leaf strategies, with physiological traits diverging between breeding pools."
+      },
+      "source": "Annals of botany",
+      "published_at": "2026-12-05",
+      "url": "https://doi.org/10.1093/aob/mcag366",
+      "added_on": "2026-12-06",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43140248/"
+    },
+    {
+      "id": "doi:10.1039/d6mh01338d",
+      "doi": "10.1039/d6mh01338d",
+      "title": "Nitrogen fixation under exceptionally mild temperature and pressure conditions. Tuning iron catalysis at a solid/gas interface.",
+      "summary": {
+        "ja": "結晶性の鉄フタロシアニンと黒鉛の複合材料を用い、空気と電場の影響を調べ、非常に穏やかな温度・圧力条件でアンモニア生成を実現した。分光測定により、単一の鉄中心で触媒反応が進むことを示し、生成に重要な表面の化学種を特定した。",
+        "zh": "研究以结晶态铁酞菁与石墨的复合材料为对象，考察空气和外加电场的影响，在非常温和的温度与压力条件下生成了氨。光谱分析表明催化反应在单个铁中心进行，并识别出材料表面对氨生成重要的化学物种。",
+        "tw": "研究以結晶態鐵酞菁與石墨的複合材料為對象，考察空氣和外加電場的影響，在非常溫和的溫度與壓力條件下生成了氨。光譜分析表明催化反應在單個鐵中心進行，並辨識出材料表面對氨生成重要的化學物種。",
+        "en": "Researchers produced ammonia under exceptionally mild temperature and pressure conditions using a crystalline iron phthalocyanine–graphite composite, examining the effects of air and an applied electric field. Spectroscopic measurements showed that catalysis operates at a single iron center and identified surface chemical species important for ammonia formation."
+      },
+      "source": "Materials horizons",
+      "published_at": "2026-12-04",
+      "url": "https://doi.org/10.1039/d6mh01338d",
+      "added_on": "2026-12-06",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43136608/"
+    },
+    {
+      "id": "doi:10.1007/s10103-026-05123-9",
+      "doi": "10.1007/s10103-026-05123-9",
+      "title": "The application of blood serum Fourier transform infrared (FTIR) spectroscopy for the identification of colorectal cancer.",
+      "summary": {
+        "ja": "大腸がん患者97人と健康な98人の血清を赤外分光法で分析し、機械学習による判別で正解率90.9%を得た。血清の赤外スペクトルが検出に役立つ可能性を示したが、臨床応用には、より大規模で実際の診療対象を代表する集団での独立検証が必要である。",
+        "zh": "研究分析了97名结直肠癌患者和98名健康志愿者的血清红外光谱，机器学习模型的区分准确率达到90.9%。结果提示这种血清检测具有潜力，但临床应用前仍需在更大、能代表实际临床人群的独立队列中验证。",
+        "tw": "研究分析了97名大腸直腸癌患者和98名健康志願者的血清紅外光譜，機器學習模型的區分準確率達到90.9%。結果提示這種血清檢測具有潛力，但臨床應用前仍需在更大、能代表實際臨床族群的獨立群體中驗證。",
+        "en": "Infrared analysis of serum from 97 colorectal cancer patients and 98 healthy volunteers enabled a machine learning model to distinguish the groups with 90.9% accuracy. The findings support its potential for detection, but independent validation in larger, clinically representative cohorts is needed before clinical use can be established."
+      },
+      "source": "Lasers in medical science",
+      "published_at": "2026-12-05",
+      "url": "https://doi.org/10.1007/s10103-026-05123-9",
+      "added_on": "2026-12-06",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43139956/"
+    },
+    {
       "id": "doi:10.1371/journal.pbio.3004132",
       "doi": "10.1371/journal.pbio.3004132",
       "title": "Structural basis of substrate recognition and transport in bacterial anion:cation symporter proteins.",
@@ -1225,5 +1276,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-05T00:19:36+09:00"
+  "updated_at": "2026-12-06T00:19:01+09:00"
 }
