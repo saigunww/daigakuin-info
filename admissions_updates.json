@@ -1336,9 +1336,9 @@
         40
       ],
       "title": "試験日程 | 東京大学大学院 新領域創成科学研究科 メディカル情報生命専攻",
-      "checked_on": "2026-12-05",
+      "checked_on": "2026-12-06",
       "changed_on": "2026-11-27",
-      "status": "unavailable",
+      "status": "ok",
       "fingerprint": "8cc03c1c7d7fd7053512cdf5d3b348f664e635252a37303bacd94798b46033a9",
       "notices": [
         {
@@ -1354,9 +1354,7 @@
           "url": "https://www.cbms.k.u-tokyo.ac.jp/admission/schedule/admission/application/"
         }
       ],
-      "application_windows": [],
-      "attempted_on": "2026-12-06",
-      "error": "HTTPError"
+      "application_windows": []
     },
     {
       "url": "https://www.s.u-tokyo.ac.jp/ja/admission/master/",
@@ -2590,5 +2588,5 @@
       "application_windows": []
     }
   ],
-  "updated_at": "2026-12-06T00:18:06+09:00"
+  "updated_at": "2026-12-06T04:17:31+09:00"
 }

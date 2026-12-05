@@ -833,8 +833,8 @@
       "dEn": "新領域創成科学研究科",
       "mEn": "メディカル情報生命専攻",
       "coEn": "Master",
-      "source_checked_on": "2026-12-05",
-      "source_status": "unavailable"
+      "source_checked_on": "2026-12-06",
+      "source_status": "ok"
     },
     {
       "id": 41,
@@ -2050,5 +2050,5 @@
     }
   ],
   "source_type": "university_official",
-  "updated_at": "2026-12-06T00:18:06+09:00"
+  "updated_at": "2026-12-06T04:17:31+09:00"
 }
