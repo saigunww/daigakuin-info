@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1093/plcell/koag373",
+      "doi": "10.1093/plcell/koag373",
+      "title": "A new pathway for starch polysaccharide crystallisation in Chromera velia.",
+      "summary": {
+        "ja": "藻類Chromera veliaでデンプン合成に異常のある変異株を単離し、粒の形成を調べた。結果は、イソアミラーゼに依存せず、真核生物のグリコーゲン代謝酵素だけでデンプン粒を凝集させる新たな仕組みの存在を示唆した。",
+        "zh": "研究人员分离出淀粉合成异常的Chromera velia藻类突变株，研究其淀粉颗粒的形成。结果提示，这种藻可能仅依靠真核生物的糖原代谢酶，通过不依赖异淀粉酶的新机制使淀粉颗粒聚集。",
+        "tw": "研究人員分離出澱粉合成異常的Chromera velia藻類突變株，研究其澱粉顆粒的形成。結果提示，這種藻可能僅依靠真核生物的肝醣代謝酵素，透過不依賴異澱粉酶的新機制使澱粉顆粒聚集。",
+        "en": "Researchers isolated mutant strains of the alga Chromera velia with defective starch synthesis to investigate how its starch granules form. The results suggest a previously unrecognized mechanism for starch granule aggregation that operates without isoamylase and relies solely on enzymes involved in eukaryotic glycogen metabolism."
+      },
+      "source": "The Plant cell",
+      "published_at": "2026-12-06",
+      "url": "https://doi.org/10.1093/plcell/koag373",
+      "added_on": "2026-12-07",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43143642/"
+    },
+    {
+      "id": "doi:10.1021/acs.inorgchem.6c04267",
+      "doi": "10.1021/acs.inorgchem.6c04267",
+      "title": "Bimetallic Iridium-Nickel Complexes as Intramolecular Metallaphotoredox Catalysts.",
+      "summary": {
+        "ja": "研究者らはイリジウムとニッケルを組み合わせた光触媒を作製し、同じ溶媒・基質濃度・触媒量で既報の触媒を上回る反応収率を得た。分光測定ではニッケル結合時に励起状態が超高速で失われ、エネルギー移動による可能性が示された。",
+        "zh": "研究人员制备了铱镍双金属光催化剂，在相同溶剂、底物浓度和催化剂用量下，最佳体系的反应产率超过已有催化剂。光谱测量显示，镍结合后铱的激发态发生超快猝灭，可能涉及能量转移。",
+        "tw": "研究人員製備了銥鎳雙金屬光催化劑，在相同溶劑、受質濃度和催化劑用量下，最佳體系的反應產率超過既有催化劑。光譜測量顯示，鎳結合後銥的激發態發生超快淬熄，可能涉及能量轉移。",
+        "en": "Researchers synthesized iridium–nickel photocatalysts whose best system exceeded a published catalyst's aryl esterification yield when solvent, substrate concentration, and catalyst loading were matched. Spectroscopic measurements revealed ultrafast quenching of the iridium excited state upon nickel binding, likely through energy transfer."
+      },
+      "source": "Inorganic chemistry",
+      "published_at": "2026-12-07",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c04267",
+      "added_on": "2026-12-07",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43138458/"
+    },
+    {
+      "id": "doi:10.1021/acs.jcim.6c03043",
+      "doi": "10.1021/acs.jcim.6c03043",
+      "title": "Artificial Intelligence in Drug Repurposing for Cancer across Knowledge Contexts.",
+      "summary": {
+        "ja": "この総説は、人工知能による既存薬のがん治療への転用研究を、標的、がんの生物学、薬効、生物医学的証拠という四つの既知情報の観点から整理した。多様なデータから候補薬や仮説を導く方法をまとめ、臨床応用に向けた限界と今後の方向性を論じた。",
+        "zh": "这篇综述按已知靶点、癌症生物学、药物效应和生物医学证据四种知识背景，梳理了人工智能辅助的癌症药物再利用研究。文章总结了整合多类数据以提出候选药物和研究假说的方法，并讨论了临床转化的局限与未来方向。",
+        "tw": "這篇綜述按已知標的、癌症生物學、藥物效應和生物醫學證據四種知識背景，梳理了人工智慧輔助的癌症藥物再利用研究。文章總結了整合多類資料以提出候選藥物和研究假說的方法，並討論了臨床轉譯的侷限與未來方向。",
+        "en": "This review organizes artificial intelligence approaches to cancer drug repurposing around four knowledge contexts: established targets, cancer biology, drug effects, and biomedical evidence. It explains how diverse data can support candidate selection and repurposing hypotheses, and discusses limitations and future directions for translating these approaches into clinical use."
+      },
+      "source": "Journal of chemical information and modeling",
+      "published_at": "2026-12-05",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03043",
+      "added_on": "2026-12-07",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43142449/"
+    },
+    {
       "id": "doi:10.1093/aob/mcag366",
       "doi": "10.1093/aob/mcag366",
       "title": "The Crop Plant Economics Spectrum: A meta-analysis of trait plasticity and resource economic strategies across cultivated sunflower.",
@@ -1276,5 +1327,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-06T00:19:01+09:00"
+  "updated_at": "2026-12-07T00:18:34+09:00"
 }
