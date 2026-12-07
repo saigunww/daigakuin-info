@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1177/10507256261511359",
+      "doi": "10.1177/10507256261511359",
+      "title": "Pathogenic THRB Splice Site Variants Lead to Exon 4 Skipping and TRβ1 Gain of Function.",
+      "summary": {
+        "ja": "THRB変異を持つ黄斑ジストロフィー患者３人では、甲状腺ホルモン抵抗性は認められず、白血球でTRβ1のエクソン４欠落が確認された。試験管内では変異受容体の転写活性が通常の２倍となり、受容体の機能亢進が疾患に関わる可能性が示された。",
+        "zh": "研究在三名携带THRB变异的黄斑营养不良患者中发现，他们没有甲状腺激素抵抗，白细胞中的TRβ1转录本均缺失外显子4。体外实验显示，变异受体的转录活性为正常受体的两倍，提示受体功能增强可能参与这种疾病。",
+        "tw": "研究在三名攜帶THRB變異的黃斑部失養症患者中發現，他們沒有甲狀腺激素阻抗，白血球中的TRβ1轉錄本均缺失外顯子4。體外實驗顯示，變異受體的轉錄活性為正常受體的兩倍，提示受體功能增強可能參與這種疾病。",
+        "en": "Three patients with macular dystrophy carrying THRB variants showed no thyroid hormone resistance, and their white blood cells revealed exon 4 skipping specifically in TRβ1 transcripts. In vitro, the altered receptor had twice the normal transcriptional activity, supporting a gain of receptor function as a possible explanation for the disease."
+      },
+      "source": "Thyroid : official journal of the American Thyroid Association",
+      "published_at": "2026-12-07",
+      "url": "https://doi.org/10.1177/10507256261511359",
+      "added_on": "2026-12-08",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43146428/"
+    },
+    {
+      "id": "doi:10.1016/j.meegid.2026.106077",
+      "doi": "10.1016/j.meegid.2026.106077",
+      "title": "A whole-blood immune signature and a genetically prioritised candidate gene for intervertebral disc degeneration: Integrating mendelian randomisation and single-cell biology.",
+      "summary": {
+        "ja": "全血の遺伝子発現から椎間板変性を見分ける５遺伝子の指標を作り、別集団で識別性能を示すAUCは0.84だったが、年齢を合わせた前向き検証が必要である。遺伝解析はCYP27A1を疾患リスクに関わる候補として支持したが、その仕組みは今後の研究課題である。",
+        "zh": "研究利用全血基因表达建立了识别椎间盘退变的五基因指标，在独立队列中的区分能力AUC为0.84，但仍需年龄匹配的前瞻性验证。遗传分析支持CYP27A1作为与疾病风险相关的候选基因，其作用机制仍待研究。",
+        "tw": "研究利用全血基因表現建立了辨識椎間盤退化的五基因指標，在獨立族群中的區分能力AUC為0.84，但仍需年齡配對的前瞻性驗證。遺傳分析支持CYP27A1作為與疾病風險相關的候選基因，其作用機制仍待研究。",
+        "en": "A five-gene whole-blood signature distinguished intervertebral disc degeneration in a separate validation cohort with an AUC of 0.84, but still requires age-matched prospective validation. Genetic analyses supported CYP27A1 as a candidate linked to disease risk, providing a target for mechanistic research rather than establishing its biological role."
+      },
+      "source": "Infection, genetics and evolution : journal of molecular epidemiology and evolutionary genetics in infectious diseases",
+      "published_at": "2026-12-06",
+      "url": "https://doi.org/10.1016/j.meegid.2026.106077",
+      "added_on": "2026-12-08",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43144725/"
+    },
+    {
+      "id": "doi:10.1016/j.clim.2026.110806",
+      "doi": "10.1016/j.clim.2026.110806",
+      "title": "Prioritization of a candidate IRF5 promoter regulatory variant in Taiwanese Han Sjögren's disease through genetic association and functional annotation.",
+      "summary": {
+        "ja": "台湾の漢民族を対象としたシェーグレン病の遺伝解析では、HLAやIRF5領域に関連の示唆が得られたが、ゲノム全体で有意な変異はなかった。IRF5の欠失変異rs11269962は独立した関連シグナルではなく、遺伝子調節の候補として再現性と機能の検証が必要である。",
+        "zh": "台湾汉族人群的干燥综合征遗传分析发现，HLA和IRF5区域存在提示性关联，但没有变异达到全基因组显著性。IRF5缺失变异rs11269962被列为调控候选，但并非独立关联信号，仍需重复研究和功能验证。",
+        "tw": "臺灣漢族族群的乾燥症遺傳分析發現，HLA和IRF5區域存在提示性關聯，但沒有變異達到全基因組顯著性。IRF5缺失變異rs11269962被列為調控候選，但並非獨立關聯訊號，仍需重複研究和功能驗證。",
+        "en": "A genetic study of Taiwanese Han individuals found suggestive associations with Sjögren’s disease in HLA and IRF5 regions, but no variant reached genome-wide significance. The IRF5 promoter deletion rs11269962 was prioritized as a candidate regulatory variant, although it was not an independent association signal and requires replication and functional validation."
+      },
+      "source": "Clinical immunology (Orlando, Fla.)",
+      "published_at": "2026-12-06",
+      "url": "https://doi.org/10.1016/j.clim.2026.110806",
+      "added_on": "2026-12-08",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43144798/"
+    },
+    {
       "id": "doi:10.1093/plcell/koag373",
       "doi": "10.1093/plcell/koag373",
       "title": "A new pathway for starch polysaccharide crystallisation in Chromera velia.",
@@ -1327,5 +1378,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-07T00:18:34+09:00"
+  "updated_at": "2026-12-08T00:20:21+09:00"
 }
