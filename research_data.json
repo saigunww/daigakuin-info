@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.5409/wjcp.122059",
+      "doi": "10.5409/wjcp.122059",
+      "title": "Deciphering Kawasaki disease genetics through next-generation sequencing: A scoping review.",
+      "summary": {
+        "ja": "このスコーピングレビューは、川崎病の患者を対象とした遺伝子解析研究を整理し、発症しやすさや冠動脈異常、免疫グロブリン治療への抵抗性に関連する候補遺伝子をまとめた。候補遺伝子は免疫や血管の働きに関わるが、臨床への応用には多様な集団での大規模研究と機能検証が必要である。",
+        "zh": "这篇范围综述汇总了川崎病患者的基因测序研究，整理出与患病易感性、冠状动脉异常和免疫球蛋白治疗抵抗相关的候选基因。这些基因涉及免疫和血管功能，但临床应用仍需更大规模、多族群研究及功能验证。",
+        "tw": "這篇範疇綜述彙整了川崎病患者的基因定序研究，整理出與患病易感性、冠狀動脈異常及免疫球蛋白治療抗性相關的候選基因。這些基因涉及免疫和血管功能，但臨床應用仍需更大規模、多族群研究及功能驗證。",
+        "en": "This scoping review brought together sequencing studies of people with Kawasaki disease and identified candidate genes associated with susceptibility, coronary artery abnormalities and resistance to immunoglobulin treatment. The candidates involve immune and vascular functions, but clinical use requires larger, ethnically diverse studies and functional validation."
+      },
+      "source": "World journal of clinical pediatrics",
+      "published_at": "2026-12-09",
+      "url": "https://doi.org/10.5409/wjcp.122059",
+      "added_on": "2026-12-09",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42964731/"
+    },
+    {
+      "id": "doi:10.1039/d6nr03794a",
+      "doi": "10.1039/d6nr03794a",
+      "title": "Oxygen vacancy engineering in Bi<sub>2</sub>O<sub>2</sub>Se nanosheets boosts piezocatalytic hydrogen peroxide production.",
+      "summary": {
+        "ja": "研究者は酸素欠損を持つBi₂O₂Seナノシートを作製し、超音波の力を利用して水と空気から過酸化水素を生成した。分析では酸素欠損による電荷分離の改善が示され、分光法と同位体標識から酸素が二電子を受け取る反応経路が確認された。",
+        "zh": "研究者制备了含氧空位的Bi₂O₂Se纳米片，利用超声产生的机械作用从水和空气中制取过氧化氢。分析显示氧空位增强了电荷分离，光谱和同位素标记实验支持氧通过双电子还原生成过氧化氢的途径。",
+        "tw": "研究者製備了含氧空位的Bi₂O₂Se奈米片，利用超音波產生的機械作用從水和空氣中製取過氧化氫。分析顯示氧空位增強了電荷分離，光譜和同位素標記實驗支持氧透過雙電子還原生成過氧化氫的途徑。",
+        "en": "Researchers made Bi₂O₂Se nanosheets with oxygen vacancies that produced hydrogen peroxide from water and air under ultrasound. Measurements showed improved charge separation, while spectroscopy and isotope labeling identified intermediates consistent with a two-electron oxygen reduction pathway."
+      },
+      "source": "Nanoscale",
+      "published_at": "2026-12-07",
+      "url": "https://doi.org/10.1039/d6nr03794a",
+      "added_on": "2026-12-09",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43146590/"
+    },
+    {
+      "id": "doi:10.1093/jxb/erag587",
+      "doi": "10.1093/jxb/erag587",
+      "title": "Beyond nitro-oxidative stress: The metabolic interplay of H2O2, NO, and H2S and in plant peroxisomes.",
+      "summary": {
+        "ja": "この総説は、植物のペルオキシソームにおける過酸化水素、一酸化窒素、硫化水素の代謝に関する知見を整理した。これらの物質の相互作用が、細胞全体に影響する自己調節の仕組みに関わる可能性を示している。",
+        "zh": "这篇综述整理了植物过氧化物酶体中，过氧化氢、一氧化氮和硫化氢代谢相互作用的研究进展。综述提出，这些物质之间的相互作用可能参与自我调节，并影响整个细胞的生命活动。",
+        "tw": "這篇綜述整理了植物過氧化體中，過氧化氫、一氧化氮和硫化氫代謝相互作用的研究進展。綜述提出，這些物質之間的相互作用可能參與自我調節，並影響整個細胞的生命活動。",
+        "en": "This review brings together recent findings on interactions among hydrogen peroxide, nitric oxide and hydrogen sulfide metabolism in plant peroxisomes. It describes how their interactions may contribute to a self-regulating system with effects throughout the cell."
+      },
+      "source": "Journal of experimental botany",
+      "published_at": "2026-12-07",
+      "url": "https://doi.org/10.1093/jxb/erag587",
+      "added_on": "2026-12-09",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43146736/"
+    },
+    {
       "id": "doi:10.1177/10507256261511359",
       "doi": "10.1177/10507256261511359",
       "title": "Pathogenic THRB Splice Site Variants Lead to Exon 4 Skipping and TRβ1 Gain of Function.",
@@ -1378,5 +1429,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-08T00:20:21+09:00"
+  "updated_at": "2026-12-09T00:19:33+09:00"
 }
