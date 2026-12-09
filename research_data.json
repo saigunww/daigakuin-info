@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1128/jvi.01518-26",
+      "doi": "10.1128/jvi.01518-26",
+      "title": "TARDBP restricts PRRSV-2 replication by targeting the N protein for K63-linked ubiquitination and autophagic degradation.",
+      "summary": {
+        "ja": "培養細胞と豚の肺胞マクロファージで、宿主タンパク質TARDBPが複数系統のPRRSV-2の増殖を抑えることを示した。TARDBPはウイルスのNタンパク質に結合し、他の宿主因子とともにその分解を促すことが分かった。",
+        "zh": "在培养细胞和猪肺泡巨噬细胞中，研究发现宿主蛋白TARDBP能抑制多个谱系的PRRSV-2复制。TARDBP与病毒N蛋白结合，并与其他宿主因子共同促进其降解。",
+        "tw": "在培養細胞和豬肺泡巨噬細胞中，研究發現宿主蛋白TARDBP能抑制多個譜系的PRRSV-2複製。TARDBP與病毒N蛋白結合，並與其他宿主因子共同促進其降解。",
+        "en": "Experiments in cultured cells and pig alveolar macrophages showed that the host protein TARDBP restricts replication across multiple PRRSV-2 lineages. TARDBP binds the viral N protein and works with other host factors to mark it for degradation through autophagy."
+      },
+      "source": "Journal of virology",
+      "published_at": "2026-12-08",
+      "url": "https://doi.org/10.1128/jvi.01518-26",
+      "added_on": "2026-12-10",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43152635/"
+    },
+    {
+      "id": "doi:10.1093/bioinformatics/btag922",
+      "doi": "10.1093/bioinformatics/btag922",
+      "title": "RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations.",
+      "summary": {
+        "ja": "タンパク質やRNAの配列から、RNA結合部位と結合の強さを予測するRBP-FAMを開発した。ベンチマークとMERSコロナウイルスの酵素の事例で高い予測性能を示し、各残基の予測への寄与も示した。",
+        "zh": "研究开发了RBP-FAM，可从蛋白质或蛋白质与RNA的序列预测RNA结合位点和结合强度。它在基准数据集和MERS冠状病毒酶的案例中表现优异，并能显示各残基对预测的贡献。",
+        "tw": "研究開發了RBP-FAM，可從蛋白質或蛋白質與RNA的序列預測RNA結合位點和結合強度。它在基準資料集和MERS冠狀病毒酵素的案例中表現優異，並能顯示各殘基對預測的貢獻。",
+        "en": "Researchers developed RBP-FAM to predict RNA-binding sites and binding affinities from protein or paired protein and RNA sequences. It performed strongly on benchmark datasets and in a MERS coronavirus enzyme case study, while indicating how individual residues contributed to its predictions."
+      },
+      "source": "Bioinformatics (Oxford, England)",
+      "published_at": "2026-12-08",
+      "url": "https://doi.org/10.1093/bioinformatics/btag922",
+      "added_on": "2026-12-10",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43152659/"
+    },
+    {
+      "id": "doi:10.1111/pbi.70812",
+      "doi": "10.1111/pbi.70812",
+      "title": "An Applied Genomics Strategy to Identify Causal Mutations in Candidate Genes for Accelerating Crop Breeding.",
+      "summary": {
+        "ja": "作物の形質に関わる原因変異を、関連解析から見つけるための応用ゲノミクス戦略を提示した。遺伝子の機能を調べて候補を絞ることで、育種の精度と速度を高めることを目指している。",
+        "zh": "研究提出一种应用基因组学策略，帮助从关联分析中寻找影响作物性状的因果突变。该策略强调研究候选基因的功能，以期提高育种的准确性和速度。",
+        "tw": "研究提出一種應用基因體學策略，協助從關聯分析中尋找影響作物性狀的因果突變。該策略強調研究候選基因的功能，以期提高育種的準確性和速度。",
+        "en": "The authors present an applied genomics strategy to help identify mutations responsible for crop traits from genome-wide association studies. The strategy emphasizes examining candidate gene function, with the aim of making crop breeding more accurate and faster."
+      },
+      "source": "Plant biotechnology journal",
+      "published_at": "2026-12-08",
+      "url": "https://doi.org/10.1111/pbi.70812",
+      "added_on": "2026-12-10",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43152574/"
+    },
+    {
       "id": "doi:10.5409/wjcp.122059",
       "doi": "10.5409/wjcp.122059",
       "title": "Deciphering Kawasaki disease genetics through next-generation sequencing: A scoping review.",
@@ -1429,5 +1480,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-09T00:19:33+09:00"
+  "updated_at": "2026-12-10T01:19:30+09:00"
 }
