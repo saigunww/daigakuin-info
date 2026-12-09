@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "id": "auto:admissions:2026-12-10",
+      "date": "2026-12-10",
+      "kind": "admissions",
+      "tag": "update",
+      "target": "application",
+      "title": {
+        "ja": "出願情報を更新しました",
+        "zh": "出愿信息已更新",
+        "tw": "出願資訊已更新",
+        "en": "Admissions information updated"
+      },
+      "body": {
+        "ja": "大学公式サイトの通知・募集要項と、期限内の出願日程を確認できます。専攻・入試区分ごとの条件は原文をご確認ください。",
+        "zh": "可查看大学官网通知、募集要项及未过期的出愿日程，具体专攻、批次与要求请核对官网原文。",
+        "tw": "可查看大學官網通知、募集要項及未過期的出願日程，具體專攻、批次與要求請核對官網原文。",
+        "en": "View official university notices, guidelines and unexpired application windows. Check the source for each program and admission round."
+      }
+    },
+    {
       "id": "auto:research:2026-12-09",
       "date": "2026-12-09",
       "kind": "research",
@@ -915,11 +934,11 @@
   ],
   "source_fingerprints": {
     "research": "a324945bcd7679ed1c55a2d31bf12f6e1b1c6b5e73f8e5c2ba7f945675480921",
-    "admissions": "1b20602090a388f16ceef6def1444249551ca5ff82c621c6db57969268fceef9",
+    "admissions": "365288b28f9c7c4d9d2f0bbaa531f71a439a25f627fcf5451dee3d200cabfe4f",
     "honors": "c868eae6694b1732fe235e9ef06d5f616d81081d295876faa1ffd5bdc7efb993",
     "schedule": "266e5e5489e22df4a2e05b2c451988f1966c5d31e49ff72a7e70e89036d706f1",
     "students": "eb59868c873d941b9ad353aeadf770432318f4cee125816c2710eed7f06450c8",
     "course_flow": "7994e551c6871518ea0efd33df57770a603e3ab1f203290e7656c2b2d641655c"
   },
-  "updated_at": "2026-12-09T00:19:33+09:00"
+  "updated_at": "2026-12-10T00:19:58+09:00"
 }
