@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1186/s40814-026-01984-7",
+      "doi": "10.1186/s40814-026-01984-7",
+      "title": "Dietary Interventions during Living Kidney Donations (DILKID)-an open-label, randomized controlled pilot trial study protocol.",
+      "summary": {
+        "ja": "生体腎提供者を対象に、3種類の食事と標準食を比較する無作為化パイロット試験が計画された。実施可能性や安全性を調べ、採取した試料で保護の仕組みを探索する計画であり、結果はまだ示されていない。",
+        "zh": "研究制定了一项随机先导试验方案，在活体肾捐献者中比较三种饮食与标准饮食。试验将评估可行性和安全性，并利用采集的样本探索保护机制，目前尚未报告结果。",
+        "tw": "研究制定了一項隨機先導試驗方案，在活體腎臟捐贈者中比較三種飲食與標準飲食。試驗將評估可行性與安全性，並利用採集的樣本探索保護機制，目前尚未報告結果。",
+        "en": "Researchers designed a randomized pilot trial comparing three diets with a standard diet in living kidney donors. The trial will assess feasibility, safety, and tolerability and use collected samples to explore protective mechanisms; results are not yet reported."
+      },
+      "source": "Pilot and feasibility studies",
+      "published_at": "2026-12-10",
+      "url": "https://doi.org/10.1186/s40814-026-01984-7",
+      "added_on": "2026-12-11",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43161945/"
+    },
+    {
+      "id": "doi:10.2196/105560",
+      "doi": "10.2196/105560",
+      "title": "Curriculum-Grounded AI-Generated Practice Questions and Biochemistry Examination Performance Among First-Year Osteopathic Medical Students: Retrospective Cohort Study.",
+      "summary": {
+        "ja": "医学生の後ろ向き調査で、授業資料に基づくAI作成問題の正答率は試験成績と緩やかに関連した。利用者と非利用者の成績に有意差はなく、利用による成績向上は示されていない。",
+        "zh": "一项医学生回顾性研究发现，基于课程资料生成的AI练习题正确率与考试成绩略有相关。使用者与非使用者的成绩没有显著差异，研究不能证明平台提高了成绩。",
+        "tw": "一項醫學生回溯性研究發現，根據課程資料生成的AI練習題正確率與考試成績略有相關。使用者與非使用者的成績沒有顯著差異，研究不能證明平台提高了成績。",
+        "en": "In a retrospective study of first-year osteopathic medical students, accuracy on curriculum-based AI practice questions was modestly associated with examination scores. Scores did not differ significantly between users and nonusers, and the study cannot establish that platform use improved performance."
+      },
+      "source": "JMIR medical education",
+      "published_at": "2026-12-09",
+      "url": "https://doi.org/10.2196/105560",
+      "added_on": "2026-12-11",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43159708/"
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0364064",
+      "doi": "10.1371/journal.pone.0364064",
+      "title": "Species delimitation and Quaternary diversification in the Eupsophus vertebralis group (Anura: Alsodidae) from southern Chile.",
+      "summary": {
+        "ja": "チリ南部のカエル2種を遺伝情報と分布モデルで調べ、別種とする証拠が得られた。種の区別は分析法によって一致せず、過去の気候変動が分布と分化に影響した可能性が示された。",
+        "zh": "研究结合遗传分析和分布模型，为智利南部两种蛙属于不同物种提供了证据。不同方法对物种划分并不一致，结果提示过去的气候变化可能影响其分布与分化。",
+        "tw": "研究結合遺傳分析與分布模型，為智利南部兩種蛙屬於不同物種提供了證據。不同方法對物種劃分並不一致，結果顯示過去的氣候變化可能影響其分布與分化。",
+        "en": "Genetic analyses and distribution models provided evidence that two ground frogs from southern Chile are distinct species. Species delimitation methods did not fully agree, and the results suggest that past climate fluctuations may have influenced their ranges and divergence."
+      },
+      "source": "PloS one",
+      "published_at": "2026-12-09",
+      "url": "https://doi.org/10.1371/journal.pone.0364064",
+      "added_on": "2026-12-11",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43159415/"
+    },
+    {
       "id": "doi:10.1128/jvi.01518-26",
       "doi": "10.1128/jvi.01518-26",
       "title": "TARDBP restricts PRRSV-2 replication by targeting the N protein for K63-linked ubiquitination and autophagic degradation.",
@@ -1480,5 +1531,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-10T01:19:30+09:00"
+  "updated_at": "2026-12-11T02:20:25+09:00"
 }
