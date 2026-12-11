@@ -58,6 +58,25 @@
       }
     },
     {
+      "id": "auto:schedule:2026-12-11",
+      "date": "2026-12-11",
+      "kind": "schedule",
+      "tag": "update",
+      "target": "schedule",
+      "title": {
+        "ja": "授業時間割を更新しました",
+        "zh": "课程表已更新",
+        "tw": "課程表已更新",
+        "en": "Timetable updated"
+      },
+      "body": {
+        "ja": "2026年10月—2027年3月の授業をRoomsの最新の予定から毎時同期します。1〜3月は両期を併せて表示し、時間変更とキャンセルも反映します。",
+        "zh": "当前展示2026年10月—2027年3月的课程，每小时从Rooms同步最新安排，反映调课与取消；1—3月同时显示两期课程。",
+        "tw": "目前展示2026年10月—2027年3月的課程，每小時從Rooms同步最新安排，反映調課與取消；1—3月同時顯示兩期課程。",
+        "en": "Classes for 2026-10 to 2027-03 are synced hourly from Rooms, including time changes and cancellations. Both terms appear in January–March."
+      }
+    },
+    {
       "id": "auto:admissions:2026-12-10",
       "date": "2026-12-10",
       "kind": "admissions",
@@ -1012,9 +1031,9 @@
     "research": "2c55fc7b92794e481fdf919a3972586e429e8d59c8bb11bb9edc67c0aa6a423b",
     "admissions": "e631fdfeccd664d04762a3b7e327a57180f64c34be4948dff5fc6a9c1c6effdf",
     "honors": "493e6fae2f03c57621e4a85c427501e9603821cd7c0bc17995c1e8472f6c1e9b",
-    "schedule": "266e5e5489e22df4a2e05b2c451988f1966c5d31e49ff72a7e70e89036d706f1",
+    "schedule": "aabb6c6c0a394df57486a58c41e16bea83c9c47a5216a27a0e358ac6650fee64",
     "students": "eb59868c873d941b9ad353aeadf770432318f4cee125816c2710eed7f06450c8",
     "course_flow": "7994e551c6871518ea0efd33df57770a603e3ab1f203290e7656c2b2d641655c"
   },
-  "updated_at": "2026-12-11T12:30:23+09:00"
+  "updated_at": "2026-12-11T15:18:18+09:00"
 }

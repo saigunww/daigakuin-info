@@ -2,12 +2,12 @@
   "source_type": "rooms_schedule",
   "coverage_start": "2026-10-01",
   "coverage_end": "2027-04-01",
-  "last_success_at": "2026-12-11T14:18:14+09:00",
-  "last_attempt_at": "2026-12-11T14:18:14+09:00",
+  "last_success_at": "2026-12-11T15:18:14+09:00",
+  "last_attempt_at": "2026-12-11T15:18:14+09:00",
   "sync_status": "ok",
   "sync_interval_minutes": 60,
   "metadata_status": "ok",
-  "metadata_checked_at": "2026-12-11T14:18:14+09:00",
+  "metadata_checked_at": "2026-12-11T15:18:14+09:00",
   "items": [
     {
       "course": "26年10月期生物学 入门课程",
@@ -919,19 +919,6 @@
       "metadata_basis": "excel"
     },
     {
-      "course": "26年冬季化学 有机化学过去问课程",
-      "date": "2026-12-20",
-      "start_time": "18:00",
-      "end_time": "21:00",
-      "weekday": 6,
-      "group": "chem",
-      "status": "scheduled",
-      "session": "2",
-      "topic": "過去問 - 有機方向 - 内諾による",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
-    },
-    {
       "course": "26年冬季化学 无机物化过去问课程",
       "date": "2026-12-21",
       "start_time": "18:00",
@@ -1075,6 +1062,19 @@
       "metadata_basis": "excel"
     },
     {
+      "course": "26年冬季化学 有机化学过去问课程",
+      "date": "2027-01-10",
+      "start_time": "18:00",
+      "end_time": "21:00",
+      "weekday": 6,
+      "group": "chem",
+      "status": "scheduled",
+      "session": "2",
+      "topic": "過去問 - 有機方向 - 内諾による",
+      "format": "ハイブリッド",
+      "metadata_basis": "excel"
+    },
+    {
       "course": "26年冬季化学 无机物化过去问课程",
       "date": "2027-01-11",
       "start_time": "18:00",
@@ -1127,5 +1127,5 @@
       "metadata_basis": "excel"
     }
   ],
-  "updated_at": "2026-12-11T14:18:14+09:00"
+  "updated_at": "2026-12-11T15:18:14+09:00"
 }
