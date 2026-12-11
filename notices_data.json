@@ -39,6 +39,25 @@
       }
     },
     {
+      "id": "auto:honors:2026-12-11",
+      "date": "2026-12-11",
+      "kind": "honors",
+      "tag": "update",
+      "target": "honor",
+      "title": {
+        "ja": "合格実績を更新しました",
+        "zh": "合格榜已更新",
+        "tw": "合格榜已更新",
+        "en": "Admission results updated"
+      },
+      "body": {
+        "ja": "合格実績ポスター計90枚を掲載しています。入学年度・専門分野を選ぶと、大学別の合格件数と該当ポスターを確認できます。同一の合格記録は重複集計しません。",
+        "zh": "合格榜现有90张海报，选择入学年度和专业，即可查看各大学合格份数及对应海报。统计与登记表核对，同一录取不重复计数。",
+        "tw": "合格榜現有90張海報，選擇入學年度和專業，即可查看各大學合格份數及對應海報。統計與登記表核對，同一錄取不重複計數。",
+        "en": "The gallery contains 90 admission posters. Select an entry year and field to see university counts and matching posters. Source-sheet records and posters are reconciled so that the same offer is counted once."
+      }
+    },
+    {
       "id": "auto:admissions:2026-12-10",
       "date": "2026-12-10",
       "kind": "admissions",
@@ -992,10 +1011,10 @@
   "source_fingerprints": {
     "research": "2c55fc7b92794e481fdf919a3972586e429e8d59c8bb11bb9edc67c0aa6a423b",
     "admissions": "e631fdfeccd664d04762a3b7e327a57180f64c34be4948dff5fc6a9c1c6effdf",
-    "honors": "c868eae6694b1732fe235e9ef06d5f616d81081d295876faa1ffd5bdc7efb993",
+    "honors": "493e6fae2f03c57621e4a85c427501e9603821cd7c0bc17995c1e8472f6c1e9b",
     "schedule": "266e5e5489e22df4a2e05b2c451988f1966c5d31e49ff72a7e70e89036d706f1",
     "students": "eb59868c873d941b9ad353aeadf770432318f4cee125816c2710eed7f06450c8",
     "course_flow": "7994e551c6871518ea0efd33df57770a603e3ab1f203290e7656c2b2d641655c"
   },
-  "updated_at": "2026-12-11T02:20:25+09:00"
+  "updated_at": "2026-12-11T12:30:23+09:00"
 }
