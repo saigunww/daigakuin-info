@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1093/reprod/xaag157",
+      "doi": "10.1093/reprod/xaag157",
+      "title": "Cellular adaptation to heat stress in preimplantation embryos: an integrated framework linking stress sensing, organelle communication, and developmental programming.",
+      "summary": {
+        "ja": "この総説は、哺乳類の着床前胚が熱ストレスに応答する仕組みを、細胞内の連携として整理した。ストレスの感知から発生能力への影響までを結ぶ枠組みを提案し、実証された仕組みと仮説を区別した。",
+        "zh": "这篇综述梳理了哺乳动物着床前胚胎对热应激的反应，强调细胞内各部分的协作。作者提出从应激感知到发育能力变化的整体框架，并区分了已有实验证据和新兴假说。",
+        "tw": "這篇綜述整理了哺乳動物著床前胚胎對熱緊迫的反應，強調細胞內各部分的協作。作者提出從緊迫感知到發育能力變化的整體架構，並區分已有實驗證據和新興假說。",
+        "en": "This review brought together research on how mammalian preimplantation embryos respond to heat stress, emphasizing communication among parts of the cell. It proposed a framework linking stress sensing and adaptation to developmental competence, while distinguishing experimentally established mechanisms from emerging hypotheses."
+      },
+      "source": "Reproduction (Cambridge, England)",
+      "published_at": "2026-12-11",
+      "url": "https://doi.org/10.1093/reprod/xaag157",
+      "added_on": "2026-12-12",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43167990/"
+    },
+    {
+      "id": "doi:10.1093/bioinformatics/btag910",
+      "doi": "10.1093/bioinformatics/btag910",
+      "title": "CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework.",
+      "summary": {
+        "ja": "研究者は、非天然アミノ酸を含む環状ペプチドの構造予測と設計を行うモデルを開発した。17例の評価で平均構造誤差が最も小さく、標的結合の設計も少数例とシミュレーションで検討した。",
+        "zh": "研究者开发了预测和设计含非天然氨基酸环肽的模型，在17个环肽的测试中取得最低平均结构误差。少量设计案例和分子动力学模拟为其预测的结合结构提供了初步支持。",
+        "tw": "研究者開發了預測及設計含非天然胺基酸環肽的模型，在17個環肽的測試中取得最低平均結構誤差。少量設計案例與分子動力學模擬為其預測的結合結構提供了初步支持。",
+        "en": "Researchers developed a model to predict and design cyclic peptides containing non-canonical amino acids, achieving the lowest average structural error in a benchmark of 17 peptides. A small design benchmark and molecular dynamics simulations provided preliminary support for its proposed binding structures."
+      },
+      "source": "Bioinformatics (Oxford, England)",
+      "published_at": "2026-12-11",
+      "url": "https://doi.org/10.1093/bioinformatics/btag910",
+      "added_on": "2026-12-12",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43168463/"
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00635",
+      "doi": "10.1021/acssynbio.6c00635",
+      "title": "Barcoded-Plasmid DNA Library Construction for Recording Cell Lineage Tracing Enabled by a Scalable and Modular Biofoundry-Based Automated Robotic Pipeline.",
+      "summary": {
+        "ja": "研究者は、磁気ビーズとロボットを使い、プラスミドDNAを自動回収する工程を開発した。作製した細胞系譜追跡用ライブラリは配列解析で検証され、培養細胞への導入とウイルス粒子の産生に使用できた。",
+        "zh": "研究者利用磁珠和机器人开发了自动提取质粒DNA的流程，并构建了用于细胞谱系追踪的条形码文库。测序验证了该文库，提取的DNA可用于培养细胞转染、病毒颗粒生产和另一种细胞的转导。",
+        "tw": "研究者利用磁珠和機器人開發了自動提取質體DNA的流程，並建立用於細胞譜系追蹤的條碼文庫。定序驗證了該文庫，提取的DNA可用於培養細胞轉染、病毒顆粒製造及另一種細胞的轉導。",
+        "en": "Researchers developed a robotic magnetic-bead workflow for isolating plasmid DNA and used it to build a barcoded library for cell lineage tracing. Sequencing validated the library, and the recovered DNA supported cultured-cell transfection, lentiviral particle production and transduction of another cell line."
+      },
+      "source": "ACS synthetic biology",
+      "published_at": "2026-12-11",
+      "url": "https://doi.org/10.1021/acssynbio.6c00635",
+      "added_on": "2026-12-12",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43168083/"
+    },
+    {
       "id": "doi:10.1186/s40814-026-01984-7",
       "doi": "10.1186/s40814-026-01984-7",
       "title": "Dietary Interventions during Living Kidney Donations (DILKID)-an open-label, randomized controlled pilot trial study protocol.",
@@ -1531,5 +1582,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-11T02:20:25+09:00"
+  "updated_at": "2026-12-12T01:19:23+09:00"
 }

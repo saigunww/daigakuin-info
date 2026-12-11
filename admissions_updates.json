@@ -864,9 +864,9 @@
         26
       ],
       "title": "入試案内・募集要項 | 東京大学大学院農学生命科学研究科・農学部",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "changed_on": "2026-11-12",
-      "status": "unavailable",
+      "status": "ok",
       "fingerprint": "7d5f70c27f43284df5abcd18dd42a59f7f375fdc8ef8243d580f717539af4272",
       "notices": [
         {
@@ -894,9 +894,7 @@
           "url": "https://www.a.u-tokyo.ac.jp/wp-content/uploads/gstudents/ce11fd87e6978e59b8a9d93271c3459e-2.docx"
         }
       ],
-      "application_windows": [],
-      "attempted_on": "2026-12-12",
-      "error": "ReadTimeout"
+      "application_windows": []
     },
     {
       "url": "https://www.kais.kyoto-u.ac.jp/japanese/master/div_adm_info/",
@@ -2572,5 +2570,5 @@
       "application_windows": []
     }
   ],
-  "updated_at": "2026-12-12T00:17:32+09:00"
+  "updated_at": "2026-12-12T01:17:54+09:00"
 }
