@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.4103/aam.aam_666_26",
+      "doi": "10.4103/aam.aam_666_26",
+      "title": "Successful Conservative Management of High β-human Chorionic Gonadotropin Tubal Ectopic Pregnancy Using Multidose Methotrexate with Adjunctive Letrozole.",
+      "summary": {
+        "ja": "血行動態が安定し、治療前の血中β-hCG値が著しく高い卵管妊娠の患者1人を、メトトレキサートの複数回投与とレトロゾールの併用で治療できた。血液検査と超音波検査を繰り返し、その経過をもとに薬物治療の継続を判断した。",
+        "zh": "一名血流动力学稳定、治疗前血清β-hCG水平显著升高的输卵管妊娠患者，经多次给予甲氨蝶呤并辅以来曲唑后成功接受了保守治疗。连续血液检测和超声检查的结果支持继续用药。",
+        "tw": "一名血流動力學穩定、治療前血清β-hCG濃度顯著升高的輸卵管妊娠患者，經多次給予甲氨蝶呤並輔以來曲唑後成功接受了保守治療。連續血液檢測和超音波檢查的結果支持繼續用藥。",
+        "en": "A hemodynamically stable patient with a tubal ectopic pregnancy and markedly elevated baseline β-hCG was successfully treated with multiple doses of methotrexate plus letrozole. Serial blood tests and ultrasound findings supported the decision to continue medical management in this case."
+      },
+      "source": "Annals of African medicine",
+      "published_at": "2026-12-11",
+      "url": "https://doi.org/10.4103/aam.aam_666_26",
+      "added_on": "2026-12-13",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43171406/"
+    },
+    {
+      "id": "doi:10.1021/acs.orglett.6c04578",
+      "doi": "10.1021/acs.orglett.6c04578",
+      "title": "Epoxide Deoxygenation via Bioinspired Vitamin B12 Catalysis.",
+      "summary": {
+        "ja": "研究チームは、加熱・光照射下でビタミンB12を触媒とし、亜鉛と塩化アンモニウムを用いて、20分未満でエポキシドをアルケンに変換した。実験結果は、天然の酵素反応をヒントにしたラジカル機構の仮説と一致した。",
+        "zh": "在加热和光照下，研究团队用维生素B12作催化剂，并加入锌和氯化铵，在不到20分钟内将环氧化物转化为烯烃。实验结果与一种受天然酶反应启发的自由基机制相符。",
+        "tw": "在加熱和光照下，研究團隊用維生素B12作為催化劑，並加入鋅和氯化銨，在不到20分鐘內將環氧化物轉化為烯烴。實驗結果與一種受天然酵素反應啟發的自由基機制相符。",
+        "en": "Using heat and light with zinc and ammonium chloride, the researchers showed that vitamin B12 catalyzed the conversion of epoxides to alkenes in under 20 minutes. The results were consistent with a proposed radical mechanism inspired by a naturally occurring enzyme."
+      },
+      "source": "Organic letters",
+      "published_at": "2026-12-12",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04578",
+      "added_on": "2026-12-13",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43173159/"
+    },
+    {
+      "id": "doi:10.1021/acs.jafc.6c10766",
+      "doi": "10.1021/acs.jafc.6c10766",
+      "title": "Conformational Biasing-Based iCASE Engineering Enhances the Stability and Activity of Protein Glutaminase.",
+      "summary": {
+        "ja": "研究チームは、祖先配列の復元と機械学習を使った選抜を組み合わせ、活性と安定性を高めたプロテイングルタミナーゼを得た。最良の変異体で処理した分離大豆タンパク質は、復元した祖先型酵素で処理した場合より溶解性が47.59%高かった。",
+        "zh": "研究团队结合祖先序列重建与机器学习辅助筛选，获得了活性和稳定性更高的蛋白质谷氨酰胺酶变体。用表现最佳的变体处理大豆分离蛋白后，其溶解性比用重建的祖先型酶处理时高47.59%。",
+        "tw": "研究團隊結合祖先序列重建與機器學習輔助篩選，獲得了活性和穩定性更高的蛋白質麩醯胺酸酶變體。以表現最佳的變體處理大豆分離蛋白後，其溶解性比用重建的祖先型酵素處理時高47.59%。",
+        "en": "The researchers combined ancestral sequence reconstruction with machine learning–assisted screening to obtain protein glutaminase variants with improved activity and stability. Soy protein isolate treated with the best variant was 47.59% more soluble than soy protein isolate treated with the reconstructed ancestral enzyme."
+      },
+      "source": "Journal of agricultural and food chemistry",
+      "published_at": "2026-12-11",
+      "url": "https://doi.org/10.1021/acs.jafc.6c10766",
+      "added_on": "2026-12-13",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43171150/"
+    },
+    {
       "id": "doi:10.1093/reprod/xaag157",
       "doi": "10.1093/reprod/xaag157",
       "title": "Cellular adaptation to heat stress in preimplantation embryos: an integrated framework linking stress sensing, organelle communication, and developmental programming.",
@@ -1582,5 +1633,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-12T01:19:23+09:00"
+  "updated_at": "2026-12-13T00:18:52+09:00"
 }
