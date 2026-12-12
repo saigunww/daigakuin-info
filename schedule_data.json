@@ -2,12 +2,12 @@
   "source_type": "rooms_schedule",
   "coverage_start": "2026-10-01",
   "coverage_end": "2027-04-01",
-  "last_success_at": "2026-12-12T11:17:32+09:00",
-  "last_attempt_at": "2026-12-12T11:17:32+09:00",
+  "last_success_at": "2026-12-12T12:17:57+09:00",
+  "last_attempt_at": "2026-12-12T12:17:57+09:00",
   "sync_status": "ok",
   "sync_interval_minutes": 60,
   "metadata_status": "ok",
-  "metadata_checked_at": "2026-12-12T11:17:32+09:00",
+  "metadata_checked_at": "2026-12-12T12:17:57+09:00",
   "items": [
     {
       "course": "26年10月期生物学 入门课程",
@@ -43,10 +43,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "1",
-      "topic": "理学生物 - 生物化学 - 糖代謝関連",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 有机化学课程",
@@ -69,10 +68,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "1",
-      "topic": "医薬生物  - 分子細胞生物学 - 細胞膜構造、低分子の膜輸送と膜の電気的性質",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期生物学 食品工学课程",
@@ -82,10 +80,9 @@
       "weekday": 1,
       "group": "bio",
       "status": "scheduled",
-      "session": "1",
-      "topic": "食品工学 - 主要な食品成分(水、タンパク質、脂質、糖質等)の構造",
-      "format": "オンライン",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 分析化学课程",
@@ -146,10 +143,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "2",
-      "topic": "理学生物 - 生物化学 - 脂質代謝関連",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 有机化学课程",
@@ -172,10 +168,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "2",
-      "topic": "医薬生物  - 分子細胞生物学 - 細胞内区画とタンパク質選別",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期生物学 生物AI课程",
@@ -185,10 +180,9 @@
       "weekday": 0,
       "group": "bio",
       "status": "scheduled",
-      "session": "2",
-      "topic": "生物AI -  関数の実装,ニューラルネットワーク,データから学習する",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 必修课程",
@@ -211,10 +205,9 @@
       "weekday": 1,
       "group": "bio",
       "status": "scheduled",
-      "session": "2",
-      "topic": "食品工学 - 食品化学的・生化学的特性",
-      "format": "オンライン",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 分析化学课程",
@@ -263,10 +256,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "3",
-      "topic": "理学生物 - 生物化学 - アミノ酸代謝関連",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期生物学 医药生物课程",
@@ -276,10 +268,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "3",
-      "topic": "医薬生物  - 分子細胞生物学 - 細胞内運送システム",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期生物学 生物AI课程",
@@ -289,10 +280,9 @@
       "weekday": 0,
       "group": "bio",
       "status": "scheduled",
-      "session": "3",
-      "topic": "生物AI - pyTorchでニューラルネットワークの実装、 画像の分類、転移学習",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 必修课程",
@@ -315,10 +305,9 @@
       "weekday": 1,
       "group": "bio",
       "status": "scheduled",
-      "session": "3",
-      "topic": "食品工学 - 食品成分間相互作用",
-      "format": "オンライン",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 分析化学课程",
@@ -367,10 +356,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "4",
-      "topic": "理学生物 - 生物化学 - ヌクレオチド代謝関連",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期生物学 医药生物课程",
@@ -380,10 +368,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "4",
-      "topic": "医薬生物  - 分子細胞生物学 - エネルギー変換、ミトコンドリアと葉緑体",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期生物学 生物AI课程",
@@ -393,10 +380,9 @@
       "weekday": 0,
       "group": "bio",
       "status": "scheduled",
-      "session": "4",
-      "topic": "生物AI -バッチ処理システム、CNN・VGG16・Transfomerモデル",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 必修课程",
@@ -419,10 +405,9 @@
       "weekday": 1,
       "group": "bio",
       "status": "scheduled",
-      "session": "4",
-      "topic": "食品工学 - 食品の変質・劣化",
-      "format": "オンライン",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 分析化学课程",
@@ -471,10 +456,9 @@
       "weekday": 0,
       "group": "bio",
       "status": "scheduled",
-      "session": "1",
-      "topic": "生物AI - バイオインフォマティクス概観",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期生物学 食品工学课程",
@@ -484,10 +468,9 @@
       "weekday": 1,
       "group": "bio",
       "status": "scheduled",
-      "session": "5",
-      "topic": "食品工学 - 食品添加物、味成分と味覚、加工・物性機能",
-      "format": "オンライン",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期生物学 必修课程",
@@ -523,10 +506,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "6",
-      "topic": "理学生物 - 細胞の研究法 - 遺伝子のノックダウン、ノックイン技術、免疫沈降法(IP)",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 有机化学课程",
@@ -549,10 +531,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "6",
-      "topic": "医薬生物  - 分子細胞生物学 - 細胞連結と細胞外基質",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 必修课程",
@@ -575,10 +556,9 @@
       "weekday": 1,
       "group": "bio",
       "status": "scheduled",
-      "session": "6",
-      "topic": "食品工学 - 生体調節機能、機能性食品",
-      "format": "オンライン",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 无机物化课程",
@@ -614,10 +594,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "7",
-      "topic": "理学生物 - 細胞の研究法 - RT-qPCR、SDS-PAGE、WB",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 有机化学课程",
@@ -640,10 +619,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "7",
-      "topic": "医薬生物  - 分子細胞生物学 - 細胞周期と細胞死",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 必修课程",
@@ -666,10 +644,9 @@
       "weekday": 1,
       "group": "bio",
       "status": "scheduled",
-      "session": "7",
-      "topic": "食品工学 - ニュートリゲノミクス、食の安全性",
-      "format": "オンライン",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 无机物化课程",
@@ -705,10 +682,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "8",
-      "topic": "理学生物 - 細胞の研究法 - NGS(DNA-seq, RNA-seq)",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期生物学 医药生物课程",
@@ -718,10 +694,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "8",
-      "topic": "医薬生物  - 分子細胞生物学 - がん、免疫",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期化学 无机物化课程",
@@ -822,10 +797,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "5",
-      "topic": "理学生物 - 細胞の研究法 - 遺伝子組み換え技術、遺伝子増幅技術、RNAとタンパク質精製",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年10月期生物学 医药生物课程",
@@ -835,10 +809,9 @@
       "weekday": 6,
       "group": "bio",
       "status": "scheduled",
-      "session": "5",
-      "topic": "医薬生物  - 分子細胞生物学 - 細胞シグナル、細胞骨格",
-      "format": "ハイブリッド",
-      "metadata_basis": "excel"
+      "session": "",
+      "topic": "",
+      "format": ""
     },
     {
       "course": "26年冬季化学 有机化学过去问课程",
@@ -1127,5 +1100,5 @@
       "metadata_basis": "excel"
     }
   ],
-  "updated_at": "2026-12-12T11:17:32+09:00"
+  "updated_at": "2026-12-12T12:17:57+09:00"
 }
