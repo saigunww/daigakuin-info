@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1094/mpmi-10-26-0118-fi",
+      "doi": "10.1094/mpmi-10-26-0118-fi",
+      "title": "Expanding the Immune Repertoire: Discovery, Transfer and Engineering of Plant PRRs.",
+      "summary": {
+        "ja": "この総説は、植物の免疫受容体を別の植物種に移したり改変したりして、作物が認識できる病原体の範囲を広げる研究を整理した。複数の受容体を組み合わせる可能性を示し、移植先での免疫シグナルの伝達や、植物の生育への影響を課題に挙げた。",
+        "zh": "这篇综述梳理了跨植物物种转移或改造免疫受体的研究，探讨如何扩大作物能识别的病原体范围。文章指出，组合不同受体有望增强作物抗病性，而受体能否在新宿主中传递防御信号、是否影响植物生长，仍是重要问题。",
+        "tw": "這篇綜述整理了跨植物物種轉移或改造免疫受體的研究，探討如何擴大作物能辨識的病原體範圍。文章指出，組合不同受體有望提升作物的抗病性，而受體能否在新宿主中傳遞防禦訊號、是否影響植物生長，仍是重要問題。",
+        "en": "This review brings together studies on transferring or modifying plant immune receptors to help crops recognize more kinds of pathogens. It highlights the potential of combining receptors and identifies open questions about whether they can trigger defenses in a new host and how they might affect plant growth."
+      },
+      "source": "Molecular plant-microbe interactions : MPMI",
+      "published_at": "2026-12-12",
+      "url": "https://doi.org/10.1094/mpmi-10-26-0118-fi",
+      "added_on": "2026-12-14",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43179499/"
+    },
+    {
+      "id": "doi:10.1021/acs.joc.6c02596",
+      "doi": "10.1021/acs.joc.6c02596",
+      "title": "Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process.",
+      "summary": {
+        "ja": "研究チームは、可視光と銅触媒を使い、アルケンをつないだヨウ化アリールからアルコキシアミンを作る方法を開発した。穏やかな条件でさまざまな原料から良好な収率で生成物が得られ、アルコールなどに変換できた。",
+        "zh": "研究团队利用可见光和铜催化剂，将带有烯烃侧链的芳基碘化物转化为烷氧基胺。该反应在温和条件下适用于多种原料，并能以良好收率获得可进一步转化为醇等化合物的产物。",
+        "tw": "研究團隊利用可見光和銅催化劑，將帶有烯烴側鏈的芳基碘化物轉化為烷氧基胺。這項反應在溫和條件下適用於多種原料，並能以良好收率取得可進一步轉化為醇類等化合物的產物。",
+        "en": "The researchers used visible light and a copper catalyst to make alkoxyamines from aryl iodides with attached alkene groups. The reaction worked under mild conditions with a range of starting materials and gave good yields of products that can be converted into alcohols and other compounds."
+      },
+      "source": "The Journal of organic chemistry",
+      "published_at": "2026-12-14",
+      "url": "https://doi.org/10.1021/acs.joc.6c02596",
+      "added_on": "2026-12-14",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43171728/"
+    },
+    {
+      "id": "doi:10.1093/cvr/cvag289",
+      "doi": "10.1093/cvr/cvag289",
+      "title": "Cardiac B cells: phenotypes, spatiotemporal heterogeneity and pathophysiological function.",
+      "summary": {
+        "ja": "この総説は、心臓にいる免疫細胞の一種であるB細胞について、どのようなタイプがあり、その分布が場所や時期によってどう異なるかを整理した。正常な心臓や心臓の病気でB細胞が果たす役割について、これまでに分かったことと残された課題をまとめた。",
+        "zh": "这篇综述梳理了心脏中不同类型的B细胞，以及这些免疫细胞在不同部位和时期的分布差异。文章总结了B细胞在心脏正常运作和疾病中可能发挥的作用，并指出目前的证据仍有哪些局限。",
+        "tw": "這篇綜述整理了心臟中不同類型的B細胞，以及這些免疫細胞在不同部位和時期的分布差異。文章總結了B細胞在心臟正常運作和疾病中可能扮演的角色，並指出現有證據的局限。",
+        "en": "This review summarizes the types of B cells found in the heart and how these immune cells vary by location and over time. It brings together evidence on their roles in normal heart function and disease and identifies gaps in what is known."
+      },
+      "source": "Cardiovascular research",
+      "published_at": "2026-12-12",
+      "url": "https://doi.org/10.1093/cvr/cvag289",
+      "added_on": "2026-12-14",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43177759/"
+    },
+    {
       "id": "doi:10.4103/aam.aam_666_26",
       "doi": "10.4103/aam.aam_666_26",
       "title": "Successful Conservative Management of High β-human Chorionic Gonadotropin Tubal Ectopic Pregnancy Using Multidose Methotrexate with Adjunctive Letrozole.",
@@ -1633,5 +1684,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-13T00:18:52+09:00"
+  "updated_at": "2026-12-14T00:20:08+09:00"
 }
