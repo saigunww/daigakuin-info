@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1007/s11250-026-05534-4",
+      "doi": "10.1007/s11250-026-05534-4",
+      "title": "Genomic inbreeding and its impacts on key traits in Simmental cattle: evidence from runs of homozygosity.",
+      "summary": {
+        "ja": "トルコの乳肉兼用シンメンタール種の雌牛を調べたところ、ゲノムから近交度を推定する二つの方法はよく一致した。近交度が高い牛ほど、305日間の乳量が少なく、初産時の月齢が高い傾向がみられた。",
+        "zh": "研究分析了土耳其乳肉兼用西门塔尔母牛的基因组，发现两种估算近交程度的方法所得结果高度一致。基因组近交程度较高与305天产奶量较低和首次产犊年龄较大有关。",
+        "tw": "研究分析了土耳其乳肉兼用西門塔爾母牛的基因組，發現兩種估算近交程度的方法所得結果高度一致。基因組近交程度較高與305天泌乳量較低和首次分娩年齡較大有關。",
+        "en": "In Türkiye’s dual-purpose Simmental cows, two methods for estimating inbreeding from stretches of matching DNA showed close agreement. Higher genomic inbreeding was associated with lower 305-day milk yield and older age at first calving."
+      },
+      "source": "Tropical animal health and production",
+      "published_at": "2026-12-14",
+      "url": "https://doi.org/10.1007/s11250-026-05534-4",
+      "added_on": "2026-12-15",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43181634/"
+    },
+    {
+      "id": "doi:10.1021/acsnano.6c17636",
+      "doi": "10.1021/acsnano.6c17636",
+      "title": "Building Single-Atom Catalysts on Oxide Supports: From Rational Synthesis to Atomic-Scale Characterization and Functional Catalysis.",
+      "summary": {
+        "ja": "この総説は、酸化物に担持した単原子触媒の合成法と構造解析法を比較し、酸化物の組成や欠陥が金属原子の固定と反応性にどう関わるかを整理した。熱触媒と電極触媒の事例から、反応中の構造変化によって実際に働く部位の特定が難しくなることを示した。",
+        "zh": "这篇综述比较了氧化物负载单原子催化剂的制备和表征方法，梳理了氧化物的组成与缺陷如何影响金属原子的固定和反应活性。热催化和电催化实例表明，反应中的结构变化会增加确认实际活性位点的难度。",
+        "tw": "這篇綜述比較了氧化物負載單原子觸媒的製備與表徵方法，整理了氧化物的組成與缺陷如何影響金屬原子的固定與反應活性。熱催化與電催化實例顯示，反應中的結構變化會增加確認實際活性位點的難度。",
+        "en": "The review compares ways to make and characterize single-atom catalysts on oxides, explaining how oxide composition and defects influence where metal atoms bind and how they react. Examples from thermal catalysis and electrocatalysis show how structural changes during reactions can make the active sites difficult to identify."
+      },
+      "source": "ACS nano",
+      "published_at": "2026-12-14",
+      "url": "https://doi.org/10.1021/acsnano.6c17636",
+      "added_on": "2026-12-15",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43181473/"
+    },
+    {
+      "id": "doi:10.1177/08850666261512737",
+      "doi": "10.1177/08850666261512737",
+      "title": "Development and Internal Validation of an Early Sepsis Identification Model in the Intensive Care Unit Based on Heparin-Binding Protein, Procalcitonin, and Routine Clinical Indicators.",
+      "summary": {
+        "ja": "単施設の後ろ向き研究で、血液検査と臓器障害スコアを用い、集中治療室の入室初日に記録された敗血症をスコア単独よりよく識別できた。内部検証で勾配ブースティングとロジスティック回帰の識別性能に有意差はなく、外部検証が必要である。",
+        "zh": "这项单中心回顾性研究发现，结合血液检测和器官功能评分，比单用评分更能识别重症监护入院首日有记录的脓毒症病例。内部验证中，梯度提升与逻辑回归的区分能力无显著差异，仍需外部验证。",
+        "tw": "這項單中心回溯性研究發現，結合血液檢驗與器官功能評分，比單用評分更能辨識入住加護病房首日有紀錄的敗血症病例。內部驗證中，梯度提升與邏輯斯迴歸的區辨能力無顯著差異，仍需外部驗證。",
+        "en": "In a single-center retrospective study, combining blood tests with an organ dysfunction score identified sepsis documented on the first day of intensive care better than the score alone. Internal validation found no statistically significant difference in discrimination between gradient boosting and logistic regression, and external validation is still needed."
+      },
+      "source": "Journal of intensive care medicine",
+      "published_at": "2026-12-13",
+      "url": "https://doi.org/10.1177/08850666261512737",
+      "added_on": "2026-12-15",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43181050/"
+    },
+    {
       "id": "doi:10.1094/mpmi-10-26-0118-fi",
       "doi": "10.1094/mpmi-10-26-0118-fi",
       "title": "Expanding the Immune Repertoire: Discovery, Transfer and Engineering of Plant PRRs.",
@@ -1684,5 +1735,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-14T00:20:08+09:00"
+  "updated_at": "2026-12-15T00:19:09+09:00"
 }
