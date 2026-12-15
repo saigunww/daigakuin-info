@@ -1445,8 +1445,8 @@
       "dEn": "理工学研究科",
       "mEn": "応用化学専攻",
       "coEn": "Master",
-      "source_checked_on": "2026-12-14",
-      "source_status": "unavailable"
+      "source_checked_on": "2026-12-15",
+      "source_status": "ok"
     },
     {
       "id": 71,
@@ -2050,5 +2050,5 @@
     }
   ],
   "source_type": "university_official",
-  "updated_at": "2026-12-15T00:18:12+09:00"
+  "updated_at": "2026-12-15T10:18:23+09:00"
 }

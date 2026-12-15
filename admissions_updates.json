@@ -2195,9 +2195,9 @@
         70
       ],
       "title": "入試情報(大学院) | 日大理工学部",
-      "checked_on": "2026-12-14",
+      "checked_on": "2026-12-15",
       "changed_on": "2026-11-12",
-      "status": "unavailable",
+      "status": "ok",
       "fingerprint": "cda9d6f60b9152c138b8a40ecd55ad5c343aff0d821a8e55d85d8e21386401ef",
       "notices": [
         {
@@ -2205,9 +2205,7 @@
           "url": "https://www.nihon-u.ac.jp/admission_info/application/international/"
         }
       ],
-      "application_windows": [],
-      "attempted_on": "2026-12-15",
-      "error": "ReadTimeout"
+      "application_windows": []
     },
     {
       "url": "https://www.chem.s.u-tokyo.ac.jp/chem_graduate/mastersprogram.html",
@@ -2572,5 +2570,5 @@
       "application_windows": []
     }
   ],
-  "updated_at": "2026-12-15T00:18:12+09:00"
+  "updated_at": "2026-12-15T10:18:23+09:00"
 }
