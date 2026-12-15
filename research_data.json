@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1093/molbev/msag319",
+      "doi": "10.1093/molbev/msag319",
+      "title": "Mitochondrial DNA Mutations as Determinants of Cellular Fitness in the Single-Cell Era.",
+      "summary": {
+        "ja": "著者らは、細胞内のミトコンドリアDNA分子間の競争と、組織内の細胞間の選択を区別する枠組みを提案した。単一細胞データで変異と細胞の状態を結びつけられる一方、どの変異が細胞の機能に影響するかを見極める課題が残る。",
+        "zh": "作者提出一个框架，区分细胞内线粒体DNA分子之间的竞争与组织内细胞之间的选择。单细胞数据能揭示突变与细胞状态的关联，但哪些突变会影响细胞功能仍有待验证。",
+        "tw": "作者提出一套架構，區分細胞內粒線體DNA分子之間的競爭與組織內細胞之間的選擇。單細胞資料能揭示突變與細胞狀態的關聯，但哪些突變會影響細胞功能仍有待驗證。",
+        "en": "The authors proposed a framework that distinguishes competition among mitochondrial DNA molecules within cells from selection among cells in tissues. Single-cell data can link mutations to cell states, but determining which mutations affect cell function remains a challenge."
+      },
+      "source": "Molecular biology and evolution",
+      "published_at": "2026-12-15",
+      "url": "https://doi.org/10.1093/molbev/msag319",
+      "added_on": "2026-12-16",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43188740/"
+    },
+    {
+      "id": "doi:10.1093/genetics/iyag344",
+      "doi": "10.1093/genetics/iyag344",
+      "title": "David Botstein, renaissance geneticist.",
+      "summary": {
+        "ja": "この論考は、ボットスタインのファージP22研究が細菌のトランスポゾンTn10の発見につながった経緯と、酵母の遺伝学における業績を振り返った。DNA配列の個人差を使って遺伝子の位置を調べる彼の発想は、ヒトの形質や疾患に関わる遺伝子の特定を進めた。",
+        "zh": "这篇回顾介绍了博特斯坦如何通过研究噬菌体P22推动细菌转座子Tn10的发现，以及他对酵母遗传学的贡献。他提出利用个体间的DNA序列差异进行遗传定位，推动了人类性状和疾病相关基因的鉴定。",
+        "tw": "這篇回顧介紹了鮑特斯坦如何透過研究噬菌體P22促成細菌轉位子Tn10的發現，以及他對酵母菌遺傳學的貢獻。他提出利用個體間的DNA序列差異進行遺傳定位，促進了人類性狀和疾病相關基因的辨識。",
+        "en": "This retrospective describes how David Botstein’s research on bacteriophage P22 led to the discovery of the bacterial transposon Tn10 and reviews his contributions to yeast genetics. His proposal to map genes using DNA sequence variation helped researchers identify genes underlying human traits and diseases."
+      },
+      "source": "Genetics",
+      "published_at": "2026-12-15",
+      "url": "https://doi.org/10.1093/genetics/iyag344",
+      "added_on": "2026-12-16",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43189079/"
+    },
+    {
+      "id": "doi:10.1093/eurheartj/ehag1000",
+      "doi": "10.1093/eurheartj/ehag1000",
+      "title": "Polygenic risk scores for cardiovascular disease: towards precision medicine.",
+      "summary": {
+        "ja": "この総説は、一般的な遺伝的変異をまとめた多遺伝子リスクスコアが、心血管疾患のリスク評価にどの程度役立つかを検討した。冠動脈疾患ではリスクを高める指標として診療指針に盛り込まれたが、診療での有用性は試験で検証が始まった段階にある。",
+        "zh": "这篇综述汇总了多基因风险评分在多种心血管疾病中的表现，这类评分综合常见遗传变异来估计风险。冠状动脉疾病的评分已被指南列为风险增强因素，试验已开始评估它在临床中的实际用途。",
+        "tw": "這篇綜述整理了多基因風險分數在多種心血管疾病中的表現，這類分數綜合常見遺傳變異來估計風險。冠狀動脈疾病的分數已被指引列為風險增強因子，試驗已開始評估它在臨床上的實際用途。",
+        "en": "The review assessed how well polygenic risk scores, which combine information from common genetic variants, estimate risk across cardiovascular diseases. Guidelines recognize the score for coronary artery disease as a risk-enhancing factor, and trials have begun testing whether it is useful in clinical practice."
+      },
+      "source": "European heart journal",
+      "published_at": "2026-12-15",
+      "url": "https://doi.org/10.1093/eurheartj/ehag1000",
+      "added_on": "2026-12-16",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43189028/"
+    },
+    {
       "id": "doi:10.1007/s11250-026-05534-4",
       "doi": "10.1007/s11250-026-05534-4",
       "title": "Genomic inbreeding and its impacts on key traits in Simmental cattle: evidence from runs of homozygosity.",
@@ -1735,5 +1786,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-15T00:19:09+09:00"
+  "updated_at": "2026-12-16T00:20:01+09:00"
 }
