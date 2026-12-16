@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1039/d6nr04094b",
+      "doi": "10.1039/d6nr04094b",
+      "title": "MOF-structured metal@carbon core/shell hybrids for efficient Joule heating catalysis.",
+      "summary": {
+        "ja": "銅とニッケルの多孔質材料を一度の熱処理で炭化し、元の八面体を保ったまま金属微粒子を炭素で包んだ。ニッケル材料は、通電による発熱を使うと、従来の加熱法より低い温度でアンモニアを分解した。",
+        "zh": "研究团队用一步热处理将铜基和镍基多孔材料碳化，保留了原有的八面体形状，并形成了由碳层包裹的金属纳米颗粒。镍基材料利用通电产生的热量，在比传统加热催化更低的温度下分解了氨。",
+        "tw": "研究團隊用一步熱處理將銅基和鎳基多孔材料碳化，保留了原有的八面體形狀，並形成由碳層包覆的金屬奈米粒子。鎳基材料利用通電產生的熱量，在比傳統加熱催化更低的溫度下分解了氨。",
+        "en": "A single heat treatment turned porous copper- and nickel-based frameworks into carbon-coated metal nanoparticles while preserving the original octahedral shape. When heated by an electric current, the nickel material broke down ammonia at a lower temperature than conventional thermal catalysis required."
+      },
+      "source": "Nanoscale",
+      "published_at": "2026-12-15",
+      "url": "https://doi.org/10.1039/d6nr04094b",
+      "added_on": "2026-12-17",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42990083/"
+    },
+    {
+      "id": "doi:10.1186/s43556-026-00683-2",
+      "doi": "10.1186/s43556-026-00683-2",
+      "title": "Plasma proteomics improves residual risk prediction after percutaneous coronary intervention: a cohort study.",
+      "summary": {
+        "ja": "冠動脈カテーテル治療後の患者に残るリスクを予測するため、既存の臨床スコアに血漿タンパク質の測定値を加えた。判別性能はテスト群と英国バイオバンクで有意に向上し、後から登録した検証群では向上が統計的に有意ではなかった。",
+        "zh": "研究团队在现有临床评分中加入血浆蛋白数据，预测冠心病患者接受经皮冠状动脉介入治疗后的剩余风险。模型的区分能力在测试组和英国生物样本库中显著提高，在较晚入组的验证组中提升未达统计显著。",
+        "tw": "研究團隊在既有臨床評分中加入血漿蛋白資料，預測冠心病患者接受經皮冠狀動脈介入治療後的剩餘風險。模型的區辨能力在測試組和英國生物資料庫中顯著提升，在較晚收案的驗證組中提升未達統計顯著。",
+        "en": "Researchers added plasma protein measurements to an existing clinical score to predict residual risk in patients with coronary artery disease after percutaneous coronary intervention. Discrimination improved significantly in the test set and in external validation using UK Biobank data, while the gain in the later-enrolled validation cohort did not reach statistical significance."
+      },
+      "source": "Molecular biomedicine",
+      "published_at": "2026-12-15",
+      "url": "https://doi.org/10.1186/s43556-026-00683-2",
+      "added_on": "2026-12-17",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43187904/"
+    },
+    {
+      "id": "doi:10.1039/d6nr03086f",
+      "doi": "10.1039/d6nr03086f",
+      "title": "Wet chemical synthesis and structural analysis of high-entropy perovskite oxide nanoparticles for energy-related applications.",
+      "summary": {
+        "ja": "チタン酸ストロンチウムを基に高エントロピー酸化物のナノ粒子を水熱合成し、マンガンや窒素の添加でバンドギャップを調整した。粒子を焼き固めた試料では、高エントロピー効果が熱伝導率の低下に寄与し、測定値は0.8 W m⁻¹ K⁻¹だった。",
+        "zh": "研究团队用水热法合成了钛酸锶基高熵钙钛矿氧化物纳米颗粒，并通过加入锰或氮调节带隙。纳米颗粒烧结成块后，高熵效应有助于降低热导率，高熵样品的实测值为0.8 W m⁻¹ K⁻¹。",
+        "tw": "研究團隊用水熱法合成了鈦酸鍶基高熵鈣鈦礦氧化物奈米粒子，並透過加入錳或氮調整能隙。奈米粒子燒結成塊後，高熵效應有助於降低熱導率，高熵樣品的實測值為0.8 W m⁻¹ K⁻¹。",
+        "en": "Researchers used a hydrothermal method to make strontium titanate-based high-entropy perovskite nanoparticles and tuned their band gap by adding manganese or nitrogen. In pellets made by sintering the particles, high-entropy effects helped lower thermal conductivity, which reached 0.8 W m⁻¹ K⁻¹ in the high-entropy sample."
+      },
+      "source": "Nanoscale",
+      "published_at": "2026-12-15",
+      "url": "https://doi.org/10.1039/d6nr03086f",
+      "added_on": "2026-12-17",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43001448/"
+    },
+    {
       "id": "doi:10.1093/molbev/msag319",
       "doi": "10.1093/molbev/msag319",
       "title": "Mitochondrial DNA Mutations as Determinants of Cellular Fitness in the Single-Cell Era.",
@@ -1786,5 +1837,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-16T00:20:01+09:00"
+  "updated_at": "2026-12-17T02:19:13+09:00"
 }
