@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1021/acs.jpcb.6c05162",
+      "doi": "10.1021/acs.jpcb.6c05162",
+      "title": "Commutative Algebra Learning for Protein Flexibility Analysis.",
+      "summary": {
+        "ja": "可換代数を用いて、原子周辺の形状を複数の空間スケールで捉え、柔軟性の指標となるB因子を予測する手法を開発した。タンパク質ごとの当てはめでは従来法を上回り、機械学習を組み合わせて未知のタンパク質にも適用できる予測モデルを構築した。",
+        "zh": "研究团队用交换代数描述原子周围不同尺度的几何特征，以预测反映蛋白质柔性的B因子。在逐个蛋白质拟合的基准测试中，该方法优于经典模型，团队还结合机器学习开发了可预测未见过的蛋白质的模型。",
+        "tw": "研究團隊用交換代數描述原子周圍不同尺度的幾何特徵，以預測反映蛋白質柔性的B因子。在逐一擬合蛋白質的基準測試中，這項方法優於經典模型，團隊也結合機器學習，建立可預測未見過的蛋白質的模型。",
+        "en": "The researchers used commutative algebra to describe each atom’s surroundings at multiple scales and predict B-factors, a measure of protein flexibility. When fitted separately to each protein, the method outperformed a classical model, and the team used machine learning to build a model that could predict B-factors for unseen proteins."
+      },
+      "source": "The journal of physical chemistry. B",
+      "published_at": "2026-12-17",
+      "url": "https://doi.org/10.1021/acs.jpcb.6c05162",
+      "added_on": "2026-12-18",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43200790/"
+    },
+    {
+      "id": "doi:10.1038/s41586-026-11440-4",
+      "doi": "10.1038/s41586-026-11440-4",
+      "title": "Conformational ensemble prediction for multidomain proteins and complexes.",
+      "summary": {
+        "ja": "折りたたまれた領域と天然変性領域を含む多ドメインタンパク質が取りうる立体構造の集まりを予測するモデルを開発した。予測は既存の手法より実験観測によく一致し、複合体に拡張したモデルは天然変性領域の結合様式も捉えた。",
+        "zh": "研究团队开发了生成模型，可预测多结构域蛋白质中折叠区和内在无序区可能采取的一系列三维构象。预测结果比现有方法更符合实验观测，扩展后的模型还揭示了内在无序区在大型蛋白质复合物中的结合方式。",
+        "tw": "研究團隊開發了生成模型，可預測多結構域蛋白質中摺疊區和內在無序區可能採取的一系列三維構形。預測結果比現有方法更符合實驗觀察，擴充後的模型也解析了內在無序區在大型蛋白質複合體中的結合方式。",
+        "en": "The researchers developed a generative model that predicts the range of three-dimensional shapes adopted by folded and intrinsically disordered regions in multidomain proteins. Its predictions matched experimental observations more closely than existing methods, and an extended version captured how disordered regions bind within large protein complexes."
+      },
+      "source": "Nature",
+      "published_at": "2026-12-16",
+      "url": "https://doi.org/10.1038/s41586-026-11440-4",
+      "added_on": "2026-12-18",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43199585/"
+    },
+    {
+      "id": "doi:10.1021/acsnano.6c09852",
+      "doi": "10.1021/acsnano.6c09852",
+      "title": "Data-Driven Design of Protein-like Single-Chain Polymer Nanoparticles.",
+      "summary": {
+        "ja": "合成工程を自動化し、171種類の単一鎖高分子ナノ粒子について、溶液中での大きさや形を調べた。疎水性や電荷と粒子の大きさや形との関係を定量化し、化学的特徴から大きさと折りたたみの規則性を中程度の精度で予測した。",
+        "zh": "研究团队利用自动化合成与散射测量，比较了171种设计的单链聚合物纳米颗粒在溶液中的大小和形态。团队量化了疏水性和电荷等化学特征与颗粒大小及形态的关系，并以中等准确度预测了颗粒大小和折叠有序程度。",
+        "tw": "研究團隊利用自動化合成與散射量測，比較了171種設計的單鏈高分子奈米粒子在溶液中的大小與形態。團隊量化了疏水性與電荷等化學特徵和粒子大小及形態的關聯，並以中等準確度預測粒子大小與摺疊有序程度。",
+        "en": "Using automated synthesis and scattering measurements, researchers characterized 171 designs of single-chain polymer nanoparticles in solution. They quantified how chemical features such as hydrophobicity and charge relate to particle size and shape, and predicted size and folding order from those features with moderate accuracy."
+      },
+      "source": "ACS nano",
+      "published_at": "2026-12-16",
+      "url": "https://doi.org/10.1021/acsnano.6c09852",
+      "added_on": "2026-12-18",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43197601/"
+    },
+    {
       "id": "doi:10.1039/d6nr04094b",
       "doi": "10.1039/d6nr04094b",
       "title": "MOF-structured metal@carbon core/shell hybrids for efficient Joule heating catalysis.",
@@ -1837,5 +1888,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-17T02:19:13+09:00"
+  "updated_at": "2026-12-18T00:20:18+09:00"
 }
