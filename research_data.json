@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1093/genetics/iyag354",
+      "doi": "10.1093/genetics/iyag354",
+      "title": "Rethinking human genetic variation: from categories to continuums.",
+      "summary": {
+        "ja": "この論考は、集団の歴史を考慮したモデルやゲノムデータの解析から、人の遺伝的変異が連続的に分布することを整理した。論文は、祖先の多様性を連続的に捉える手法を研究に取り入れるための具体策を提案した。",
+        "zh": "这篇观点文章综合了人口历史模型和基因组数据分析，说明人类遗传变异呈连续分布，并受群体历史影响。文章提出了具体措施，推动研究人员采用以连续方式描述祖源的方法。",
+        "tw": "這篇觀點文章綜合了人口歷史模型與基因體資料分析，說明人類遺傳變異呈連續分布，並受群體歷史影響。文章提出具體做法，鼓勵研究人員採用以連續方式描述祖源的方法。",
+        "en": "This perspective brings together models of population history and genomic analyses to explain how human genetic variation forms continuous patterns shaped by history. It proposes practical steps for incorporating methods that describe ancestry as a continuum into population genetics research."
+      },
+      "source": "Genetics",
+      "published_at": "2026-12-18",
+      "url": "https://doi.org/10.1093/genetics/iyag354",
+      "added_on": "2026-12-19",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43207337/"
+    },
+    {
+      "id": "doi:10.1021/acs.orglett.6c04954",
+      "doi": "10.1021/acs.orglett.6c04954",
+      "title": "Simple and General Access to Vinyl Radicals from Alkenyl Boron Compounds.",
+      "summary": {
+        "ja": "研究チームは、光触媒でビニルラジカルを生じさせ、入手しやすいボロン酸やそのエステルにアルキル基を導入する手法を開発した。ホウ素基を二つ持つアルケンでは従来法と異なる位置選択性を示し、医薬品研究に関わるスピロ環化合物を二段階で合成できた。",
+        "zh": "研究团队开发了光催化反应，通过乙烯基自由基为易获得的硼酸和硼酸酯引入烷基。对于带有两个硼基的烯烃，该反应表现出不同于已有方法的位置选择性，并可用于两步合成与药物研究相关的螺环化合物。",
+        "tw": "研究團隊開發了光催化反應，透過乙烯基自由基為容易取得的硼酸和硼酸酯引入烷基。對於帶有兩個硼基的烯烴，這項反應呈現有別於既有方法的位置選擇性，並可用於兩步合成與藥物研究相關的螺環化合物。",
+        "en": "The team developed a light-driven reaction that uses vinyl radicals to add alkyl groups to readily available boronic acids and esters. The reaction favored different sites on alkenes bearing two boron groups than existing methods did and enabled a two-step synthesis of spirocyclic compounds relevant to drug research."
+      },
+      "source": "Organic letters",
+      "published_at": "2026-12-18",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04954",
+      "added_on": "2026-12-19",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43206367/"
+    },
+    {
+      "id": "doi:10.34133/csbj.0294",
+      "doi": "10.34133/csbj.0294",
+      "title": "DeepCDS: Ab Initio Coding Sequence Prediction in Prokaryotic Metagenomic Short Reads.",
+      "summary": {
+        "ja": "研究チームは、塩基配列とタンパク質の情報を組み合わせ、原核生物の短いDNA配列から完全または部分的なコード領域を予測するDeepCDSを開発した。原核生物の配列と模擬メタゲノムで既存手法を上回り、実際のヒト腸内メタゲノムでは予測が既知のタンパク質に支持される割合が高かった。",
+        "zh": "研究团队开发了DeepCDS，结合核苷酸和蛋白质序列信息，从原核生物的短读段中预测完整或部分编码序列。它在原核生物序列和模拟宏基因组的测试中优于参评工具，在真实人类肠道宏基因组中也有更高比例的预测得到已知蛋白质的支持。",
+        "tw": "研究團隊開發了DeepCDS，結合核苷酸與蛋白質序列資訊，從原核生物的短讀序中預測完整或部分編碼序列。它在原核生物序列和模擬總體基因體的測試中優於參與比較的工具，在真實人類腸道總體基因體中也有較高比例的預測獲得已知蛋白質支持。",
+        "en": "The team developed DeepCDS, which combines nucleotide and protein sequence information to predict complete or partial coding regions in short prokaryotic DNA reads. It outperformed the comparison tools on prokaryotic sequences and simulated metagenomic data, and its predictions in a real human gut metagenome were more often supported by known proteins."
+      },
+      "source": "Computational and structural biotechnology journal",
+      "published_at": "2026-12-17",
+      "url": "https://doi.org/10.34133/csbj.0294",
+      "added_on": "2026-12-19",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43207910/"
+    },
+    {
       "id": "doi:10.1021/acs.jpcb.6c05162",
       "doi": "10.1021/acs.jpcb.6c05162",
       "title": "Commutative Algebra Learning for Protein Flexibility Analysis.",
@@ -1888,5 +1939,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-18T00:20:18+09:00"
+  "updated_at": "2026-12-19T00:18:15+09:00"
 }
