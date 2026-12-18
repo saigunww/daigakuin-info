@@ -633,8 +633,8 @@
       "dEn": "生命農学研究科",
       "mEn": "応用生命科学専攻",
       "coEn": "Master",
-      "source_checked_on": "",
-      "source_status": "unavailable"
+      "source_checked_on": "2026-12-18",
+      "source_status": "ok"
     },
     {
       "id": 31,
@@ -2050,5 +2050,5 @@
     }
   ],
   "source_type": "university_official",
-  "updated_at": "2026-12-18T00:18:12+09:00"
+  "updated_at": "2026-12-18T15:18:02+09:00"
 }

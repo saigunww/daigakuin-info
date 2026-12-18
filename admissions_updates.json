@@ -1019,13 +1019,49 @@
     },
     {
       "url": "https://www.agr.nagoya-u.ac.jp/nyushi/nyushi.html",
+      "resolved_url": "https://www.agr.nagoya-u.ac.jp/nyushi/nyushi.html",
       "program_ids": [
         30
       ],
-      "status": "unavailable",
-      "attempted_on": "2026-12-18",
-      "error": "SSLError",
-      "notices": [],
+      "title": "新着情報:入試情報|名古屋大学大学院生命農学研究科・農学部",
+      "checked_on": "2026-12-18",
+      "changed_on": "2026-12-18",
+      "status": "ok",
+      "fingerprint": "03cdf7f8afec3b523f0ff587bdcd1bd9e3736686754077acc4ac95cbcb9a7d7e",
+      "notices": [
+        {
+          "title": "2027年度4月入学 博士前期課程学生募集要項(2026年8月実施)",
+          "url": "https://www.agr.nagoya-u.ac.jp/jukensei/j_daigakuin_ad-info2027-01.html"
+        },
+        {
+          "title": "2027年度4月入学 博士前期課程外国人留学生募集要項(2027年1月実施)",
+          "url": "https://www.agr.nagoya-u.ac.jp/jukensei/j_daigakuin_ad-info2027-03.html"
+        },
+        {
+          "title": "2027年度4月入学 博士前期課程(冬季募集)学生募集要項(日本人学生対象:2027年1月実施)",
+          "url": "https://www.agr.nagoya-u.ac.jp/jukensei/j_daigakuin_ad-info2027-04.html"
+        },
+        {
+          "title": "2027年度4月入学 博士後期課程学生募集要項(一般入試・社会人入試)",
+          "url": "https://www.agr.nagoya-u.ac.jp/jukensei/j_daigakuin_ad-info2027-02.html"
+        },
+        {
+          "title": "2027年度4月入学 名古屋大学・カセサート大学国際連携生命農学専攻 博士後期課程ジョイント・ディグリープログラム学生募集要項",
+          "url": "https://www.agr.nagoya-u.ac.jp/jukensei/j_daigakuin_ad-info2027-07.html"
+        },
+        {
+          "title": "2027年度4月入学 名古屋大学・西オーストラリア大学国際連携生命農学専攻 博士後期課程ジョイント・ディグリープログラム学生募集要項",
+          "url": "https://www.agr.nagoya-u.ac.jp/jukensei/j_daigakuin_ad-info2027-08.html"
+        },
+        {
+          "title": "2028年度(2027年8月実施の入学試験)以降の名古屋大学大学院生命農学研究科入学試験における外国語(英語)試験について",
+          "url": "https://www.agr.nagoya-u.ac.jp/jukensei/j_daigakuin_ad-info2027eng.html"
+        },
+        {
+          "title": "2026年度10月入学 博士後期課程学生募集要項(一般入試・社会人入試)",
+          "url": "https://www.agr.nagoya-u.ac.jp/jukensei/j_daigakuin_ad-info2026-05.html"
+        }
+      ],
       "application_windows": []
     },
     {
@@ -2570,5 +2606,5 @@
       "application_windows": []
     }
   ],
-  "updated_at": "2026-12-18T00:18:12+09:00"
+  "updated_at": "2026-12-18T15:18:02+09:00"
 }
