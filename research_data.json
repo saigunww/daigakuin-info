@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1126/sciadv.aed8391",
+      "doi": "10.1126/sciadv.aed8391",
+      "title": "Chimeric antigen receptors transmit piconewton forces to their target.",
+      "summary": {
+        "ja": "DNAを使った力のセンサーで、T細胞の3種類のキメラ抗原受容体（CAR）が標的分子にピコニュートン規模の力を伝えることを確認した。この力はカルシウム信号より先に生じ、信号伝達タンパク質がリン酸化される場所と重なった。",
+        "zh": "研究人员用DNA测力探针发现，T细胞上的三种嵌合抗原受体（CAR）都能向靶分子传递皮牛顿级的力。这种力出现在钙信号之前，作用位置与信号传导蛋白发生磷酸化的位置重合。",
+        "tw": "研究人員用DNA測力探針發現，T細胞上的三種嵌合抗原受體（CAR）都能向標的分子傳遞皮牛頓等級的力。這種力出現在鈣離子訊號之前，作用位置與訊號傳遞蛋白發生磷酸化的位置重疊。",
+        "en": "Using DNA tension probes, researchers found that three types of chimeric antigen receptors on T cells transmitted piconewton-scale forces to their target molecules. These forces appeared before calcium signaling and at sites where proteins involved in T cell signaling underwent phosphorylation."
+      },
+      "source": "Science advances",
+      "published_at": "2026-12-18",
+      "url": "https://doi.org/10.1126/sciadv.aed8391",
+      "added_on": "2026-12-20",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43210864/"
+    },
+    {
+      "id": "doi:10.1002/anie.8217962",
+      "doi": "10.1002/anie.8217962",
+      "title": "Site-Specific Introduction of Noncanonical Amino Acids Into Natural and Engineered Non-Ribosomal Peptides.",
+      "summary": {
+        "ja": "調べた天然の非リボソームペプチド合成酵素10種のうち9種が、少なくとも1種の非標準アミノ酸をペプチドに取り込めた。研究チームは取り込みを担う酵素の部位を使って新たな合成系を作り、一部のペプチドを細菌培養物の抽出液中で直接化学修飾した。",
+        "zh": "在受测的10种天然非核糖体肽合成酶中，有9种能将至少一种非标准氨基酸引入肽链。研究人员利用负责引入这些氨基酸的酶片段构建了新的合成系统，并在细菌培养物提取液中直接对部分肽进行了化学修饰。",
+        "tw": "在受測的10種天然非核糖體胜肽合成酶中，有9種能將至少一種非標準胺基酸引入胜肽鏈。研究人員利用負責引入這些胺基酸的酵素片段建立了新的合成系統，並在細菌培養物萃取液中直接對部分胜肽進行化學修飾。",
+        "en": "Nine of 10 natural nonribosomal peptide synthetases tested could incorporate at least one noncanonical amino acid into peptides. Researchers used the enzyme regions responsible for incorporation to build new peptide synthesis systems and chemically modified some of the resulting peptides directly in bacterial culture extracts."
+      },
+      "source": "Angewandte Chemie (International ed. in English)",
+      "published_at": "2026-12-19",
+      "url": "https://doi.org/10.1002/anie.8217962",
+      "added_on": "2026-12-20",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43213237/"
+    },
+    {
+      "id": "doi:10.1177/09287329261515519",
+      "doi": "10.1177/09287329261515519",
+      "title": "Deciphering the role of circadian rhythm genes in osteoarthritis: A comprehensive bioinformatics study.",
+      "summary": {
+        "ja": "遺伝子データの解析と機械学習により、体内時計に関わるTREM1、TESK2、NUDT12が変形性関節症の診断指標の候補に挙がった。患者の軟骨の損傷部ではTREM1タンパク質が有意に増えていたが、病気で果たす役割はさらに検証が必要だ。",
+        "zh": "研究人员结合遗传数据分析和机器学习，筛选出TREM1、TESK2和NUDT12三个与昼夜节律相关的基因，作为骨关节炎的候选诊断标志物。骨关节炎患者受损软骨中的TREM1蛋白水平显著升高，但其在疾病中的作用仍需验证。",
+        "tw": "研究人員結合遺傳資料分析與機器學習，篩選出TREM1、TESK2和NUDT12三個與晝夜節律相關的基因，作為退化性關節炎的候選診斷標記。退化性關節炎患者受損軟骨中的TREM1蛋白質含量顯著升高，但其在疾病中的作用仍需驗證。",
+        "en": "Genetic analyses and machine learning identified three genes linked to circadian rhythms, TREM1, TESK2 and NUDT12, as potential diagnostic markers for osteoarthritis. Damaged cartilage from people with osteoarthritis showed significantly higher levels of TREM1 protein, though its role in the disease needs further investigation."
+      },
+      "source": "Technology and health care : official journal of the European Society for Engineering and Medicine",
+      "published_at": "2026-12-18",
+      "url": "https://doi.org/10.1177/09287329261515519",
+      "added_on": "2026-12-20",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43208888/"
+    },
+    {
       "id": "doi:10.1093/genetics/iyag354",
       "doi": "10.1093/genetics/iyag354",
       "title": "Rethinking human genetic variation: from categories to continuums.",
@@ -1939,5 +1990,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-19T00:18:15+09:00"
+  "updated_at": "2026-12-20T00:20:42+09:00"
 }
