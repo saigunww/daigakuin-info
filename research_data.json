@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1126/sciadv.aea4857",
+      "doi": "10.1126/sciadv.aea4857",
+      "title": "Distinct phenotype and effector function of CD4 coreceptor-disparate <i>i</i>NKT cell subsets.",
+      "summary": {
+        "ja": "インターフェロンγを産生するiNKT細胞は、CD4の有無によって遺伝子発現や細胞表面の特徴、免疫機能が大きく異なった。CD4の発現はT細胞受容体のシグナルの強さと関連し、CD4が欠損すると胸腺でのiNKT細胞の生成と分化が大きく乱れた。",
+        "zh": "产生干扰素γ的iNKT细胞可按是否表达CD4分为两群，两者的基因表达、细胞表面特征和免疫功能明显不同。CD4表达与更强的T细胞受体信号有关，缺失CD4时，胸腺中iNKT细胞的生成和分化受到严重干扰。",
+        "tw": "產生干擾素γ的iNKT細胞可依是否表現CD4分為兩群，兩者的基因表現、細胞表面特徵和免疫功能明顯不同。CD4表現與較強的T細胞受體訊號有關，缺少CD4時，胸腺中iNKT細胞的生成與分化受到嚴重干擾。",
+        "en": "Among iNKT cells that produce interferon gamma, those with and without CD4 differed markedly in gene expression, cell surface features, and immune functions. CD4 expression was associated with stronger T cell receptor signaling, and CD4 deficiency severely disrupted iNKT cell development and differentiation in the thymus."
+      },
+      "source": "Science advances",
+      "published_at": "2026-12-18",
+      "url": "https://doi.org/10.1126/sciadv.aea4857",
+      "added_on": "2026-12-21",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43210868/"
+    },
+    {
+      "id": "doi:10.1021/acsami.6c18982",
+      "doi": "10.1021/acsami.6c18982",
+      "title": "DOPA-Biodynamers as a Dynamic Fe(III)-Complexing Platform for Fenton-Like Catalysis and Antibacterial Applications.",
+      "summary": {
+        "ja": "生分解性ポリマーのDOPA-BDは弱酸性でも三価鉄との結合を一部保ち、過酸化水素の存在下で活性酸素の生成を促した。実験での抗菌率は大腸菌で約100％、黄色ブドウ球菌で約97％に達し、培養したA549細胞はポリマーとその鉄錯体の両方に良好な耐性を示した。",
+        "zh": "可生物降解的聚合物DOPA-BD在弱酸性环境中仍能与部分三价铁保持结合，并在有过氧化氢时促进活性氧生成。实验中对大肠杆菌和金黄色葡萄球菌的抗菌率分别约为100%和97%，培养的A549细胞对该聚合物及其铁配合物均耐受良好。",
+        "tw": "可生物降解的聚合物DOPA-BD在弱酸性環境中仍能與部分三價鐵保持結合，並在有過氧化氫時促進活性氧生成。實驗中對大腸桿菌和金黃色葡萄球菌的抗菌率分別約為100%和97%，培養的A549細胞對該聚合物及其鐵錯合物均耐受良好。",
+        "en": "The biodegradable polymer DOPA-BD retained some iron binding under mildly acidic conditions and promoted reactive oxygen formation in the presence of hydrogen peroxide. Laboratory tests showed approximately 100% antibacterial efficacy against Escherichia coli and 97% against Staphylococcus aureus, while cultured A549 cells tolerated both the polymer and its iron complex well."
+      },
+      "source": "ACS applied materials & interfaces",
+      "published_at": "2026-12-21",
+      "url": "https://doi.org/10.1021/acsami.6c18982",
+      "added_on": "2026-12-21",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43212698/"
+    },
+    {
+      "id": "doi:10.1021/acs.jcim.6c03034",
+      "doi": "10.1021/acs.jcim.6c03034",
+      "title": "CryoLigATE: Enhancing the Resolvability of Cryo-EM Maps in Protein-Ligand Complexes Using Deep Learning.",
+      "summary": {
+        "ja": "深層学習手法CryoLigATEは、独立した649件の複合体の評価で、低温電子顕微鏡の密度マップ上のリガンドをより鮮明にした。実験信号が弱い場合やない場合にもリガンドらしい像を生成し得るため、元のマップとの照合が必要だ。",
+        "zh": "在649个蛋白质与配体复合物的独立测试中，深度学习方法CryoLigATE让冷冻电镜密度图中的配体结构更清晰。当实验信号微弱或缺失时，该方法也可能生成类似配体的密度，因此需要对照原始密度图解读结果。",
+        "tw": "在649個蛋白質與配體複合物的獨立測試中，深度學習方法CryoLigATE讓冷凍電顯密度圖中的配體結構更清晰。當實驗訊號微弱或缺失時，該方法也可能產生類似配體的密度，因此需要對照原始密度圖解讀結果。",
+        "en": "In an independent test of 649 protein–ligand complexes, the deep learning method CryoLigATE made ligands easier to distinguish in cryo-electron microscopy maps, especially at poorly resolved binding sites. Because it can generate ligand-like density even when experimental signals are weak or absent, researchers should check enhanced maps against the originals."
+      },
+      "source": "Journal of chemical information and modeling",
+      "published_at": "2026-12-18",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03034",
+      "added_on": "2026-12-21",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43209283/"
+    },
+    {
       "id": "doi:10.1126/sciadv.aed8391",
       "doi": "10.1126/sciadv.aed8391",
       "title": "Chimeric antigen receptors transmit piconewton forces to their target.",
@@ -1990,5 +2041,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-20T00:20:42+09:00"
+  "updated_at": "2026-12-21T00:18:42+09:00"
 }
