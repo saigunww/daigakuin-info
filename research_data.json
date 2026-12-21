@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1080/14622416.2026.2777646",
+      "doi": "10.1080/14622416.2026.2777646",
+      "title": "SGLT2 inhibitor pharmacogenomics in the Kinh Vietnamese population: a population genetics analysis of drug exposure determinants.",
+      "summary": {
+        "ja": "ベトナムのキン族では欧州人に比べ、SGLT2阻害薬の体内動態に関わるABCG2の変異が多く、UGT1A9の変異が少なかった。薬物曝露が高くなる人の割合はシミュレーションでキン族の方が高かったが、処方への応用には遺伝子型別の実測が必要だ。",
+        "zh": "与欧洲人相比，越南京族人群中与SGLT2抑制剂体内代谢和转运有关的ABCG2变异更常见，UGT1A9变异更少见。模拟显示，京族人群中药物暴露量超过设定阈值的比例更高，但用于指导处方前仍需按基因型实际测量。",
+        "tw": "與歐洲人相比，越南京族族群中與SGLT2抑制劑體內代謝及運輸有關的ABCG2變異較常見，UGT1A9變異較少見。模擬顯示，京族族群中藥物暴露量超過設定閾值的比例較高，但用於指導處方前仍需依基因型實際測量。",
+        "en": "Compared with Europeans, Kinh Vietnamese had a higher frequency of an ABCG2 variant and a lower frequency of a UGT1A9 variant relevant to how the body processes SGLT2 inhibitors. Simulations predicted that more Kinh Vietnamese would exceed drug exposure thresholds, but prescribing decisions require actual exposure measurements by genotype."
+      },
+      "source": "Pharmacogenomics",
+      "published_at": "2026-12-20",
+      "url": "https://doi.org/10.1080/14622416.2026.2777646",
+      "added_on": "2026-12-22",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43217605/"
+    },
+    {
+      "id": "doi:10.1002/smll.77306",
+      "doi": "10.1002/smll.77306",
+      "title": "Unveiling the Unique Chain Effect of Special Ni<sub>3</sub>Fe Sites in Boosting Alkaline Hydrogen Evolution With Dual Hydrogen Spillover Pathways.",
+      "summary": {
+        "ja": "ニッケル鉄合金の特定の原子を置き換え、ニッケルとモリブデンから炭素へ水素が移動する二つの経路を改善した。クロムを導入した触媒を使う貴金属不要の陰イオン交換膜水電解装置は、1.86 Vで1 A cm⁻²に達し、100時間以上安定して動作した。",
+        "zh": "研究人员替换镍铁合金中特定位置的原子，改善了氢分别从镍和钼转移到碳的两条路径。采用掺铬催化剂的无贵金属阴离子交换膜水电解装置在1.86 V下达到1 A cm⁻²的电流密度，稳定运行超过100小时。",
+        "tw": "研究人員替換鎳鐵合金中特定位置的原子，改善了氫分別從鎳和鉬轉移到碳的兩條路徑。採用摻鉻觸媒的無貴金屬陰離子交換膜水電解裝置在1.86 V下達到1 A cm⁻²的電流密度，穩定運作超過100小時。",
+        "en": "Replacing atoms at specific sites in a nickel–iron alloy improved two pathways for hydrogen to move from nickel and molybdenum to carbon. With the chromium-doped catalyst, a noble-metal-free anion exchange membrane water electrolyzer reached a current density of 1 A cm⁻² at 1.86 V and operated stably for over 100 hours."
+      },
+      "source": "Small (Weinheim an der Bergstrasse, Germany)",
+      "published_at": "2026-12-20",
+      "url": "https://doi.org/10.1002/smll.77306",
+      "added_on": "2026-12-22",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43217587/"
+    },
+    {
+      "id": "doi:10.1021/acs.langmuir.6c05405",
+      "doi": "10.1021/acs.langmuir.6c05405",
+      "title": "Predicting Supramolecular Self-Assembly of Peptide Structures with AlphaFold3.",
+      "summary": {
+        "ja": "AlphaFold3で両親媒性ペプチドの自己集合を予測すると、疎水性が高いほど集合体の回転半径が小さくなる傾向が見られた。予測した形状は実験の傾向とおおむね一致したが、電荷の影響やらせん構造を過大に予測する偏りがあり、候補の初期選別に役立つ可能性がある。",
+        "zh": "研究人员用AlphaFold3预测两亲性肽的自组装，发现疏水性越强，预测的组装体回转半径往往越小。预测形态与实验趋势大致一致，但电荷效应和高估螺旋结构形成倾向会造成偏差，因此该模型或可用于初步筛选候选结构。",
+        "tw": "研究人員用AlphaFold3預測兩親性胜肽的自組裝，發現疏水性越強，預測的組裝體迴轉半徑往往越小。預測形態與實驗趨勢大致一致，但電荷效應和高估螺旋結構形成傾向會造成偏差，因此該模型或可用於初步篩選候選結構。",
+        "en": "When modeling how amphiphilic peptides assemble, AlphaFold3 predicted that more hydrophobic peptides tended to form assemblies with smaller radii of gyration. Predicted shapes broadly matched experimental trends, suggesting potential for initial screening, although charge effects and a tendency to overpredict helical structures led to discrepancies."
+      },
+      "source": "Langmuir : the ACS journal of surfaces and colloids",
+      "published_at": "2026-12-19",
+      "url": "https://doi.org/10.1021/acs.langmuir.6c05405",
+      "added_on": "2026-12-22",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43216024/"
+    },
+    {
       "id": "doi:10.1126/sciadv.aea4857",
       "doi": "10.1126/sciadv.aea4857",
       "title": "Distinct phenotype and effector function of CD4 coreceptor-disparate <i>i</i>NKT cell subsets.",
@@ -2041,5 +2092,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-21T00:18:42+09:00"
+  "updated_at": "2026-12-22T00:18:26+09:00"
 }
