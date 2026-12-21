@@ -1533,9 +1533,9 @@
         45
       ],
       "title": "大学院入試案内 | 入試情報 | 名古屋大学理学部 大学院 理学研究科/多元数理科学研究科",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-21",
       "changed_on": "2026-12-08",
-      "status": "unavailable",
+      "status": "ok",
       "fingerprint": "f1bef45f30d10bf6465b265794f43da5a69cd508a888e74d3cbe7a26c3aca831",
       "notices": [
         {
@@ -1571,9 +1571,7 @@
           "url": "https://www.sci.nagoya-u.ac.jp/admission/files/pdf/9cb7f555e52871813a363a9e07d30829e0df7fdc.pdf"
         }
       ],
-      "application_windows": [],
-      "attempted_on": "2026-12-21",
-      "error": "ReadTimeout"
+      "application_windows": []
     },
     {
       "url": "https://www.sci.kyushu-u.ac.jp/admission/daigakuin.html",
@@ -2612,5 +2610,5 @@
       "application_windows": []
     }
   ],
-  "updated_at": "2026-12-21T00:18:15+09:00"
+  "updated_at": "2026-12-21T17:18:03+09:00"
 }
