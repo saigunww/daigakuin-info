@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.4103/ijp.ijp_284_26",
+      "doi": "10.4103/ijp.ijp_284_26",
+      "title": "Molecular docking and molecular dynamics simulations of anti-inflammatory phytochemicals.",
+      "summary": {
+        "ja": "植物由来成分が炎症に関わる分子にどう作用するかを整理し、抗炎症薬の候補を計算で探す方法をまとめた。クルクミンなどを例に、標的タンパク質との結合の強さや安定性、毒性を予測する手法を解説した。",
+        "zh": "这篇综述梳理了植物成分对炎症相关分子的作用，以及利用计算机筛选抗炎药物候选物的方法。研究以姜黄素等成分为例，介绍了如何预测它们与靶蛋白的结合强度、结合后的稳定性及潜在毒性。",
+        "tw": "這篇綜述整理了植物成分對發炎相關分子的作用，以及利用電腦篩選抗發炎藥物候選物的方法。研究以薑黃素等成分為例，介紹如何預測它們與標的蛋白質的結合強度、結合後的穩定性及潛在毒性。",
+        "en": "This review examined how plant compounds may influence inflammatory pathways and how computer models can help identify anti-inflammatory drug candidates. Using examples including curcumin, it explained how researchers can predict binding strength, the stability of protein–compound complexes and potential toxicity."
+      },
+      "source": "Indian journal of pharmacology",
+      "published_at": "2026-12-19",
+      "url": "https://doi.org/10.4103/ijp.ijp_284_26",
+      "added_on": "2026-12-23",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43215066/"
+    },
+    {
+      "id": "doi:10.1126/sciadv.aek2891",
+      "doi": "10.1126/sciadv.aek2891",
+      "title": "Strain-release-enabled regioselective skeletal reorganization of methylenecyclobutanes for distal dicarbofunctionalization.",
+      "summary": {
+        "ja": "メチレンシクロブタンの環のひずみを解放して骨格を組み替え、離れた位置にアリール基とアルキル基を同時に導入する方法を開発した。実験と計算は、ニッケル触媒の作用で環が開いた後に新たな炭素間結合ができる反応経路を支持した。",
+        "zh": "研究人员利用亚甲基环丁烷开环时释放的张力重组分子骨架，在相距较远的两个位置同时引入芳基和烷基。实验和理论计算支持一种反应路径，其中镍催化的反应先经历开环，随后形成新的碳碳键。",
+        "tw": "研究人員利用亞甲基環丁烷開環時釋放的張力重組分子骨架，在相距較遠的兩個位置同時引入芳基和烷基。實驗與理論計算支持一種反應途徑，其中鎳催化的反應先經歷開環，隨後形成新的碳碳鍵。",
+        "en": "Researchers harnessed the release of ring strain to rearrange methylenecyclobutanes and attach aryl and alkyl groups at distant positions in one reaction. Experiments and calculations supported a nickel-catalyzed pathway in which the ring opens before a new carbon–carbon bond forms."
+      },
+      "source": "Science advances",
+      "published_at": "2026-12-18",
+      "url": "https://doi.org/10.1126/sciadv.aek2891",
+      "added_on": "2026-12-23",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43210884/"
+    },
+    {
+      "id": "doi:10.1021/acs.analchem.6c06180",
+      "doi": "10.1021/acs.analchem.6c06180",
+      "title": "A Deep Learning-Empowered Smartphone POCT Platform with Novel AIE Ratiometric Sensing for Accurate Clinical Cystatin C Quantification toward Auxiliary CKD Screening and Monitoring.",
+      "summary": {
+        "ja": "蛍光画像を深層学習で解析し、腎機能の指標であるシスタチンCの濃度を数十秒で算出するスマートフォン用アプリを開発した。臨床検体での測定値は市販の免疫測定キットとよく一致し、慢性腎臓病の患者と健康な参加者を区別できた。",
+        "zh": "研究人员开发了一款手机应用，利用深度学习分析荧光图像，在数十秒内算出肾功能指标胱抑素C的浓度。在临床样本中，测量结果与市售免疫检测试剂盒高度一致，并能区分慢性肾病患者和健康志愿者。",
+        "tw": "研究人員開發了一款手機應用程式，利用深度學習分析螢光影像，在數十秒內算出腎功能指標胱蛋白酶抑制劑C的濃度。在臨床檢體中，測量結果與市售免疫檢測試劑組高度一致，並能區分慢性腎臟病患者和健康志願者。",
+        "en": "Researchers developed a smartphone app that uses deep learning to analyze fluorescence images and calculate concentrations of cystatin C, a kidney function marker, within tens of seconds. In clinical samples, measurements closely matched commercial immunoassay results and distinguished patients with chronic kidney disease from healthy volunteers."
+      },
+      "source": "Analytical chemistry",
+      "published_at": "2026-12-19",
+      "url": "https://doi.org/10.1021/acs.analchem.6c06180",
+      "added_on": "2026-12-23",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43215242/"
+    },
+    {
       "id": "doi:10.1080/14622416.2026.2777646",
       "doi": "10.1080/14622416.2026.2777646",
       "title": "SGLT2 inhibitor pharmacogenomics in the Kinh Vietnamese population: a population genetics analysis of drug exposure determinants.",
@@ -2092,5 +2143,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-22T00:18:26+09:00"
+  "updated_at": "2026-12-23T00:18:35+09:00"
 }
