@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1093/jxb/erag656",
+      "doi": "10.1093/jxb/erag656",
+      "title": "Phenotype hijacking: developmental reprogramming of plants by cross-kingdom pathogens and pests.",
+      "summary": {
+        "ja": "植物にこぶを作る原生生物、線虫、昆虫を比較し、植物ホルモンのオーキシンとサイトカイニンの働きが共通して重要だと示した。異なる分子を使って植物の同じ少数の発生調節因子を操るという仮説を提案したが、昆虫がこぶの形成を始める分子はほとんど分かっていない。",
+        "zh": "研究比较了诱导植物形成瘿的原生生物、线虫和昆虫，发现生长素和细胞分裂素的信号传递在各类群中都很重要。作者提出，这些生物可能利用不同分子操控植物体内相同的少数发育调节因子，但昆虫诱导虫瘿形成的分子仍大多未知。",
+        "tw": "研究比較了誘導植物形成癭的原生生物、線蟲和昆蟲，發現生長素和細胞分裂素的訊號傳遞在各類群中都很重要。作者提出，這些生物可能利用不同分子操控植物體內相同的少數發育調節因子，但昆蟲誘導蟲癭形成的分子仍大多未知。",
+        "en": "A review of gall-forming protists, nematodes and insects identified auxin and cytokinin signalling as recurring targets in plant development. The authors propose that these organisms use different molecules to manipulate a small set of shared plant regulators, but the molecules that initiate insect galls remain largely unknown."
+      },
+      "source": "Journal of experimental botany",
+      "published_at": "2026-12-23",
+      "url": "https://doi.org/10.1093/jxb/erag656",
+      "added_on": "2026-12-24",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43230499/"
+    },
+    {
+      "id": "doi:10.1021/acs.langmuir.6c07581",
+      "doi": "10.1021/acs.langmuir.6c07581",
+      "title": "Chemically Bonded Perylene Diimide-WO3/SnO2 Heterointerfaces with Built-In Electric Fields for Selective Photocatalytic Sulfide Oxidation.",
+      "summary": {
+        "ja": "ペリレンジイミド誘導体を酸化タングステンまたは酸化スズと化学結合させ、2種類の光触媒を作製した。どちらも室温の空気中で青色光を当てると多様なスルフィドから高収率でスルホキシドを生成し、酸化スズ系では連続流反応器を1回通すと転化率が99%に達した。",
+        "zh": "研究人员将苝二酰亚胺衍生物分别与氧化钨和氧化锡化学键合，制成两种光催化剂。在室温空气中用蓝光照射时，两者都能将多种硫醚以高收率转化为亚砜，其中氧化锡体系在连续流反应器中的单程转化率达99%。",
+        "tw": "研究人員將苝二醯亞胺衍生物分別與氧化鎢和氧化錫以化學鍵結合，製成兩種光觸媒。在室溫空氣中以藍光照射時，兩者都能將多種硫醚以高產率轉化為亞碸，其中氧化錫系統在連續流反應器中的單程轉化率達99%。",
+        "en": "Researchers made two photocatalysts by chemically bonding a perylene diimide derivative to tungsten oxide or tin oxide. Under blue light in air at room temperature, both produced sulfoxides in high yields from diverse sulfides, and the tin oxide catalyst achieved 99% conversion in one pass through a continuous-flow reactor."
+      },
+      "source": "Langmuir : the ACS journal of surfaces and colloids",
+      "published_at": "2026-12-23",
+      "url": "https://doi.org/10.1021/acs.langmuir.6c07581",
+      "added_on": "2026-12-24",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43229731/"
+    },
+    {
+      "id": "doi:10.1080/17425247.2026.2784064",
+      "doi": "10.1080/17425247.2026.2784064",
+      "title": "Industry perspectives: mechanism-guided formulation and manufacturing solutions for high-concentration subcutaneous biologics.",
+      "summary": {
+        "ja": "論文と特許を調べ、皮下注射用の高濃度タンパク質製剤で粘度や安定性を左右する分子の働きを整理した。合成糖などの添加剤は粘度を下げながら安定性を保ち、高濃度のタンパク質懸濁液は皮下注射で投与できる量を増やす可能性がある。",
+        "zh": "研究人员综述了论文和专利，梳理了影响皮下注射用高浓度蛋白质制剂黏度和稳定性的分子机制。合成糖等辅料可能有助于降低黏度并保持稳定性，而超高浓度蛋白质混悬液有望提高皮下注射可用的剂量上限。",
+        "tw": "研究人員回顧論文與專利，整理了影響皮下注射用高濃度蛋白質製劑黏度與穩定性的分子機制。合成糖等賦形劑可能有助於降低黏度並維持穩定性，而超高濃度蛋白質懸浮液有望提高皮下注射的劑量上限。",
+        "en": "A review of studies and patents examined how molecular interactions affect the viscosity and stability of concentrated protein medicines for injection under the skin. Additives such as synthetic sugars may reduce viscosity while preserving stability, and highly concentrated protein suspensions could allow larger doses than conventional liquid formulations."
+      },
+      "source": "Expert opinion on drug delivery",
+      "published_at": "2026-12-22",
+      "url": "https://doi.org/10.1080/17425247.2026.2784064",
+      "added_on": "2026-12-24",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43226635/"
+    },
+    {
       "id": "doi:10.4103/ijp.ijp_284_26",
       "doi": "10.4103/ijp.ijp_284_26",
       "title": "Molecular docking and molecular dynamics simulations of anti-inflammatory phytochemicals.",
@@ -2143,5 +2194,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-23T00:18:35+09:00"
+  "updated_at": "2026-12-24T00:17:43+09:00"
 }
