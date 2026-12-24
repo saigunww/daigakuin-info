@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1182/bloodadvances.2026022012",
+      "doi": "10.1182/bloodadvances.2026022012",
+      "title": "Longitudinal single-cell transcriptomics reveals reversible transcriptional state of plasma cells in AL amyloidosis.",
+      "summary": {
+        "ja": "ALアミロイドーシス患者14人の骨髄を細胞ごとに調べたところ、診断時には非悪性の形質細胞も悪性の形質細胞とよく似た遺伝子発現を示した。12か月の治療後、非悪性の形質細胞の遺伝子発現は健康な人の状態に近づいた。",
+        "zh": "研究人员逐个分析了14名轻链型淀粉样变性患者的骨髓浆细胞，发现确诊时非恶性浆细胞的基因表达模式与恶性浆细胞十分相似。经过12个月的治疗，非恶性浆细胞的基因表达模式更接近健康人的水平。",
+        "tw": "研究人員逐一分析了14名輕鏈型類澱粉沉積症患者的骨髓漿細胞，發現確診時非惡性漿細胞的基因表現模式與惡性漿細胞十分相似。經過12個月的治療，非惡性漿細胞的基因表現模式更接近健康人的狀態。",
+        "en": "By analyzing individual bone marrow cells from 14 patients with light chain amyloidosis, researchers found that nonmalignant plasma cells closely resembled malignant plasma cells in their gene activity at diagnosis. After 12 months of treatment, gene activity in nonmalignant plasma cells shifted toward the pattern seen in healthy donors."
+      },
+      "source": "Blood advances",
+      "published_at": "2026-12-23",
+      "url": "https://doi.org/10.1182/bloodadvances.2026022012",
+      "added_on": "2026-12-25",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43233509/"
+    },
+    {
+      "id": "doi:10.1093/mam/ozag146",
+      "doi": "10.1093/mam/ozag146",
+      "title": "Markov Transition Matrix for Time-Resolved In situ TEM Series Analysis: Tracking Atomic-Level Reconfigurations.",
+      "summary": {
+        "ja": "研究者らは、強い電子線を照射した酸化セリウムナノ粒子の電子顕微鏡画像から、原子の並びの変化を半自動で追跡する手法を開発した。複数の構造がミリ秒単位で続くことを示し、構造間の移行確率を求め、陽イオンの素早い移動を捉えた。",
+        "zh": "研究人员开发了一种半自动方法，通过透射电子显微镜图像追踪高剂量电子束照射下单个氧化铈纳米颗粒的原子排列变化。他们发现多种结构可维持数毫秒，计算了结构间的转换概率，并观察到阳离子快速迁移。",
+        "tw": "研究人員開發了一種半自動方法，透過穿透式電子顯微鏡影像追蹤高劑量電子束照射下單一氧化鈰奈米粒子的原子排列變化。他們發現多種結構可維持數毫秒，計算了結構間的轉換機率，並觀察到陽離子快速遷移。",
+        "en": "Researchers developed a semiautomated method to track changes in atomic arrangements in electron microscope images of a cerium oxide nanoparticle under high-dose electron irradiation. They identified several arrangements that lasted milliseconds, calculated the probabilities of shifts between them and observed rapid movement of positively charged ions."
+      },
+      "source": "Microscopy and microanalysis : the official journal of Microscopy Society of America, Microbeam Analysis Society, Microscopical Society of Canada",
+      "published_at": "2026-12-24",
+      "url": "https://doi.org/10.1093/mam/ozag146",
+      "added_on": "2026-12-25",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43235981/"
+    },
+    {
+      "id": "doi:10.2196/93474",
+      "doi": "10.2196/93474",
+      "title": "Noninvasive Interpretable Machine Learning Model and Nomogram for Early Identification of Intestinal Stricture in Ulcerative Colitis: Model Development and Validation Study.",
+      "summary": {
+        "ja": "研究者らは、単一病院の潰瘍性大腸炎の成人患者648人の診療記録から、症状などの評価点と血液検査値を使って腸の狭窄を見分けるモデルと早見図を作成した。この病院のデータで評価したところ、ロジスティック回帰モデルは狭窄の有無を良好に識別した。",
+        "zh": "研究人员回顾了单家医院648名成年溃疡性结肠炎患者的病历，利用临床评分和血液检查结果建立了识别肠道狭窄的模型，并绘制了列线图。在该院数据中，逻辑回归模型能较好地区分已有肠道狭窄和无狭窄的患者。",
+        "tw": "研究人員回顧了單一醫院648名成年潰瘍性結腸炎患者的病歷，利用臨床評分和血液檢查結果建立了辨識腸道狹窄的模型，並繪製了列線圖。在該院資料中，邏輯斯迴歸模型能有效區分已有腸道狹窄和無狹窄的患者。",
+        "en": "Researchers reviewed records from 648 adults with ulcerative colitis at one hospital to develop models and a scoring chart for identifying intestinal narrowing using a clinical score and blood tests. On data from that hospital, the logistic regression model distinguished well between patients with and without existing narrowing."
+      },
+      "source": "JMIR medical informatics",
+      "published_at": "2026-12-23",
+      "url": "https://doi.org/10.2196/93474",
+      "added_on": "2026-12-25",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43233367/"
+    },
+    {
       "id": "doi:10.1093/jxb/erag656",
       "doi": "10.1093/jxb/erag656",
       "title": "Phenotype hijacking: developmental reprogramming of plants by cross-kingdom pathogens and pests.",
@@ -2194,5 +2245,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-24T00:17:43+09:00"
+  "updated_at": "2026-12-25T00:18:40+09:00"
 }
