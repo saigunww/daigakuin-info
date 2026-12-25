@@ -126,8 +126,8 @@
       "uTw": "九州大學",
       "dTw": "醫學系學府",
       "mTw": "醫科學專攻",
-      "source_checked_on": "2026-12-25",
-      "source_status": "unavailable"
+      "source_checked_on": "2026-12-26",
+      "source_status": "ok"
     },
     {
       "id": 7,
@@ -393,8 +393,8 @@
       "dEn": "薬学府",
       "mEn": "薬科学専攻",
       "coEn": "Master",
-      "source_checked_on": "2026-12-25",
-      "source_status": "unavailable"
+      "source_checked_on": "2026-12-26",
+      "source_status": "ok"
     },
     {
       "id": 19,
@@ -2050,5 +2050,5 @@
     }
   ],
   "source_type": "university_official",
-  "updated_at": "2026-12-26T00:18:15+09:00"
+  "updated_at": "2026-12-26T01:18:03+09:00"
 }

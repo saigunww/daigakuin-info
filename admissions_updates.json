@@ -202,9 +202,9 @@
         6
       ],
       "title": "入試情報 | 医科学専攻(修士) | 入学希望の方 | 九州大学 大学院 医学系学府 医科学専攻・医学専攻",
-      "checked_on": "2026-12-25",
+      "checked_on": "2026-12-26",
       "changed_on": "2026-11-12",
-      "status": "unavailable",
+      "status": "ok",
       "fingerprint": "efb5e22e76dfac3d10a3e3a886bc370f8a94003024d4d333074171fe418eea51",
       "notices": [
         {
@@ -216,9 +216,7 @@
           "url": "https://www.grad.med.kyushu-u.ac.jp/uploads/ck/files/entrance/masters_course/2027m_syutugansikakusinsa.docx"
         }
       ],
-      "application_windows": [],
-      "attempted_on": "2026-12-26",
-      "error": "ConnectionError"
+      "application_windows": []
     },
     {
       "url": "https://www.med.hokudai.ac.jp/graduate/admissions/master.html",
@@ -587,9 +585,9 @@
         18
       ],
       "title": "大学院入試情報 | 在学生の皆様 | 九州大学大学院薬学研究院大学院薬学府 薬学部",
-      "checked_on": "2026-12-25",
+      "checked_on": "2026-12-26",
       "changed_on": "2026-11-28",
-      "status": "unavailable",
+      "status": "ok",
       "fingerprint": "3fcddee1af9ebe08e533fe257ee0591fb217f473141ebaaa759592e0a1923b50",
       "notices": [
         {
@@ -613,9 +611,7 @@
           "url": "https://www.phar.kyushu-u.ac.jp/students/admissions.php"
         }
       ],
-      "application_windows": [],
-      "attempted_on": "2026-12-26",
-      "error": "ConnectionError"
+      "application_windows": []
     },
     {
       "url": "https://www.pharm.hokudai.ac.jp/applicants_02.html",
@@ -2601,5 +2597,5 @@
       "application_windows": []
     }
   ],
-  "updated_at": "2026-12-26T00:18:15+09:00"
+  "updated_at": "2026-12-26T01:18:03+09:00"
 }
