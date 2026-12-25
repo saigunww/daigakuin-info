@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1530/ec-26-0531",
+      "doi": "10.1530/ec-26-0531",
+      "title": "Transitional management of adolescents with 21-hydroxylase deficiency: a review of medication switch, fertility, genetic counseling and adult-care planning.",
+      "summary": {
+        "ja": "21水酸化酵素欠損症の思春期患者について、治療の過不足によるリスクと成長段階に応じた薬の切り替え方を整理した。成人診療への移行に向け、自己管理の指導や妊娠に関わる機能の確認、遺伝カウンセリングを多職種で支える体制を提案した。",
+        "zh": "这篇综述梳理了21羟化酶缺乏症青少年治疗不足或过度的风险，以及如何根据生长阶段考虑换药。作者提出由多学科团队协助患者过渡到成人医疗，指导自我管理、监测生育功能，并在计划生育前提供遗传咨询。",
+        "tw": "這篇綜述整理了21羥化酶缺乏症青少年治療不足或過度的風險，以及如何依生長階段考慮換藥。作者建議由跨專業團隊協助患者轉銜至成人醫療，指導自我照護、追蹤生育功能，並在規劃生育前提供遺傳諮詢。",
+        "en": "This review outlined how to balance the risks of too little or too much medication in adolescents with 21-hydroxylase deficiency and when to consider switching drugs as growth slows. The authors proposed a multidisciplinary approach to adult care that includes self-management training, reproductive health monitoring and genetic counseling before family planning."
+      },
+      "source": "Endocrine connections",
+      "published_at": "2026-12-24",
+      "url": "https://doi.org/10.1530/ec-26-0531",
+      "added_on": "2026-12-26",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43239727/"
+    },
+    {
+      "id": "doi:10.1021/jacs.6c16395",
+      "doi": "10.1021/jacs.6c16395",
+      "title": "The Chemical Mechanism of the Twister-Sister Ribozyme.",
+      "summary": {
+        "ja": "化学修飾したツイスターシスターリボザイムの実験から、マグネシウムイオン2個がRNAを切断しやすい形に整え、シトシンC6が反応に直接関わることが分かった。切断後の結晶構造では、一方のイオンがRNA産物と新たな結合を作り、もう一方は離れていた。",
+        "zh": "对化学修饰的Twister-Sister核酶进行实验发现，两个镁离子帮助RNA形成适合切割的构象，胞嘧啶C6直接参与催化。切割后的晶体结构显示，一个镁离子与RNA产物形成了新的配位键，另一个则已脱离。",
+        "tw": "研究人員以化學修飾的Twister-Sister核酶進行實驗，發現兩個鎂離子協助RNA形成適合切割的構形，胞嘧啶C6直接參與催化。切割後的晶體結構顯示，一個鎂離子與RNA產物形成新的配位鍵，另一個則已脫離。",
+        "en": "Experiments with chemically modified twister-sister ribozymes showed that two magnesium ions help position RNA for cleavage and that cytosine C6 contributes directly to catalysis. The crystal structure after cleavage showed that one magnesium ion formed an additional contact with the RNA product while the other was released."
+      },
+      "source": "Journal of the American Chemical Society",
+      "published_at": "2026-12-25",
+      "url": "https://doi.org/10.1021/jacs.6c16395",
+      "added_on": "2026-12-26",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43241219/"
+    },
+    {
+      "id": "doi:10.3892/mmr.2026.14107",
+      "doi": "10.3892/mmr.2026.14107",
+      "title": "Identification and preliminary validation of key biomarkers associated with epithelial‑mesenchymal transition in preeclampsia.",
+      "summary": {
+        "ja": "独立したデータと胎盤組織の解析で、妊娠高血圧腎症では胎盤のPIK3R1の発現が高いことが確認され、診断指標の候補となった。培養した胎盤の栄養膜細胞でPIK3R1の発現を抑えると、細胞の増殖と浸潤が活発になり、上皮間葉転換の兆候が見られた。",
+        "zh": "独立数据集和胎盘组织分析均证实，子痫前期患者胎盘中的PIK3R1表达升高，提示其有望成为诊断标志物。在体外培养的胎盘滋养层细胞中，降低PIK3R1表达后，细胞增殖和侵袭能力增强，并出现上皮间质转化的迹象。",
+        "tw": "獨立資料集和胎盤組織分析均證實，子癲前症患者胎盤中的PIK3R1表現量較高，顯示其具有成為診斷標記的潛力。在體外培養的胎盤滋養層細胞中，降低PIK3R1表現量後，細胞增殖與侵襲能力增強，並出現上皮間質轉化的跡象。",
+        "en": "Independent datasets and tissue analyses confirmed higher placental PIK3R1 expression in preeclampsia, supporting its potential as a diagnostic marker. When researchers reduced PIK3R1 expression in cultured placental trophoblast cells, the cells proliferated more, became more invasive and showed signs of an epithelial-to-mesenchymal transition."
+      },
+      "source": "Molecular medicine reports",
+      "published_at": "2026-12-24",
+      "url": "https://doi.org/10.3892/mmr.2026.14107",
+      "added_on": "2026-12-26",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43237149/"
+    },
+    {
       "id": "doi:10.1182/bloodadvances.2026022012",
       "doi": "10.1182/bloodadvances.2026022012",
       "title": "Longitudinal single-cell transcriptomics reveals reversible transcriptional state of plasma cells in AL amyloidosis.",
@@ -2245,5 +2296,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-25T00:18:40+09:00"
+  "updated_at": "2026-12-26T00:18:36+09:00"
 }

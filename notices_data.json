@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "id": "auto:research:2026-12-26",
+      "date": "2026-12-26",
+      "kind": "research",
+      "tag": "update",
+      "target": "daily-research",
+      "title": {
+        "ja": "研究論文紹介を更新しました",
+        "zh": "每日研究已更新",
+        "tw": "每日研究已更新",
+        "en": "Research papers updated"
+      },
+      "body": {
+        "ja": "生物・化学・AI生命科学の論文を計135件掲載しています。各論文に2文の成果紹介と原文リンクがあります。",
+        "zh": "现收录135篇生物、化学与AI生命科学论文，每篇附两句话的成果介绍及原文链接。",
+        "tw": "現收錄135篇生物、化學與AI生命科學論文，每篇附兩句話的成果介紹及原文連結。",
+        "en": "The collection contains 135 papers in biology, chemistry and AI for life sciences, with two-sentence findings and original paper links."
+      }
+    },
+    {
       "id": "auto:research:2026-12-25",
       "date": "2026-12-25",
       "kind": "research",
@@ -1503,12 +1522,12 @@
     }
   ],
   "source_fingerprints": {
-    "research": "d0272cf23f58cdeb57496d7ff1aa2aa1300280a131905022db94fad9ae771e68",
+    "research": "13224d769e3bd0a161f57beb8311d07dfb62df332afdd23f0a906415e309c22f",
     "admissions": "cd57a2727b5140ab3253728646f39d9066587f11ac7be8be7760c9b43618cf0e",
     "honors": "493e6fae2f03c57621e4a85c427501e9603821cd7c0bc17995c1e8472f6c1e9b",
     "schedule": "b90d9102e288d45fbdb763b7a28e96615c22e82062e7dc4d91e791e280de9d3e",
     "students": "f24d563a901de3ef418a858947f935ed9f5f308e0b6488b9bf07c02e5f7c8e87",
     "course_flow": "7994e551c6871518ea0efd33df57770a603e3ab1f203290e7656c2b2d641655c"
   },
-  "updated_at": "2026-12-25T10:18:11+09:00"
+  "updated_at": "2026-12-26T00:18:36+09:00"
 }
