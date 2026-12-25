@@ -1721,7 +1721,7 @@
       ],
       "status": "unavailable",
       "attempted_on": "2026-12-25",
-      "error": "HTTPError",
+      "error": "ValueError",
       "notices": [],
       "application_windows": []
     },
@@ -2578,7 +2578,7 @@
       ],
       "status": "unavailable",
       "attempted_on": "2026-12-25",
-      "error": "HTTPError",
+      "error": "ValueError",
       "notices": [],
       "application_windows": []
     },
@@ -2597,5 +2597,5 @@
       "application_windows": []
     }
   ],
-  "updated_at": "2026-12-25T00:18:12+09:00"
+  "updated_at": "2026-12-25T10:18:02+09:00"
 }

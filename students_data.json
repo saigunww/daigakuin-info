@@ -1,10 +1,10 @@
 {
   "counting_basis": "active_and_pending_graduation_excludes_leave",
-  "total": 45,
+  "total": 46,
   "items": [
     {
       "group": "bio",
-      "count": 28
+      "count": 29
     },
     {
       "group": "chem",
@@ -22,6 +22,10 @@
     },
     {
       "school": "Emory University",
+      "count": 1
+    },
+    {
+      "school": "Imperial College London",
       "count": 1
     },
     {
@@ -162,6 +166,6 @@
     }
   ],
   "unknown_school_count": 1,
-  "checked_at": "2026-12-24T16:18:05+09:00",
-  "updated_at": "2026-12-24T16:18:05+09:00"
+  "checked_at": "2026-12-25T10:18:05+09:00",
+  "updated_at": "2026-12-25T10:18:05+09:00"
 }
