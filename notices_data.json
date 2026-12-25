@@ -20,6 +20,25 @@
       }
     },
     {
+      "id": "auto:students:2026-12-26",
+      "date": "2026-12-26",
+      "kind": "students",
+      "tag": "update",
+      "target": "students",
+      "title": {
+        "ja": "在籍者数を更新しました",
+        "zh": "在籍人数统计已更新",
+        "tw": "在籍人數統計已更新",
+        "en": "Enrollment summary updated"
+      },
+      "body": {
+        "ja": "現在の在籍学生は47名です。卒業予定を含み、休学中を除いた人数と出身校の集計を掲載しています。",
+        "zh": "当前在籍学生共47人，含待毕业、不含休学；页面仅展示人数及出身校汇总。",
+        "tw": "目前在籍學生共47人，含待畢業、不含休學；頁面僅展示人數及出身校彙總。",
+        "en": "There are 47 enrolled students, including those awaiting graduation and excluding students on leave. Only counts and origin-school aggregates are published."
+      }
+    },
+    {
       "id": "auto:research:2026-12-25",
       "date": "2026-12-25",
       "kind": "research",
@@ -1526,8 +1545,8 @@
     "admissions": "cd57a2727b5140ab3253728646f39d9066587f11ac7be8be7760c9b43618cf0e",
     "honors": "493e6fae2f03c57621e4a85c427501e9603821cd7c0bc17995c1e8472f6c1e9b",
     "schedule": "b90d9102e288d45fbdb763b7a28e96615c22e82062e7dc4d91e791e280de9d3e",
-    "students": "f24d563a901de3ef418a858947f935ed9f5f308e0b6488b9bf07c02e5f7c8e87",
+    "students": "995931009665d7ba29a86773170e53baade465afeb4cac3982e934ffd57e9c90",
     "course_flow": "7994e551c6871518ea0efd33df57770a603e3ab1f203290e7656c2b2d641655c"
   },
-  "updated_at": "2026-12-26T00:18:36+09:00"
+  "updated_at": "2026-12-26T06:18:11+09:00"
 }

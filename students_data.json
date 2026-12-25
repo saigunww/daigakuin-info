@@ -1,6 +1,6 @@
 {
   "counting_basis": "active_and_pending_graduation_excludes_leave",
-  "total": 46,
+  "total": 47,
   "items": [
     {
       "group": "bio",
@@ -8,13 +8,17 @@
     },
     {
       "group": "chem",
-      "count": 17
+      "count": 18
     }
   ],
   "schools": [
     {
       "school": "東京理科大学",
       "count": 7
+    },
+    {
+      "school": "日本大学",
+      "count": 2
     },
     {
       "school": "早稲田大学",
@@ -93,10 +97,6 @@
       "count": 1
     },
     {
-      "school": "日本大学",
-      "count": 1
-    },
-    {
       "school": "昆明医科大学",
       "count": 1
     },
@@ -166,6 +166,6 @@
     }
   ],
   "unknown_school_count": 1,
-  "checked_at": "2026-12-25T17:18:07+09:00",
-  "updated_at": "2026-12-25T17:18:07+09:00"
+  "checked_at": "2026-12-26T06:18:07+09:00",
+  "updated_at": "2026-12-26T06:18:07+09:00"
 }
