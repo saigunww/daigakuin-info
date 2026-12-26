@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1136/heartjnl-2026-328513",
+      "doi": "10.1136/heartjnl-2026-328513",
+      "title": "Steatotic liver disease and clinical expression of hypertrophic cardiomyopathy: findings from a nationwide cohort and Mendelian randomisation analyses.",
+      "summary": {
+        "ja": "全国規模の追跡調査で、脂肪性肝疾患のある人は肥大型心筋症と新たに診断されるリスクが高く、特に代謝異常を伴う型で関連が強かった。遺伝情報を用いた解析でも同じ傾向が示され、代謝異常が心筋症の発症に関わる可能性が示唆された。",
+        "zh": "全国性随访研究发现，脂肪性肝病患者新诊断出肥厚型心肌病的风险较高，其中代谢功能障碍相关型的关联最强。遗传分析也显示出相同趋势，提示代谢功能障碍可能与肥厚型心肌病的临床表现有关。",
+        "tw": "全國性追蹤研究發現，脂肪性肝病患者新診斷出肥厚型心肌病的風險較高，其中代謝功能障礙相關型的關聯最強。遺傳分析也顯示相同趨勢，提示代謝功能障礙可能與肥厚型心肌病的臨床表現有關。",
+        "en": "A nationwide cohort study found that people with steatotic liver disease were more likely to receive a new diagnosis of hypertrophic cardiomyopathy, with the strongest association seen in the metabolic dysfunction-associated subtype. Genetic analyses showed a similar pattern, suggesting that metabolic dysfunction may contribute to the clinical emergence of cardiomyopathy."
+      },
+      "source": "Heart (British Cardiac Society)",
+      "published_at": "2026-12-24",
+      "url": "https://doi.org/10.1136/heartjnl-2026-328513",
+      "added_on": "2026-12-27",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43241103/"
+    },
+    {
+      "id": "doi:10.1021/jacs.6c18971",
+      "doi": "10.1021/jacs.6c18971",
+      "title": "Contact-Electro-Catalysis of CaF2 Regulated by Surface Fluorine.",
+      "summary": {
+        "ja": "フッ化カルシウムが水との接触による帯電を通じて酸化還元反応を促す触媒として働くことを示した。表面のフッ素が多いほど、接触した水滴の正の電荷が増え、ヒドロキシルラジカルとスーパーオキシドの生成量も増えた。",
+        "zh": "研究发现，氟化钙可通过与水接触时产生的电荷催化界面上的氧化还原反应。氟化钙表面的氟含量越高，接触后的水滴所带的正电荷越多，生成的羟基自由基和超氧阴离子自由基也越多。",
+        "tw": "研究發現，氟化鈣可透過與水接觸時產生的電荷，催化界面上的氧化還原反應。氟化鈣表面的氟含量越高，接觸後的水滴所帶的正電荷越多，生成的氫氧自由基和超氧陰離子自由基也越多。",
+        "en": "Researchers showed that calcium fluoride can catalyze oxidation and reduction reactions through electrical charging when it comes into contact with water. Higher surface fluorine content was associated with a greater positive charge on water droplets and increased production of hydroxyl and superoxide radicals."
+      },
+      "source": "Journal of the American Chemical Society",
+      "published_at": "2026-12-25",
+      "url": "https://doi.org/10.1021/jacs.6c18971",
+      "added_on": "2026-12-27",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43241543/"
+    },
+    {
+      "id": "doi:10.1080/17460441.2026.2782818",
+      "doi": "10.1080/17460441.2026.2782818",
+      "title": "Computational-experimental integration in small-molecule drug discovery: lessons, limitations, and promises from an industry perspective.",
+      "summary": {
+        "ja": "製薬業界の成功例や失敗例を検討し、低分子創薬で結合の強さを予測する自由エネルギー計算は有用だが、精度に限界があると評価した。分子の結合様式の予測には化学構造の種類ごとの検証が必要で、計算と実験を組み合わせた手法と従来法の対照比較は見当たらなかった。",
+        "zh": "研究者从制药行业角度回顾了小分子药物研发的成败案例，认为自由能计算有助于预测分子结合强度，但精度有限。分子对接预测需要针对不同化学结构类型分别验证，研究者也未找到将计算与实验相结合的流程与传统流程进行对照比较的研究。",
+        "tw": "研究者從製藥業角度回顧了小分子藥物研發的成敗案例，認為自由能計算有助於預測分子結合強度，但準確度有限。分子對接預測需要針對不同化學結構類型分別驗證，研究者也未找到將計算與實驗結合的流程與傳統流程進行對照比較的研究。",
+        "en": "An industry review of successes and failures in small-molecule drug discovery found that free energy calculations were useful but had modest accuracy, while docking predictions needed validation for each chemical class. The reviewers found no controlled studies comparing workflows that combine computation and experiments with conventional approaches."
+      },
+      "source": "Expert opinion on drug discovery",
+      "published_at": "2026-12-24",
+      "url": "https://doi.org/10.1080/17460441.2026.2782818",
+      "added_on": "2026-12-27",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43241271/"
+    },
+    {
       "id": "doi:10.1530/ec-26-0531",
       "doi": "10.1530/ec-26-0531",
       "title": "Transitional management of adolescents with 21-hydroxylase deficiency: a review of medication switch, fertility, genetic counseling and adult-care planning.",
@@ -2296,5 +2347,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-26T00:18:36+09:00"
+  "updated_at": "2026-12-27T00:18:37+09:00"
 }
