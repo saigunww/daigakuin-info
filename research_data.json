@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1136/bmjopen-2026-120831",
+      "doi": "10.1136/bmjopen-2026-120831",
+      "title": "Mainstreaming genetics: can a digital platform scale and spread oncologist-initiated genetic testing? A protocol for a Canadian pragmatic randomised controlled trial.",
+      "summary": {
+        "ja": "がん診療での遺伝学的検査を支援するため、既存のデジタルツールを改良した。カナダのオンタリオ州で成人を対象に、通常診療と比べて検査に伴う心理的負担が軽減するかを調べる無作為化比較試験を計画した。",
+        "zh": "研究团队改进了现有的数字平台，用于辅助肿瘤科开展遗传检测。团队计划在加拿大安大略省开展成人随机对照试验，评估与常规诊疗相比，该平台能否减轻检测带来的心理压力。",
+        "tw": "研究團隊改良了現有的數位平台，用於協助腫瘤科進行遺傳檢測。團隊計畫在加拿大安大略省進行成人隨機對照試驗，評估與常規診療相比，該平台能否減輕檢測帶來的心理壓力。",
+        "en": "Researchers adapted an existing digital platform to support genetic testing in cancer care. They designed a randomized trial among adults in Ontario, Canada, to assess whether adding the platform to usual care reduces distress related to genetic testing."
+      },
+      "source": "BMJ open",
+      "published_at": "2026-12-26",
+      "url": "https://doi.org/10.1136/bmjopen-2026-120831",
+      "added_on": "2026-12-28",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43243302/"
+    },
+    {
+      "id": "doi:10.1021/jacs.6c20475",
+      "doi": "10.1021/jacs.6c20475",
+      "title": "Bimolecular Cooperative Catalysis Enables Controlled Ring-Expansion Polymerization by an Intramolecular Lewis Pair.",
+      "summary": {
+        "ja": "高分子鎖を2本同時に伸ばし、原料のモノマーを使い切ってから互いの末端をつないで一つの環にする重合法を開発した。分子量を予測できる環状高分子が得られ、異なる種類の鎖を順につないだ環状共重合体も合成できた。",
+        "zh": "研究团队开发了一种聚合方法，让两条高分子链同时生长，待单体耗尽后再将两条链首尾相接形成一个环。该方法能合成分子量可预测的环状高分子，还能依次接入不同链段，制成环状多嵌段共聚物。",
+        "tw": "研究團隊開發了一種聚合方法，讓兩條高分子鏈同時生長，待單體耗盡後再將兩條鏈首尾相接形成一個環。此方法能合成分子量可預測的環狀高分子，還能依序接入不同鏈段，製成環狀多嵌段共聚物。",
+        "en": "Researchers developed a method that grows two polymer chains together and joins their ends into a single ring once all the monomers are consumed. The method produced cyclic polymers with predictable molecular weights and allowed researchers to add different blocks in sequence before closing the ring."
+      },
+      "source": "Journal of the American Chemical Society",
+      "published_at": "2026-12-26",
+      "url": "https://doi.org/10.1021/jacs.6c20475",
+      "added_on": "2026-12-28",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43242754/"
+    },
+    {
+      "id": "doi:10.1021/acschemneuro.6c00666",
+      "doi": "10.1021/acschemneuro.6c00666",
+      "title": "N-(2-(1H-Indol-2-yl)ethyl)-2-(1H-indol-3-yl)-N-methylethan-1-amine (CPI-7168): 5-HT2A Partial Agonist and 5-HT2C Agonist Displaying an Atypical Antipsychotic Signature In Vivo.",
+      "summary": {
+        "ja": "機械学習を活用して新化合物CPI-7168を開発し、試験管内でセロトニン2C受容体を完全に、2A受容体を部分的に活性化することを確認した。投与したマウスでは脳内に化合物が検出され、非定型抗精神病薬を投与した場合に似た行動パターンが見られた。",
+        "zh": "研究团队借助机器学习开发了新化合物CPI-7168，体外实验显示它能完全激活血清素2C受体，部分激活2A受体。给药后，研究人员在小鼠脑内检测到该化合物，并观察到与使用非典型抗精神病药后相似的行为模式。",
+        "tw": "研究團隊藉助機器學習開發了新化合物CPI-7168，體外實驗顯示它能完全活化血清素2C受體，部分活化2A受體。給藥後，研究人員在小鼠腦內測得該化合物，並觀察到與使用非典型抗精神病藥物後相似的行為模式。",
+        "en": "Researchers used machine learning to develop CPI-7168, a compound that fully activated serotonin 2C receptors and partially activated serotonin 2A receptors in laboratory tests. The compound reached the brains of mice and produced a behavioral pattern resembling that seen with atypical antipsychotic drugs."
+      },
+      "source": "ACS chemical neuroscience",
+      "published_at": "2026-12-26",
+      "url": "https://doi.org/10.1021/acschemneuro.6c00666",
+      "added_on": "2026-12-28",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43242707/"
+    },
+    {
       "id": "doi:10.1136/heartjnl-2026-328513",
       "doi": "10.1136/heartjnl-2026-328513",
       "title": "Steatotic liver disease and clinical expression of hypertrophic cardiomyopathy: findings from a nationwide cohort and Mendelian randomisation analyses.",
@@ -2347,5 +2398,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-27T00:18:37+09:00"
+  "updated_at": "2026-12-28T00:18:36+09:00"
 }
