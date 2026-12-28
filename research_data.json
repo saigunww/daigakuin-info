@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1016/j.jviromet.2026.115529",
+      "doi": "10.1016/j.jviromet.2026.115529",
+      "title": "Characterization of porcine reproductive and respiratory syndrome virus as a viral vector: coding capacity, expression efficiency, insertion site and constraints.",
+      "summary": {
+        "ja": "豚繁殖・呼吸障害症候群ウイルスのワクチン株を改変し、アフリカ豚熱ウイルスや豚サーコウイルスの抗原を効率よく作らせることに試験管内で成功した。多価ワクチン候補としての安全性と免疫を誘導する能力は、今後の動物試験での評価が必要だ。",
+        "zh": "研究人员改造了猪繁殖与呼吸综合征病毒疫苗株，使其在体外高效表达非洲猪瘟病毒和猪圆环病毒的抗原。作为多价疫苗候选物，这些重组病毒的安全性和诱导免疫反应的能力仍需通过动物试验评估。",
+        "tw": "研究人員改造了豬繁殖與呼吸綜合症病毒疫苗株，使其在體外高效表現非洲豬瘟病毒和豬環狀病毒的抗原。作為多價疫苗候選物，這些重組病毒的安全性和誘發免疫反應的能力仍需透過動物試驗評估。",
+        "en": "Researchers modified a vaccine strain of porcine reproductive and respiratory syndrome virus to efficiently produce antigens from African swine fever virus and porcine circovirus in vitro. Animal studies are still needed to assess the safety and ability of these potential multivalent vaccines to trigger immune responses."
+      },
+      "source": "Journal of virological methods",
+      "published_at": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.jviromet.2026.115529",
+      "added_on": "2026-12-29",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43243165/"
+    },
+    {
+      "id": "doi:10.1021/jacs.6c19084",
+      "doi": "10.1021/jacs.6c19084",
+      "title": "Heterocore-Modulated PtCo Intermetallics with Enhanced Interfacial Electron Transfer for Efficient and Ultrastable Methanol Electrooxidation.",
+      "summary": {
+        "ja": "白金とコバルトの金属間化合物のナノ粒子に炭化モリブデンの核を埋め込み、メタノール酸化の触媒活性を高めた。白金の質量当たりの活性は市販の白金炭素触媒の19.77倍で、200時間の連続運転でもほとんど低下しなかった。",
+        "zh": "研究人员在铂钴金属间化合物纳米颗粒中嵌入碳化钼核心，提高了催化甲醇氧化的活性。按铂质量计算，新催化剂的活性是商用铂碳催化剂的19.77倍，连续运行200小时后几乎没有下降。",
+        "tw": "研究人員在鉑鈷金屬間化合物奈米粒子中嵌入碳化鉬核心，提高了催化甲醇氧化的活性。按鉑質量計算，新催化劑的活性是市售鉑碳催化劑的19.77倍，連續運作200小時後幾乎沒有下降。",
+        "en": "Researchers embedded a molybdenum carbide core in platinum–cobalt nanoparticles to improve their catalytic activity for methanol oxidation. Per unit mass of platinum, the catalyst was 19.77 times as active as commercial platinum on carbon and showed almost no degradation over 200 hours of continuous operation."
+      },
+      "source": "Journal of the American Chemical Society",
+      "published_at": "2026-12-26",
+      "url": "https://doi.org/10.1021/jacs.6c19084",
+      "added_on": "2026-12-29",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43242672/"
+    },
+    {
+      "id": "doi:10.1016/j.ymben.2026.102605",
+      "doi": "10.1016/j.ymben.2026.102605",
+      "title": "Engineering highly active enzymes with a transformer-based deep learning.",
+      "summary": {
+        "ja": "タンパク質の進化情報から活性の高い酵素変異体を予測する深層学習モデルを開発し、10件の変異導入研究のデータを用いた交差検証で従来モデルが見逃した変異体を見いだした。対象酵素の実験データなしで始めたシミュレーションでも、無作為に選ぶより高活性の変異体を多く見つけた。",
+        "zh": "研究人员开发了利用蛋白质进化信息预测高活性酶变体的深度学习模型，在10项突变研究的交叉验证中识别出传统模型遗漏的高活性变体。在起初没有目标酶实验数据的模拟中，该模型也比随机筛选找到了更多高活性变体。",
+        "tw": "研究人員開發了利用蛋白質演化資訊預測高活性酵素變異體的深度學習模型，在10項突變研究的交叉驗證中辨識出傳統模型遺漏的高活性變異體。在起初沒有目標酵素實驗資料的模擬中，該模型也比隨機篩選找到了更多高活性變異體。",
+        "en": "Researchers developed a deep learning model that uses protein evolution to predict highly active enzyme variants and identified variants missed by conventional models in cross-validation across 10 mutagenesis studies. In a simulation starting without experimental data for the target enzyme, the model found more highly active variants than random selection did."
+      },
+      "source": "Metabolic engineering",
+      "published_at": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.ymben.2026.102605",
+      "added_on": "2026-12-29",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43243260/"
+    },
+    {
       "id": "doi:10.1136/bmjopen-2026-120831",
       "doi": "10.1136/bmjopen-2026-120831",
       "title": "Mainstreaming genetics: can a digital platform scale and spread oncologist-initiated genetic testing? A protocol for a Canadian pragmatic randomised controlled trial.",
@@ -2398,5 +2449,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-28T00:18:36+09:00"
+  "updated_at": "2026-12-29T00:18:45+09:00"
 }
