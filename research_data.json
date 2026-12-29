@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.1017/s1047951126125712",
+      "doi": "10.1017/s1047951126125712",
+      "title": "Assessment of CHD and genetic dysmorphology in Marrakech, Morocco.",
+      "summary": {
+        "ja": "モロッコのマラケシュの大学病院で小児326人を調べたところ、体の形態に特徴がみられた割合は、心疾患のある群で50%、心疾患が確認されなかった群で19%だった。分子遺伝学的検査は行わず、身体的特徴の系統的な評価が心臓の診察を補う可能性が示された。",
+        "zh": "在摩洛哥马拉喀什一家大学医院接受观察的326名儿童中，心脏病患儿有50%存在身体形态异常，未发现心脏病的儿童中这一比例为19%。研究未进行分子遗传学检测，结果提示系统评估身体特征或可辅助心脏检查。",
+        "tw": "在摩洛哥馬拉喀什一家大學醫院接受觀察的326名兒童中，心臟病童有50%出現身體形態異常，未發現心臟病的兒童中這一比例為19%。研究未進行分子遺傳學檢測，結果顯示系統性評估身體特徵或可輔助心臟檢查。",
+        "en": "Among 326 children at a university hospital in Marrakech, Morocco, unusual physical features were observed in 50% of those with heart disease and 19% of those without identified heart disease. The study used no molecular genetic testing and suggests that systematic assessment of physical features may complement cardiac evaluation."
+      },
+      "source": "Cardiology in the young",
+      "published_at": "2026-12-28",
+      "url": "https://doi.org/10.1017/s1047951126125712",
+      "added_on": "2026-12-30",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43244337/"
+    },
+    {
+      "id": "doi:10.1093/femsyr/foag072",
+      "doi": "10.1093/femsyr/foag072",
+      "title": "An atlas of ATP6 gene mutations in S. cerevisiae: a lesson about the proton translocation mechanism within ATP synthase proton channel.",
+      "summary": {
+        "ja": "出芽酵母でヒトの病気に関連するATP6変異を調べた研究を総説し、変異がプロトンの移動やATP合成酵素の組み立て、安定性を損なうことを示した。プロトンの通り道では、多くのアミノ酸が連携してプロトンを受け渡し、通路の構造を保っていた。",
+        "zh": "这篇综述汇总了用酿酒酵母研究人类疾病相关ATP6突变的成果，发现这些突变可阻碍质子传递，或影响ATP合酶的组装和稳定性。酵母实验还显示，质子传导依赖许多氨基酸的协作，其中一些负责传递质子，另一些维持通道结构。",
+        "tw": "這篇綜述彙整了以釀酒酵母研究人類疾病相關ATP6突變的成果，發現這些突變可阻礙質子傳遞，或影響ATP合成酶的組裝與穩定性。酵母實驗也顯示，質子傳導仰賴許多胺基酸協同作用，其中一些負責傳遞質子，另一些維持通道結構。",
+        "en": "This review found that human disease-associated ATP6 mutations modeled in baker’s yeast can disrupt proton flow, impair ATP synthase assembly or stability, or affect both processes. Yeast experiments revealed that proton flow depends on a network of amino acids that transfer protons and maintain the channel’s structure."
+      },
+      "source": "FEMS yeast research",
+      "published_at": "2026-12-28",
+      "url": "https://doi.org/10.1093/femsyr/foag072",
+      "added_on": "2026-12-30",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43244927/"
+    },
+    {
+      "id": "doi:10.3724/zdxbyxb-2026-0763",
+      "doi": "10.3724/zdxbyxb-2026-0763",
+      "title": "[Mechanisms of licochalcone A in alleviating acetaminophen-induced acute liver injury in mice: a network pharmacology and machine learning-based study].",
+      "summary": {
+        "ja": "雄マウスにリコカルコンAを事前投与すると、アセトアミノフェンによる急性肝障害が軽減する可能性が示された。高用量では肝臓のJunとDdit3の遺伝子発現が低下し、抗酸化防御の強化や細胞のストレス応答の調節が保護作用に関わる可能性がある。",
+        "zh": "雄性小鼠实验提示，预先给予甘草查尔酮A可能减轻对乙酰氨基酚引起的急性肝损伤。高剂量组小鼠肝脏中Jun和Ddit3的基因表达下降，保护作用可能与增强抗氧化防御和调节细胞应激反应有关。",
+        "tw": "雄性小鼠實驗顯示，預先給予甘草查耳酮A可能減輕乙醯胺酚引起的急性肝損傷。高劑量組小鼠肝臟中Jun和Ddit3的基因表現下降，保護作用可能與增強抗氧化防禦及調節細胞壓力反應有關。",
+        "en": "Experiments in male mice suggest that giving licochalcone A before acetaminophen exposure may reduce acute liver injury. A high dose lowered expression of Jun and Ddit3 in the liver, and the protective effect may involve stronger antioxidant defenses and changes in how cells respond to stress."
+      },
+      "source": "Zhejiang da xue xue bao. Yi xue ban = Journal of Zhejiang University. Medical sciences",
+      "published_at": "2026-12-28",
+      "url": "https://doi.org/10.3724/zdxbyxb-2026-0763",
+      "added_on": "2026-12-30",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43244686/"
+    },
+    {
       "id": "doi:10.1016/j.jviromet.2026.115529",
       "doi": "10.1016/j.jviromet.2026.115529",
       "title": "Characterization of porcine reproductive and respiratory syndrome virus as a viral vector: coding capacity, expression efficiency, insertion site and constraints.",
@@ -2449,5 +2500,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-29T00:18:45+09:00"
+  "updated_at": "2026-12-30T00:18:46+09:00"
 }
