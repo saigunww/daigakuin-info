@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "doi:10.12771/emj.2026.01620",
+      "doi": "10.12771/emj.2026.01620",
+      "title": "Early master's and doctoral theses in medicine at Ewha, 1954-1984: a historical study of academic medicine.",
+      "summary": {
+        "ja": "梨花女子大学の学位記録を調べ、1954～1984年に医学の修士・博士の学位が計153件授与され、1980年代初めに授与数が急増したことを明らかにした。初期の博士論文9編の分析から、当時の医学研究が教育や臨床と結びついていたことが示唆された。",
+        "zh": "研究人员查阅梨花女子大学的学位记录，发现该校在1954至1984年间共授予153个医学硕士和博士学位，授予数量在1980年代初迅速增加。对9篇早期博士论文的分析表明，当时的医学研究可能已与教育和临床实践紧密相连。",
+        "tw": "研究人員查閱梨花女子大學的學位紀錄，發現該校在1954至1984年間共授予153個醫學碩士和博士學位，授予數量在1980年代初迅速增加。對9篇早期博士論文的分析顯示，當時的醫學研究可能已與教育和臨床實務緊密相連。",
+        "en": "Historical records showed that Ewha Womans University awarded 153 medical master’s and doctoral degrees between 1954 and 1984, with a sharp increase in the early 1980s. A review of nine early doctoral theses suggested that medical research at Ewha connected education with clinical practice."
+      },
+      "source": "Ewha medical journal",
+      "published_at": "2026-12-29",
+      "url": "https://doi.org/10.12771/emj.2026.01620",
+      "added_on": "2026-12-31",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43254009/"
+    },
+    {
+      "id": "doi:10.1021/acs.orglett.6c05470",
+      "doi": "10.1021/acs.orglett.6c05470",
+      "title": "Thermally Driven Intramolecular [2σ + 2π] Cycloaddition of Bicyclo[1.1.0]butane-Tethered N-Allenamides.",
+      "summary": {
+        "ja": "ビシクロブタンとN-アレンアミドをつないだ分子を触媒なしで加熱し、環状エナミドを含む新しい三環性骨格を合成した。計算結果から、アレン部分がラジカルを介して段階的にビシクロブタンに挿入される反応機構が示唆された。",
+        "zh": "研究人员将双环丁烷与N-联烯酰胺相连的分子在无催化剂条件下加热，合成了含环状烯酰胺的新型三环骨架。计算结果提示，分子中的联烯部分可能通过自由基反应分步插入双环丁烷。",
+        "tw": "研究人員將雙環丁烷與N-聯烯醯胺相連的分子在無催化劑的條件下加熱，合成了含環狀烯醯胺的新型三環骨架。計算結果顯示，分子中的聯烯部分可能透過自由基反應分步插入雙環丁烷。",
+        "en": "By heating molecules that link bicyclobutane to an N-allenamide, researchers created new three-ring structures containing a cyclic enamide without using a catalyst. Computational studies suggested that the allene portion inserts into bicyclobutane in a series of steps involving free radicals."
+      },
+      "source": "Organic letters",
+      "published_at": "2026-12-30",
+      "url": "https://doi.org/10.1021/acs.orglett.6c05470",
+      "added_on": "2026-12-31",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43254988/"
+    },
+    {
+      "id": "doi:10.1093/cvr/cvag302",
+      "doi": "10.1093/cvr/cvag302",
+      "title": "T-cell activation and BMP4-Gremlin dysregulation indicate disease severity in acute myocarditis.",
+      "summary": {
+        "ja": "急性心筋炎患者103人を含む独立した2集団の血清を調べ、T細胞の活性化や線維芽細胞由来のタンパク質の異常と重症度との関連を見いだした。機械学習では、血清中のCXCL10とGREM2、左室駆出率が、免疫反応と臨床像の異なる2群を見分ける主な指標となった。",
+        "zh": "研究人员分析了两个独立队列共103名急性心肌炎患者的血清，发现T细胞活化和成纤维细胞分泌的蛋白质水平异常与病情严重程度相关。机器学习分析显示，血清中的CXCL10和GREM2水平及左心室射血分数是区分两类免疫反应和临床表现不同的患者的主要指标。",
+        "tw": "研究人員分析了兩個獨立群體共103名急性心肌炎患者的血清，發現T細胞活化和纖維母細胞分泌的蛋白質濃度異常與病情嚴重程度有關。機器學習分析顯示，血清中的CXCL10和GREM2濃度及左心室射出分率是區分兩類免疫反應和臨床表現不同的患者的主要指標。",
+        "en": "Serum analyses of 103 patients with acute myocarditis across two independent cohorts linked disease severity to T-cell activation and abnormal levels of proteins released by fibroblasts. Machine learning identified serum CXCL10 and GREM2 levels and left ventricular ejection fraction as key measures distinguishing two groups with different immune and clinical profiles."
+      },
+      "source": "Cardiovascular research",
+      "published_at": "2026-12-29",
+      "url": "https://doi.org/10.1093/cvr/cvag302",
+      "added_on": "2026-12-31",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43251701/"
+    },
+    {
       "id": "doi:10.1017/s1047951126125712",
       "doi": "10.1017/s1047951126125712",
       "title": "Assessment of CHD and genetic dysmorphology in Marrakech, Morocco.",
@@ -2500,5 +2551,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-30T00:18:46+09:00"
+  "updated_at": "2026-12-31T00:18:38+09:00"
 }
