@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "med:43259165",
+      "doi": "",
+      "title": "Comparative Study of Serum Uric Acid Level in Patients with and without Type 2 Diabetes Mellitus.",
+      "summary": {
+        "ja": "バングラデシュの横断研究で、2型糖尿病患者は年齢と性別を合わせた健康な人より血清尿酸値が有意に低かった。患者の尿酸値は罹病期間によって異なり、血糖管理が良好な人では不良な人より高かった。",
+        "zh": "孟加拉国的一项横断面研究发现，2型糖尿病患者的血清尿酸水平显著低于年龄和性别匹配的健康人。患者的尿酸水平因病程长短而异，血糖控制良好者的尿酸水平高于控制不佳者。",
+        "tw": "孟加拉的一項橫斷面研究發現，第二型糖尿病患者的血清尿酸濃度顯著低於年齡和性別相配的健康者。患者的尿酸濃度因病程長短而異，血糖控制良好者的尿酸濃度高於控制不佳者。",
+        "en": "A cross-sectional study in Bangladesh found significantly lower serum uric acid levels in people with type 2 diabetes than in healthy participants matched for age and sex. Among patients, levels varied with diabetes duration and were higher in those with good blood sugar control than in those with poor control."
+      },
+      "source": "Mymensingh medical journal : MMJ",
+      "published_at": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259165/",
+      "added_on": "2027-01-01",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43259165/"
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5719-5_11",
+      "doi": "10.1007/978-1-0716-5719-5_11",
+      "title": "Degrader Antibody Conjugates: Design Considerations Toward DAC Synthesis.",
+      "summary": {
+        "ja": "本章では、標的タンパク質を分解する分子を抗体に結合し、分解能力を保ちながら標的への選択性を高めるための設計法を整理した。分解分子の結合と放出の仕組みや、連結部分の親水性、抗体当たりの分子数と効果のバランスを解説した。",
+        "zh": "本章梳理了将靶向蛋白降解剂与抗体连接的设计策略，目标是在保持蛋白降解能力的同时提高靶向选择性。作者讨论了降解剂的连接与释放方式、连接体的亲水性，以及如何权衡每个抗体携带的降解剂数量与药效。",
+        "tw": "本章整理了將標靶蛋白質降解劑與抗體結合的設計策略，目標是在維持蛋白質降解能力的同時提高標靶選擇性。作者探討了降解劑的連接與釋放方式、連接子的親水性，以及如何權衡每個抗體攜帶的降解劑數量與藥效。",
+        "en": "This chapter outlines strategies for attaching protein degraders to antibodies to improve selectivity while preserving the ability to break down target proteins. It discusses how to attach and release the degrader, how readily the linker interacts with water, and how to balance the number of degraders per antibody against efficacy."
+      },
+      "source": "Methods in molecular biology (Clifton, N.J.)",
+      "published_at": "2027-01-01",
+      "url": "https://doi.org/10.1007/978-1-0716-5719-5_11",
+      "added_on": "2027-01-01",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43062587/"
+    },
+    {
+      "id": "doi:10.1049/syb2.70092",
+      "doi": "10.1049/syb2.70092",
+      "title": "Identifying Influential Biomarkers of Colorectal Cancer Using Bioinformatics and Machine Learning Approaches With Explainable AI.",
+      "summary": {
+        "ja": "研究チームは遺伝子発現データを機械学習で解析し、大腸がんの指標となり得る6遺伝子の組み合わせを特定した。独立した3つの検証用データセットで、この組み合わせを使ったモデルは大腸がん組織と正常組織を96.91～99.32%の精度で判別した。",
+        "zh": "研究团队利用机器学习分析基因表达数据，筛选出可作为结直肠癌候选标志物的六个基因组合。在三个独立验证数据集中，使用这一组合的模型区分结直肠癌组织与正常组织的准确率为96.91%至99.32%。",
+        "tw": "研究團隊利用機器學習分析基因表現資料，篩選出可作為大腸直腸癌候選生物標記的六個基因組合。在三個獨立驗證資料集中，使用這組基因的模型區分大腸直腸癌組織與正常組織的準確率為96.91%至99.32%。",
+        "en": "Researchers used machine learning to analyze gene expression data and identified a combination of six genes as a potential biomarker for colorectal cancer. Across three independent validation datasets, a model using these genes distinguished colorectal cancer tissue from normal tissue with accuracies ranging from 96.91% to 99.32%."
+      },
+      "source": "IET systems biology",
+      "published_at": "2027-01-01",
+      "url": "https://doi.org/10.1049/syb2.70092",
+      "added_on": "2027-01-01",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43255244/"
+    },
+    {
       "id": "doi:10.12771/emj.2026.01620",
       "doi": "10.12771/emj.2026.01620",
       "title": "Early master's and doctoral theses in medicine at Ewha, 1954-1984: a historical study of academic medicine.",
@@ -2551,5 +2602,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2026-12-31T00:18:38+09:00"
+  "updated_at": "2027-01-01T00:18:35+09:00"
 }

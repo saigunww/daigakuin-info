@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "id": "auto:research:2027-01-01",
+      "date": "2027-01-01",
+      "kind": "research",
+      "tag": "update",
+      "target": "daily-research",
+      "title": {
+        "ja": "研究論文紹介を更新しました",
+        "zh": "每日研究已更新",
+        "tw": "每日研究已更新",
+        "en": "Research papers updated"
+      },
+      "body": {
+        "ja": "生物・化学・AI生命科学の論文を計153件掲載しています。各論文に2文の成果紹介と原文リンクがあります。",
+        "zh": "现收录153篇生物、化学与AI生命科学论文，每篇附两句话的成果介绍及原文链接。",
+        "tw": "現收錄153篇生物、化學與AI生命科學論文，每篇附兩句話的成果介紹及原文連結。",
+        "en": "The collection contains 153 papers in biology, chemistry and AI for life sciences, with two-sentence findings and original paper links."
+      }
+    },
+    {
+      "id": "auto:admissions:2027-01-01",
+      "date": "2027-01-01",
+      "kind": "admissions",
+      "tag": "update",
+      "target": "application",
+      "title": {
+        "ja": "出願情報を更新しました",
+        "zh": "出愿信息已更新",
+        "tw": "出願資訊已更新",
+        "en": "Admissions information updated"
+      },
+      "body": {
+        "ja": "大学公式サイトの通知・募集要項と、期限内の出願日程を確認できます。専攻・入試区分ごとの条件は原文をご確認ください。",
+        "zh": "可查看大学官网通知、募集要项及未过期的出愿日程，具体专攻、批次与要求请核对官网原文。",
+        "tw": "可查看大學官網通知、募集要項及未過期的出願日程，具體專攻、批次與要求請核對官網原文。",
+        "en": "View official university notices, guidelines and unexpired application windows. Check the source for each program and admission round."
+      }
+    },
+    {
+      "id": "auto:schedule:2027-01-01",
+      "date": "2027-01-01",
+      "kind": "schedule",
+      "tag": "update",
+      "target": "schedule",
+      "title": {
+        "ja": "授業時間割を更新しました",
+        "zh": "课程表已更新",
+        "tw": "課程表已更新",
+        "en": "Timetable updated"
+      },
+      "body": {
+        "ja": "2026年10月—2027年3月 ＋ 2027年1月—2027年9月の授業をRoomsの最新の予定から毎時同期します。1〜3月は両期を併せて表示し、時間変更とキャンセルも反映します。",
+        "zh": "当前展示2026年10月—2027年3月 ＋ 2027年1月—2027年9月的课程，每小时从Rooms同步最新安排，反映调课与取消；1—3月同时显示两期课程。",
+        "tw": "目前展示2026年10月—2027年3月 ＋ 2027年1月—2027年9月的課程，每小時從Rooms同步最新安排，反映調課與取消；1—3月同時顯示兩期課程。",
+        "en": "Classes for 2026-10 to 2027-03 + 2027-01 to 2027-09 are synced hourly from Rooms, including time changes and cancellations. Both terms appear in January–March."
+      }
+    },
+    {
       "id": "auto:research:2026-12-31",
       "date": "2026-12-31",
       "kind": "research",
@@ -1636,12 +1693,12 @@
     }
   ],
   "source_fingerprints": {
-    "research": "595b3fd56536c60fbe838bd1e866bcc62f84f70a5e6fbaea5eb99c080a72a56f",
-    "admissions": "cd57a2727b5140ab3253728646f39d9066587f11ac7be8be7760c9b43618cf0e",
+    "research": "2b49aa237cbf761c56787fa8ea56ac3bce38b41e605386ad73527ccb2de67bba",
+    "admissions": "237dacf3b8099b8ccc7e29cd4a9687890e4bdf5b9b95c4ecfecbed26420142d5",
     "honors": "493e6fae2f03c57621e4a85c427501e9603821cd7c0bc17995c1e8472f6c1e9b",
-    "schedule": "b90d9102e288d45fbdb763b7a28e96615c22e82062e7dc4d91e791e280de9d3e",
+    "schedule": "59ce9f5520dc1e0f032e633eab3b89d9c41885bd04d343d45b41a76ca03bd016",
     "students": "995931009665d7ba29a86773170e53baade465afeb4cac3982e934ffd57e9c90",
     "course_flow": "7994e551c6871518ea0efd33df57770a603e3ab1f203290e7656c2b2d641655c"
   },
-  "updated_at": "2026-12-31T00:18:38+09:00"
+  "updated_at": "2027-01-01T00:18:35+09:00"
 }
