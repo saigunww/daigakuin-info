@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "id": "med:43259164",
+      "doi": "",
+      "title": "Atherogenic Index of Plasma among the Women of Different Grades of Obesity.",
+      "summary": {
+        "ja": "医学大学で働く見かけ上健康な女性200人を対象に、横断研究でBMI別に血漿の動脈硬化指数を比較した。BMIが高い群ほど指数の平均値が高く、心血管疾患の推定リスクも高かった。",
+        "zh": "研究人员对医学院200名表面健康的女性职工开展横断面研究，按体重指数分组比较血浆致动脉粥样硬化指数。体重指数越高的组，该指标的平均值越高，据此估算的心血管疾病风险也越高。",
+        "tw": "研究人員對醫學院200名外觀健康的女性員工進行橫斷面研究，依身體質量指數分組比較血漿致動脈粥樣硬化指數。身體質量指數越高的組別，該指標的平均值越高，據此估算的心血管疾病風險也越高。",
+        "en": "A cross-sectional study compared the atherogenic index of plasma across body mass index groups in 200 apparently healthy women working at a medical college. Groups with higher body mass index had higher average plasma index values, indicating greater estimated cardiovascular disease risk."
+      },
+      "source": "Mymensingh medical journal : MMJ",
+      "published_at": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259164/",
+      "added_on": "2027-01-02",
+      "category": "biology",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43259164/"
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5691-4_3",
+      "doi": "10.1007/978-1-0716-5691-4_3",
+      "title": "Synthesis of Autoinducer-2 and Its Analogues.",
+      "summary": {
+        "ja": "異なる細菌種の間で情報伝達に使われる分子AI-2を、不安定な前駆体DPDから合成する手順を詳しく示した。生物試験用に高純度のAI-2を大量に得る方法と、細菌の集団行動に影響する誘導体を作るための工夫を解説した。",
+        "zh": "本章详述了如何通过合成不稳定的前体DPD，大量制备供生物检测使用的高纯度AI-2，这种信号分子可在不同种细菌间传递信息。作者还讨论了如何调整合成方法，获得能影响细菌群体感应的衍生物。",
+        "tw": "本章詳述如何透過合成不穩定的前驅物DPD，大量製備供生物檢測使用的高純度AI-2，這種信號分子可在不同種細菌間傳遞訊息。作者也討論了如何調整合成方法，取得能影響細菌群體感應的衍生物。",
+        "en": "The chapter details how to synthesize the unstable precursor DPD to obtain large quantities of pure AI-2, a signal that different bacterial species can recognize. It also discusses how to adapt the synthesis to produce derivatives that affect bacterial quorum sensing."
+      },
+      "source": "Methods in molecular biology (Clifton, N.J.)",
+      "published_at": "2027-01-01",
+      "url": "https://doi.org/10.1007/978-1-0716-5691-4_3",
+      "added_on": "2027-01-02",
+      "category": "chemistry",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43113872/"
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5751-5_2",
+      "doi": "10.1007/978-1-0716-5751-5_2",
+      "title": "AI/In Silico Analysis of Protein-Protein Interactions.",
+      "summary": {
+        "ja": "タンパク質同士の相互作用を予測する無料のAIツール、AlphaFold 3とBoltz-2の使い方を解説した。酵素の働きを抑えるセルピンを例に、実験で検証する相互作用の候補を予測から絞り込む方法を示した。",
+        "zh": "作者介绍了如何使用两款免费人工智能工具AlphaFold 3和Boltz-2预测蛋白质之间的相互作用。他们以丝氨酸蛋白酶抑制剂家族的蛋白质为例，说明如何利用预测结果筛选值得进一步实验验证的潜在相互作用。",
+        "tw": "作者介紹如何使用兩款免費人工智慧工具AlphaFold 3和Boltz-2預測蛋白質之間的交互作用。他們以絲胺酸蛋白酶抑制劑家族的蛋白質為例，說明如何利用預測結果篩選值得進一步實驗驗證的潛在交互作用。",
+        "en": "The authors explain how to use two free AI tools, AlphaFold 3 and Boltz-2, to predict interactions between proteins. Using their research on enzyme inhibitors called serpins, they illustrate how these predictions can help select potential interactions for experimental testing."
+      },
+      "source": "Methods in molecular biology (Clifton, N.J.)",
+      "published_at": "2027-01-01",
+      "url": "https://doi.org/10.1007/978-1-0716-5751-5_2",
+      "added_on": "2027-01-02",
+      "category": "ai",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43226909/"
+    },
+    {
       "id": "med:43259165",
       "doi": "",
       "title": "Comparative Study of Serum Uric Acid Level in Patients with and without Type 2 Diabetes Mellitus.",
@@ -2602,5 +2653,5 @@
       "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42998828/"
     }
   ],
-  "updated_at": "2027-01-01T00:18:35+09:00"
+  "updated_at": "2027-01-02T00:18:33+09:00"
 }
